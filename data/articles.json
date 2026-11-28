@@ -1,4 +1,76 @@
 {
+  "0a35d2194b40": {
+    "id": "0a35d2194b40",
+    "title_en": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+    "title_zh": "美国只建造了满足需求所需电力线的10%",
+    "url": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-11-28T22:00:00+00:00"
+  },
+  "b46671fcacd3": {
+    "id": "b46671fcacd3",
+    "title_en": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
+    "title_zh": "美国深海采矿计划引发环境和法律斗争",
+    "url": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-11-28T20:00:00+00:00"
+  },
+  "393396aa253d": {
+    "id": "393396aa253d",
+    "title_en": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+    "title_zh": "能源燃料搁置稀土开展百万磅铀运动",
+    "url": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-11-28T18:00:00+00:00"
+  },
+  "8d056247be3d": {
+    "id": "8d056247be3d",
+    "title_en": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?",
+    "title_zh": "第一眼：Fanttik Cruise V11 APEX能让电动汽车和房车在路上保持清洁吗？",
+    "url": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-11-28T16:00:35+00:00"
+  },
+  "53157bef3a3f": {
+    "id": "53157bef3a3f",
+    "title_en": "New York Bets $228 Million on the Future of Offshore Wind",
+    "title_zh": "纽约为海上风电的未来投资2.28亿美元",
+    "url": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-11-28T16:00:00+00:00"
+  },
+  "67957d196d05": {
+    "id": "67957d196d05",
+    "title_en": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+    "title_zh": "受飓风袭击的佐治亚州司机提醒我们：每个准备者都应该拥有一辆电动汽车",
+    "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-11-28T15:41:29+00:00"
+  },
+  "921ab9d72bbb": {
+    "id": "921ab9d72bbb",
+    "title_en": "First Look: Why the Fanttik X9 Ultra Is Staying in My EV’s Frunk This Winter",
+    "title_zh": "上一篇：为什么Fanttik X9 Ultra在今年冬天停留在我的电动汽车上",
+    "url": "https://cleantechnica.com/2026/11/28/first-look-why-the-fanttik-x9-ultra-is-staying-in-my-evs-frunk-this-winter/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-11-28T15:37:52+00:00"
+  },
+  "d1ccdd9b115c": {
+    "id": "d1ccdd9b115c",
+    "title_en": "Europe’s Industrial Future Does Not Depend on Making Every Ton of Hydrogen",
+    "title_zh": "欧洲的工业未来并不取决于生产每吨氢气",
+    "url": "https://cleantechnica.com/2026/11/28/europe-industrial-inputs-hydrogen-strategy/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-11-28T15:28:07+00:00"
+  },
   "00fa3f653d00": {
     "id": "00fa3f653d00",
     "title_en": "The Blind Operator Trap: Solving Power Generation’s OT Decision Void",
@@ -4426,77 +4498,5 @@
     "source": "Wind Power Monthly",
     "category": "风电",
     "pub_ts": "2026-11-20T14:48:07+00:00"
-  },
-  "72c5097e3a67": {
-    "id": "72c5097e3a67",
-    "title_en": "China grid-connects world’s first artificial-cavern CAES plant",
-    "title_zh": "中国电网连接世界上第一个人工洞穴CAES工厂",
-    "url": "https://www.pv-magazine.com/2026/11/20/china-grid-connects-worlds-first-artificial-cavern-caes-plant/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-20T14:43:16+00:00"
-  },
-  "439f9cfe71ea": {
-    "id": "439f9cfe71ea",
-    "title_en": "The EV Takeover Is Taking Shape, Despite Heroic Efforts To Stop It",
-    "title_zh": "电动汽车收购正在形成，尽管有英勇的努力阻止它",
-    "url": "https://cleantechnica.com/2026/11/20/aptera-solar-powered-evs-ev1-gm-vehicle-electrification/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-20T14:37:25+00:00"
-  },
-  "edf3057e2bbd": {
-    "id": "edf3057e2bbd",
-    "title_en": "Market reforms bolster grid, may lower costs this winter: FERC",
-    "title_zh": "市场改革支持电网，可能会在今年冬天降低成本：联邦能源管理委员会",
-    "url": "https://www.utilitydive.com/news/western-northeast-market-reforms-drought-grid-ferc/875311/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-20T14:32:25+00:00"
-  },
-  "f86137aacffe": {
-    "id": "f86137aacffe",
-    "title_en": "Europe Has Already Drained 11% of Its Summer Gas Injections",
-    "title_zh": "欧洲已经耗尽了其夏季天然气注入量的11%",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Has-Already-Drained-11-of-Its-Summer-Gas-Injections.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-20T14:30:00+00:00"
-  },
-  "160fdf266341": {
-    "id": "160fdf266341",
-    "title_en": "DEME Wraps Up Foundation Installation at Germany’s Largest Offshore Wind Farm",
-    "title_zh": "DEME完成德国最大海上风电场基础安装",
-    "url": "https://www.offshorewind.biz/2026/11/20/deme-wraps-up-foundation-installation-at-germanys-largest-offshore-wind-farm",
-    "source": "Offshore Wind",
-    "category": "风电",
-    "pub_ts": "2026-11-20T14:17:17+00:00"
-  },
-  "4d848562173f": {
-    "id": "4d848562173f",
-    "title_en": "Senate OKs permitting bill that would boost clean and dirty energy",
-    "title_zh": "参议院批准了一项旨在促进清洁和肮脏能源的法案",
-    "url": "https://www.canarymedia.com/articles/clean-energy/senate-oks-permitting-bill-that-would-boost-clean-and-dirty-energy",
-    "source": "Canary Media",
-    "category": "综合",
-    "pub_ts": "2026-11-20T14:00:00+00:00"
-  },
-  "49c5a9305156": {
-    "id": "49c5a9305156",
-    "title_en": "SSE Proposes EUR 3 Million Annual Community Fund for Irish Offshore Wind Project",
-    "title_zh": "苏格兰和南方能源公司提议为爱尔兰海上风电项目提供300万欧元的年度社区基金",
-    "url": "https://www.offshorewind.biz/2026/11/20/sse-proposes-eur-3-million-annual-community-fund-for-irish-offshore-wind-project",
-    "source": "Offshore Wind",
-    "category": "风电",
-    "pub_ts": "2026-11-20T13:50:20+00:00"
-  },
-  "1fb5dd4b6cdc": {
-    "id": "1fb5dd4b6cdc",
-    "title_en": "Texas finalizes ERCOT CEO contract extension, pay raise tied to performance",
-    "title_zh": "德克萨斯州完成ERCOT首席执行官合同延期，加薪与绩效挂钩",
-    "url": "https://www.utilitydive.com/news/texas-finalizes-ercot-ceo-contract-extension-pay-raise-tied-to-performance/875318/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-20T13:49:50+00:00"
   }
 }
