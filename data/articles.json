@@ -1,4 +1,130 @@
 {
+  "00fa3f653d00": {
+    "id": "00fa3f653d00",
+    "title_en": "The Blind Operator Trap: Solving Power Generation’s OT Decision Void",
+    "title_zh": "盲操作陷阱：解决发电的OT决策无效",
+    "url": "https://www.powermag.com/the-blind-operator-trap-solving-power-generations-ot-decision-void/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-11-28T14:59:14+00:00"
+  },
+  "c5e5c942bca0": {
+    "id": "c5e5c942bca0",
+    "title_en": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
+    "title_zh": "特斯拉Powerwall上没有出售？市面上有很多电池替代品[更新]",
+    "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-11-28T14:00:13+00:00"
+  },
+  "fe491984936d": {
+    "id": "fe491984936d",
+    "title_en": "Harbinger scores $340M in latest funding rounds [update]",
+    "title_zh": "Harbinger在最新一轮融资中获得3.4亿美元[更新]",
+    "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-11-28T13:40:00+00:00"
+  },
+  "11ea1e2e1a05": {
+    "id": "11ea1e2e1a05",
+    "title_en": "Power Plant Valves and Operators: Critical Components That Have to Work When Needed",
+    "title_zh": "发电厂阀门和操作装置：需要时必须工作的关键部件",
+    "url": "https://www.powermag.com/power-plant-valves-and-operators-critical-components-that-have-to-work-when-needed/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-11-28T13:29:07+00:00"
+  },
+  "e5e107633941": {
+    "id": "e5e107633941",
+    "title_en": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+    "title_zh": "Elbil迎来50岁生日，沃尔沃庆祝电动汽车诞生半个世纪",
+    "url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-11-28T12:58:18+00:00"
+  },
+  "8135c6614e41": {
+    "id": "8135c6614e41",
+    "title_en": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
+    "title_zh": "将农业光伏与电池相结合，促进西非农村能源和粮食安全",
+    "url": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T10:58:00+00:00"
+  },
+  "5916f65c1c72": {
+    "id": "5916f65c1c72",
+    "title_en": "New model optimizes perovskite-silicon tandem solar cells for satellites",
+    "title_zh": "新模型优化了卫星用钙钛矿硅叠层太阳能电池",
+    "url": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T09:33:00+00:00"
+  },
+  "128bb6233fb8": {
+    "id": "128bb6233fb8",
+    "title_en": "Romanian solar and storage: What gets financed and built?",
+    "title_zh": "罗马尼亚太阳能和储能：什么得到融资和建设？",
+    "url": "https://www.pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T09:30:00+00:00"
+  },
+  "361a86d95a98": {
+    "id": "361a86d95a98",
+    "title_en": "Chinese inverter maker bundles DC-coupled storage for commercial sites",
+    "title_zh": "中国逆变器制造商为商业场所捆绑直流耦合存储",
+    "url": "https://www.pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T08:50:00+00:00"
+  },
+  "ceb6039aa2b1": {
+    "id": "ceb6039aa2b1",
+    "title_en": "Leading the energy transition: stereotypes, AI and what stays human",
+    "title_zh": "引领能源转型：刻板印象、人工智能和人性",
+    "url": "https://www.pv-magazine.com/2026/11/28/leading-the-energy-transition-stereotypes-ai-and-what-stays-human/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T08:45:00+00:00"
+  },
+  "04f72f859a45": {
+    "id": "04f72f859a45",
+    "title_en": "Peru hits 1.24 GW of installed solar capacity across 22 plants",
+    "title_zh": "秘鲁22座工厂的太阳能装机容量达到1.24吉瓦",
+    "url": "https://www.pv-magazine.com/2026/11/28/peru-hits-1-24-gw-of-installed-solar-capacity-across-22-plants/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T08:40:00+00:00"
+  },
+  "92ea4846403e": {
+    "id": "92ea4846403e",
+    "title_en": "How cellular base stations may affect solar module performance",
+    "title_zh": "蜂窝基站如何影响太阳能模块的性能",
+    "url": "https://www.pv-magazine.com/2026/11/28/how-cellular-base-stations-may-affect-solar-module-performance/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T08:30:00+00:00"
+  },
+  "9532d07e7d0f": {
+    "id": "9532d07e7d0f",
+    "title_en": "Germany’s solar generation tops 100 TWh in 2026",
+    "title_zh": "2026年德国太阳能发电量突破100 TWh",
+    "url": "https://www.pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T08:00:00+00:00"
+  },
+  "c45c7eb82f1e": {
+    "id": "c45c7eb82f1e",
+    "title_en": "Walking the walk is more important than the climate talk",
+    "title_zh": "散步比谈论气候更重要",
+    "url": "https://www.pv-magazine.com/2026/11/28/walking-the-walk-is-more-important-than-the-climate-talk/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-28T05:00:00+00:00"
+  },
   "469488f683ac": {
     "id": "469488f683ac",
     "title_en": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
@@ -4372,131 +4498,5 @@
     "source": "Utility Dive",
     "category": "电网",
     "pub_ts": "2026-11-20T13:49:50+00:00"
-  },
-  "d3506d75b1e2": {
-    "id": "d3506d75b1e2",
-    "title_en": "Enphase highlights new batteries, bidirectional charging",
-    "title_zh": "Enphase重点介绍新型电池，双向充电",
-    "url": "https://www.pv-magazine.com/2026/11/20/enphase-highlights-new-batteries-bidirectional-charging-and-800-vdc-sst-gear/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-20T13:49:45+00:00"
-  },
-  "5654c4f6df40": {
-    "id": "5654c4f6df40",
-    "title_en": "‘Sodium is a chance for us to lean forward and win’: Alsym Energy at RE+ on why US battery policy needs to shift upstream",
-    "title_zh": "“钠是我们向前倾斜并获胜的机会”：RE+的Alsym Energy关于为什么美国电池政策需要向上游转移",
-    "url": "https://www.energy-storage.news/sodium-is-a-chance-for-us-to-lean-forward-and-win-alsym-energy-at-re-on-why-us-battery-policy-needs-to-shift-upstream/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-20T12:53:38+00:00"
-  },
-  "d895b1bf67ce": {
-    "id": "d895b1bf67ce",
-    "title_en": "‘Dozens of Dogger Bank wind turbines need repairs or component exchanges' – SSE CEO",
-    "title_zh": "“数十台Dogger Bank风力涡轮机需要维修或更换部件”-苏格兰和南方能源公司首席执行官",
-    "url": "https://www.windpowermonthly.com/article/1975772/dozens-dogger-bank-wind-turbines-need-repairs-component-exchanges-%E2%80%93-sse-ceo",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-11-20T12:42:48+00:00"
-  },
-  "cca766b8c3f5": {
-    "id": "cca766b8c3f5",
-    "title_en": "Black Friday 2026 Green Deals Hub: e-bikes, EVs, power stations, tools, appliances, and more",
-    "title_zh": "2026年黑色星期五绿色交易中心：电动自行车、电动汽车、发电站、工具、电器等",
-    "url": "https://electrek.co/2026/11/20/black-friday-2026-green-deals-hub-e-bikes-evs-power-stations-tools-appliances-and-more/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-20T12:41:23+00:00"
-  },
-  "600d1fd78c08": {
-    "id": "600d1fd78c08",
-    "title_en": "Kansai Electric Power to Acquire 40 Pct Stake in Ocean Winds’ Polish Offshore Wind Project",
-    "title_zh": "关西电力将收购Ocean Winds波兰海上风电项目40%的股份",
-    "url": "https://www.offshorewind.biz/2026/11/20/kansai-electric-power-to-acquire-40-pct-stake-in-ocean-winds-polish-offshore-wind-project",
-    "source": "Offshore Wind",
-    "category": "风电",
-    "pub_ts": "2026-11-20T12:37:21+00:00"
-  },
-  "ec8c3bf78aab": {
-    "id": "ec8c3bf78aab",
-    "title_en": "Ercot Power Market Outlook 2026: A Balancing Act",
-    "title_zh": "埃尔科特电力市场展望2026：一项平衡法案",
-    "url": "https://about.bnef.com/insights/data-centers/ercot-power-market-outlook-2026-a-balancing-act/",
-    "source": "Bloomberg NEF",
-    "category": "综合",
-    "pub_ts": "2026-11-20T12:25:50+00:00"
-  },
-  "8826772f9f99": {
-    "id": "8826772f9f99",
-    "title_en": "SPAIN PROJECT ROUNDUP: Lightsource, Green Arrow announce construction updates for PV portfolios in Valladolid, Seville",
-    "title_zh": "西班牙项目综述：Lightsource，绿箭侠宣布塞维利亚巴利亚多利德光伏投资组合的建设更新",
-    "url": "https://www.pv-tech.org/spain-pv-projects-lightsource-green-arrow-valladolid-seville/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-20T12:24:57+00:00"
-  },
-  "03a9635cfb7d": {
-    "id": "03a9635cfb7d",
-    "title_en": "US module prices surge ahead of Section 232 initiation – Anza",
-    "title_zh": "美国模块价格在232条款启动前飙升——Anza",
-    "url": "https://www.pv-tech.org/us-module-prices-surge-section-232/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-20T12:19:23+00:00"
-  },
-  "e9b6f39ed51d": {
-    "id": "e9b6f39ed51d",
-    "title_en": "Who’s gaining geopolitical advantage in the energy transition?",
-    "title_zh": "谁在能源转型中获得地缘政治优势？",
-    "url": "https://www.energy-storage.news/whos-gaining-geopolitical-advantage-in-the-energy-transition/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-20T12:01:59+00:00"
-  },
-  "3d25686f664a": {
-    "id": "3d25686f664a",
-    "title_en": "The Hydrogen Stream: China starts operating 195 km hydrogen pipeline",
-    "title_zh": "氢流：中国开始运营195公里的氢气管道",
-    "url": "https://www.pv-magazine.com/2026/11/20/the-hydrogen-stream-china-starts-operating-195-km-hydrogen-pipeline/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-20T11:55:51+00:00"
-  },
-  "09253a035445": {
-    "id": "09253a035445",
-    "title_en": "Germany: operators progress over 4GWh of BESS towards construction ahead of year-end FID deadline",
-    "title_zh": "德国：运营商在年底FID截止日期前推进了超过4GWh的BESS建设",
-    "url": "https://www.energy-storage.news/germany-operators-4gwh-large-scale-bess-construction-fid-deadline/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-20T11:55:25+00:00"
-  },
-  "f3a2bd278dfd": {
-    "id": "f3a2bd278dfd",
-    "title_en": "Double guns: ultra-class haul truck packs dual-gun MCS charging, 4 MWh battery",
-    "title_zh": "双枪：超一流拖运卡车，配备双枪MCS充电，4 MWh电池",
-    "url": "https://electrek.co/2026/11/20/double-guns-ultra-class-haul-truck-packs-dual-gun-mcs-charging-4-mwh-battery/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-20T11:55:00+00:00"
-  },
-  "744bdc9d6329": {
-    "id": "744bdc9d6329",
-    "title_en": "US Data Center Gas Outlook 2035: On-Site Plants Boom",
-    "title_zh": "2035年美国数据中心天然气展望：现场工厂激增",
-    "url": "https://about.bnef.com/insights/data-centers/us-data-center-gas-outlook-2035-on-site-plants-boom/",
-    "source": "Bloomberg NEF",
-    "category": "综合",
-    "pub_ts": "2026-11-20T11:50:39+00:00"
-  },
-  "3639fb94a216": {
-    "id": "3639fb94a216",
-    "title_en": "Senate passes BAAJA permitting reform bill backed by energy industry",
-    "title_zh": "参议院通过能源行业支持的BAAJA许可改革法案",
-    "url": "https://www.pv-tech.org/senate-permitting-reform-bill-energy-industry-backing-baaja/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-20T11:44:08+00:00"
   }
 }
