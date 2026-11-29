@@ -1,4 +1,13 @@
 {
+  "29e50c48700d": {
+    "id": "29e50c48700d",
+    "title_en": "BYD’s Sales Abroad Up 103% in October",
+    "title_zh": "比亚迪10月份海外销量增长103%",
+    "url": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-11-29T01:57:40+00:00"
+  },
   "0a35d2194b40": {
     "id": "0a35d2194b40",
     "title_en": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
@@ -4489,14 +4498,5 @@
     "source": "Oil Price",
     "category": "油气",
     "pub_ts": "2026-11-20T15:00:00+00:00"
-  },
-  "59068791feab": {
-    "id": "59068791feab",
-    "title_en": "Siemens Gamesa blade breaks during Hornsea 3 construction",
-    "title_zh": "西门子Gamesa叶片在Hornsea 3施工期间断裂",
-    "url": "https://www.windpowermonthly.com/article/1975794/siemens-gamesa-blade-breaks-during-hornsea-3-construction",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-11-20T14:48:07+00:00"
   }
 }
