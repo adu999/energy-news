@@ -1,4 +1,49 @@
 {
+  "01bfd6c8a7c9": {
+    "id": "01bfd6c8a7c9",
+    "title_en": "Tax Equity and the New Nuclear Build-Out",
+    "title_zh": "税收公平与新核建设",
+    "url": "https://www.powermag.com/tax-equity-and-the-new-nuclear-build-out/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-11-29T15:12:04+00:00"
+  },
+  "667c94e208bd": {
+    "id": "667c94e208bd",
+    "title_en": "Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?",
+    "title_zh": "数据中心应该为电网升级付费，但谁拥有收益？",
+    "url": "https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-11-29T15:09:37+00:00"
+  },
+  "61319a1ab7c4": {
+    "id": "61319a1ab7c4",
+    "title_en": "Resato Had 35% of Europe’s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk.",
+    "title_zh": "Resato拥有欧洲35%的氢燃料市场。现在，其车站面临关闭风险。",
+    "url": "https://cleantechnica.com/2026/11/29/resato-hydrogen-refuelling-stations-closure-risk/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-11-29T14:58:06+00:00"
+  },
+  "c2d375e4adea": {
+    "id": "c2d375e4adea",
+    "title_en": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+    "title_zh": "Schwinn Hurricane：一辆有趣的小型摩托车式电动自行车，不会破产",
+    "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-11-29T07:00:16+00:00"
+  },
+  "5e3c52695743": {
+    "id": "5e3c52695743",
+    "title_en": "Gas Cars Suck. People Just Don’t Realize It Yet.",
+    "title_zh": "汽油车很糟糕。人们只是还没有意识到这一点。",
+    "url": "https://cleantechnica.com/2026/11/28/gas-cars-suck-people-just-dont-realize-it-yet/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-11-29T04:50:09+00:00"
+  },
   "29e50c48700d": {
     "id": "29e50c48700d",
     "title_en": "BYD’s Sales Abroad Up 103% in October",
@@ -4453,50 +4498,5 @@
     "source": "Utility Dive",
     "category": "电网",
     "pub_ts": "2026-11-20T15:48:13+00:00"
-  },
-  "5e3d6bbd7ac7": {
-    "id": "5e3d6bbd7ac7",
-    "title_en": "PV Chart of the Week: Indian manufacturers soar financially as Chinese struggle",
-    "title_zh": "本周光伏图表：印度制造商在中国苦苦挣扎之际在财务上飙升",
-    "url": "https://www.pv-tech.org/pv-chart-of-the-week-indian-manufacturers-financial-growth/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-20T15:37:46+00:00"
-  },
-  "45b0cfb15ef7": {
-    "id": "45b0cfb15ef7",
-    "title_en": "China’s Oil Imports from Persian Gulf Jump to Wartime High",
-    "title_zh": "中国从波斯湾的石油进口量创下战时新高",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Oil-Imports-from-Persian-Gulf-Jump-to-Wartime-High.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-20T15:36:00+00:00"
-  },
-  "b91dae8335ad": {
-    "id": "b91dae8335ad",
-    "title_en": "Volkswagen’s new ID. Polo GTI Clubsport is the electric hot hatch we want, but can’t have",
-    "title_zh": "大众汽车的新ID。Polo GTI Clubsport是我们想要的电热舱门，但不能拥有",
-    "url": "https://electrek.co/2026/11/20/vws-new-id-polo-gti-clubsport-ev-hot-hatch/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-20T15:29:31+00:00"
-  },
-  "6c05cae158fd": {
-    "id": "6c05cae158fd",
-    "title_en": "Budderfly to invest $500M to finance and operate municipal energy upgrades",
-    "title_zh": "Budderfly将投资5亿美元资助和运营市政能源升级",
-    "url": "https://www.utilitydive.com/news/budderfly-to-invest-500m-to-finance-and-operate-municipal-energy-upgrades/875320/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-20T15:13:48+00:00"
-  },
-  "7202433b514c": {
-    "id": "7202433b514c",
-    "title_en": "Historic Superpower Summit Delivers Big Promises but Few Breakthroughs",
-    "title_zh": "历史性的超级大国峰会带来了巨大的希望，但很少有突破",
-    "url": "https://oilprice.com/Geopolitics/Asia/Historic-Superpower-Summit-Delivers-Big-Promises-but-Few-Breakthroughs.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-20T15:00:00+00:00"
   }
 }
