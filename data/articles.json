@@ -1,4 +1,49 @@
 {
+  "55682f453d50": {
+    "id": "55682f453d50",
+    "title_en": "Cyber risk is becoming a procurement and bankability issue",
+    "title_zh": "网络风险正成为采购和银行可融资性问题",
+    "url": "https://www.pv-magazine.com/2026/11/30/cyber-risk-is-becoming-a-procurement-and-bankability-issue/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-11-30T06:38:23+00:00"
+  },
+  "64f09a4dc7f2": {
+    "id": "64f09a4dc7f2",
+    "title_en": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+    "title_zh": "欧佩克+因伊拉克要求提高石油产量配额而陷入僵局",
+    "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-11-30T06:35:00+00:00"
+  },
+  "1435c55ac683": {
+    "id": "1435c55ac683",
+    "title_en": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+    "title_zh": "尽管中东紧张局势升级，油价仍将逐月下跌",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-11-30T06:30:00+00:00"
+  },
+  "d72735099749": {
+    "id": "d72735099749",
+    "title_en": "China’s Geely To Build Electric Vehicles At Ford Factory In Spain",
+    "title_zh": "中国吉利将在西班牙福特工厂生产电动汽车",
+    "url": "https://cleantechnica.com/2026/11/29/chinas-geely-to-build-electric-vehicles-at-ford-factory-in-spain/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-11-30T00:03:05+00:00"
+  },
+  "bdd32a365802": {
+    "id": "bdd32a365802",
+    "title_en": "Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel",
+    "title_zh": "阿塞拜疆的石油价格下跌正在改变欧洲最受欢迎的桶",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-11-30T00:00:00+00:00"
+  },
   "9736b4321156": {
     "id": "9736b4321156",
     "title_en": "Airlines Sell Their Own Jets to Survive the Fuel Shock",
@@ -4453,50 +4498,5 @@
     "source": "Power Magazine",
     "category": "电力",
     "pub_ts": "2026-11-20T18:25:00+00:00"
-  },
-  "668856c1630b": {
-    "id": "668856c1630b",
-    "title_en": "U.S. Oil Drillers Pick Up the Pace Just as Oil Prices Fall",
-    "title_zh": "油价下跌之际，美国石油钻采商加快步伐",
-    "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Drillers-Pick-Up-the-Pace-Just-as-Oil-Prices-Fall.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-20T18:09:09+00:00"
-  },
-  "e06a5bc6404c": {
-    "id": "e06a5bc6404c",
-    "title_en": "New Mexico Agency Backs Pacific Fusion Radioactive Materials License",
-    "title_zh": "新墨西哥机构支持太平洋聚变放射性材料许可证",
-    "url": "https://www.powermag.com/new-mexico-agency-backs-pacific-fusion-radioactive-materials-license/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-11-20T17:50:16+00:00"
-  },
-  "3edcb9d95080": {
-    "id": "3edcb9d95080",
-    "title_en": "Renault undercuts BYD with a new EV that costs less than $20,000",
-    "title_zh": "雷诺推出一款售价不到2万美元的新电动汽车，价格低于比亚迪",
-    "url": "https://electrek.co/2026/11/20/renault-undercuts-byd-new-ev-costs-less-than-20000/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-20T17:38:44+00:00"
-  },
-  "40c1a3b77031": {
-    "id": "40c1a3b77031",
-    "title_en": "Lufthansa to Slash 1,000 Jobs as Airlines Reel from High Fuel Costs",
-    "title_zh": "汉莎航空因燃油成本高企而裁员1000人",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Lufthansa-to-Slash-1000-Jobs-as-Airlines-Reel-from-High-Fuel-Costs.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-20T17:30:00+00:00"
-  },
-  "b8c37326a6de": {
-    "id": "b8c37326a6de",
-    "title_en": "Electric Vans — Are They The Final EV Frontier? Kia PV5.",
-    "title_zh": "电动货车——它们是电动汽车的最终前沿吗？起亚PV5。",
-    "url": "https://cleantechnica.com/2026/11/20/electric-vans-are-they-the-final-ev-frontier-kia-pv5/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-20T17:27:03+00:00"
   }
 }
