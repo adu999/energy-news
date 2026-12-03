@@ -1,4 +1,760 @@
 {
+  "2ea1c3819bda": {
+    "id": "2ea1c3819bda",
+    "title_en": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+    "title_zh": "为什么美国汽油价格每加仑暴跌近1美元",
+    "url": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T17:00:00+00:00"
+  },
+  "f7e12b7d6877": {
+    "id": "f7e12b7d6877",
+    "title_en": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?",
+    "title_zh": "当每个人都在一次为每辆电动汽车充电时，可能会出什么问题？",
+    "url": "https://cleantechnica.com/2026/12/03/more-ev-charging-avoids-grid-stress-gm-gridweave/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T16:34:39+00:00"
+  },
+  "d6df6edc661e": {
+    "id": "d6df6edc661e",
+    "title_en": "Egypt Taps Baker Hughes to Lift Output at 100 Aging Wells",
+    "title_zh": "埃及利用贝克休斯公司提高100口老化井的产量",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Egypt-Taps-Baker-Hughes-to-Lift-Output-at-100-Aging-Wells.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T16:30:00+00:00"
+  },
+  "d1d6957a999e": {
+    "id": "d1d6957a999e",
+    "title_en": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+    "title_zh": "据报道，特斯拉杀死了AI4.5芯片，让汽车没有下一台电脑",
+    "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-03T16:10:26+00:00"
+  },
+  "0dc6d943e6bb": {
+    "id": "0dc6d943e6bb",
+    "title_en": "Indonesia Claims $200 Billion Rare Earth Discovery but Offers Few Details",
+    "title_zh": "印尼声称发现价值2000亿美元的稀土，但几乎没有提供细节",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Indonesia-Claims-200-Billion-Rare-Earth-Discovery-but-Offers-Few-Details.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T16:09:49+00:00"
+  },
+  "9d0edec204f4": {
+    "id": "9d0edec204f4",
+    "title_en": "Trump's Diesel Deal With Putin Ends Without a Single Delivery",
+    "title_zh": "特朗普与普京的柴油协议没有一次交付就结束了",
+    "url": "https://oilprice.com/Energy/Gas-Prices/Trumps-Diesel-Deal-With-Putin-Ends-Without-a-Single-Delivery.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T16:00:00+00:00"
+  },
+  "91e500ee4d5e": {
+    "id": "91e500ee4d5e",
+    "title_en": "Noon Energy Deploys Commercial-Scale, 100-Plus-Hour Energy Storage System",
+    "title_zh": "Noon Energy部署商业规模的100多小时储能系统",
+    "url": "https://www.powermag.com/noon-energy-deploys-commercial-scale-100-plus-hour-energy-storage-system/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-03T15:48:04+00:00"
+  },
+  "b329be13ab72": {
+    "id": "b329be13ab72",
+    "title_en": "Brazil solar market to contract 30% as battery storage grows 70%",
+    "title_zh": "巴西太阳能市场萎缩30%，电池储能增长70%",
+    "url": "https://www.pv-magazine.com/2026/12/03/brazil-solar-market-to-contract-30-as-battery-storage-grows-70/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T15:45:00+00:00"
+  },
+  "a158ce451e12": {
+    "id": "a158ce451e12",
+    "title_en": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+    "title_zh": "现代新的“母”电动汽车工厂每年可以生产20万辆电动汽车，从Genesis GV90开始",
+    "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-03T15:44:00+00:00"
+  },
+  "b426338708bb": {
+    "id": "b426338708bb",
+    "title_en": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
+    "title_zh": "美国ROUNDUP：Enphase&FranklinWh VPP、EVO的国内内容“中型”BESS和Ormat 3.4亿美元的收购",
+    "url": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
+    "source": "Energy Storage News",
+    "category": "储能",
+    "pub_ts": "2026-12-03T15:35:06+00:00"
+  },
+  "cd549c011d27": {
+    "id": "cd549c011d27",
+    "title_en": "European Gas Prices Tumble 4.5% as LNG Flows Rise",
+    "title_zh": "随着液化天然气流量的增加，欧洲天然气价格暴跌4.5%",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Tumble-45-as-LNG-Flows-Rise.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T15:30:00+00:00"
+  },
+  "0a091a4bd839": {
+    "id": "0a091a4bd839",
+    "title_en": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
+    "title_zh": "GE Vernova认为降低SMR成本的5-10年窗口期：首席执行官",
+    "url": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
+    "source": "Utility Dive",
+    "category": "电网",
+    "pub_ts": "2026-12-03T15:29:19+00:00"
+  },
+  "e93f2cf94080": {
+    "id": "e93f2cf94080",
+    "title_en": "EU signs grant agreements with five hydrogen projects",
+    "title_zh": "欧盟与五个氢能项目签署拨款协议",
+    "url": "https://www.pv-magazine.com/2026/12/03/eu-signs-grant-agreements-with-five-hydrogen-projects/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T15:00:00+00:00"
+  },
+  "92ad9183de5c": {
+    "id": "92ad9183de5c",
+    "title_en": "EU Sanctions and Ukrainian Strikes Put Russia’s LNG Trade at Risk",
+    "title_zh": "欧盟制裁和乌克兰罢工使俄罗斯液化天然气贸易面临风险",
+    "url": "https://oilprice.com/Energy/Energy-General/EU-Sanctions-and-Ukrainian-Strikes-Put-Russias-LNG-Trade-at-Risk.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T15:00:00+00:00"
+  },
+  "ac51e916861f": {
+    "id": "ac51e916861f",
+    "title_en": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries",
+    "title_zh": "CATL和Octopus希望卡车车队停止购买电池",
+    "url": "https://cleantechnica.com/2026/12/03/catl-octopus-trucking-fleets-battery-swapping/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T14:49:53+00:00"
+  },
+  "c77689ce9e7b": {
+    "id": "c77689ce9e7b",
+    "title_en": "US startup Group14 positions silicon carbon composite anodes for AI data centre stationary BESS applications",
+    "title_zh": "美国初创公司Group14为AI数据中心固定式BESS应用定位硅碳复合阳极",
+    "url": "https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/",
+    "source": "Energy Storage News",
+    "category": "储能",
+    "pub_ts": "2026-12-03T14:48:09+00:00"
+  },
+  "7c831d7ba982": {
+    "id": "7c831d7ba982",
+    "title_en": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+    "title_zh": "现代的下一代圣达菲将于2027年推出600英里续航里程的EREV",
+    "url": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-03T14:35:49+00:00"
+  },
+  "5913383a9ba1": {
+    "id": "5913383a9ba1",
+    "title_en": "Smart Grid Award Finalist: Wattsmart Battery VPP Program",
+    "title_zh": "智能电网奖入围者：Wattsmart电池VPP项目",
+    "url": "https://www.powermag.com/smart-grid-award-finalist-wattsmart-battery-vpp-program/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-03T14:35:01+00:00"
+  },
+  "28aa5816a2cd": {
+    "id": "28aa5816a2cd",
+    "title_en": "C&I Award Finalist: Permian Basin Water Transfer Site",
+    "title_zh": "C&I奖入围者：二叠纪盆地调水现场",
+    "url": "https://www.powermag.com/ci-award-finalist-permian-basin-water-transfer-site/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-03T14:29:18+00:00"
+  },
+  "d89758765834": {
+    "id": "d89758765834",
+    "title_en": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+    "title_zh": "马斯克在特斯拉和SpaceX的比特币赌注开始看起来是个坏主意",
+    "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-03T14:25:45+00:00"
+  },
+  "cd6eb0fe6f28": {
+    "id": "cd6eb0fe6f28",
+    "title_en": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
+    "title_zh": "随着美国库存的增加，油价下跌超过2%",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T14:20:21+00:00"
+  },
+  "4d838263fca4": {
+    "id": "4d838263fca4",
+    "title_en": "Golden Solar’s AI computing pivot continues as PV business losses mount",
+    "title_zh": "随着光伏业务亏损的增加，金太阳能的人工智能计算重心仍在继续",
+    "url": "https://www.pv-tech.org/golden-solar-hjt-ai-computing-pivot/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T14:19:33+00:00"
+  },
+  "a9cbefb32de2": {
+    "id": "a9cbefb32de2",
+    "title_en": "Marstek pushes plug-in batteries into three-phase whole-home systems with new Smartbox",
+    "title_zh": "Marstek通过新的Smartbox将插电式电池推向三相全屋系统",
+    "url": "https://www.pv-magazine.com/2026/12/03/marstek-pushes-plug-in-batteries-into-three-phase-whole-home-systems-with-new-smartbox/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T13:45:00+00:00"
+  },
+  "359cae506a51": {
+    "id": "359cae506a51",
+    "title_en": "Solar set to overtake coal in 2034 and gas in 2035, say analysts",
+    "title_zh": "分析人士表示，太阳能发电机组将在2034年超过煤炭，在2035年超过天然气",
+    "url": "https://www.pv-magazine.com/2026/12/03/solar-set-to-overtake-coal-in-2034-and-gas-in-2035-say-analysts/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T13:30:00+00:00"
+  },
+  "0b993a6a3427": {
+    "id": "0b993a6a3427",
+    "title_en": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
+    "title_zh": "俄罗斯拥有的塞尔维亚炼油厂寻求延长美国的制裁豁免",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Owned-Serbian-Refinery-Seeks-Extension-of-US-Sanctions-Waiver.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T13:30:00+00:00"
+  },
+  "2d87f3e71643": {
+    "id": "2d87f3e71643",
+    "title_en": "Distributed Energy Award Finalist: Joint Forces Training Base Microgrid Project",
+    "title_zh": "分布式能源奖入围者：联合部队训练基地微电网项目",
+    "url": "https://www.powermag.com/distributed-energy-award-finalist-joint-forces-training-base-microgrid-project/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-03T13:06:09+00:00"
+  },
+  "93f6b3acb114": {
+    "id": "93f6b3acb114",
+    "title_en": "Vietnam targets 5.6 GW of new rooftop solar by end of 2027",
+    "title_zh": "越南计划到2027年底新增5.6吉瓦屋顶太阳能",
+    "url": "https://www.pv-magazine.com/2026/12/03/vietnam-targets-5-6-gw-of-new-rooftop-solar-by-end-of-2027/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T12:45:00+00:00"
+  },
+  "8c5d093bd679": {
+    "id": "8c5d093bd679",
+    "title_en": "Cypress Creek reaches commercial operation on 98MW Colorado solar-plus-storage project",
+    "title_zh": "Cypress Creek在98MW科罗拉多太阳能+储能项目上实现商业运营",
+    "url": "https://www.pv-tech.org/cypress-creek-cod-98mw-colorado-solar-plus-storage-project/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T12:32:50+00:00"
+  },
+  "79fe031983f9": {
+    "id": "79fe031983f9",
+    "title_en": "Indian State Miner IREL to Test Rare Earths from Vietnam",
+    "title_zh": "印度国家矿业公司IREL将测试来自越南的稀土",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Indian-State-Miner-IREL-to-Test-Rare-Earths-from-Vietnam.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T12:30:00+00:00"
+  },
+  "be2076fbb373": {
+    "id": "be2076fbb373",
+    "title_en": "Vestas installs V182-7.2 MW prototype nacelle",
+    "title_zh": "维斯塔斯安装V182-7.2 MW原型机舱",
+    "url": "https://www.windpowermonthly.com/article/1976801/vestas-installs-v182-72-mw-prototype-nacelle",
+    "source": "Wind Power Monthly",
+    "category": "风电",
+    "pub_ts": "2026-12-03T12:19:19+00:00"
+  },
+  "581e5561238e": {
+    "id": "581e5561238e",
+    "title_en": "Floating solar could generate 6% more power in Central and South America",
+    "title_zh": "浮动太阳能可以在中美洲和南美洲多发电6%",
+    "url": "https://www.pv-magazine.com/2026/12/03/floating-solar-could-generate-6-more-power-in-central-and-south-america/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T12:15:00+00:00"
+  },
+  "f0308e645904": {
+    "id": "f0308e645904",
+    "title_en": "EU agriPV potential could reach 9.1TWdc, far exceeding 2030 target, JRC study finds",
+    "title_zh": "JRC研究发现，欧盟农业光伏潜力可能达到9.1TWdc，远远超过2030年的目标",
+    "url": "https://www.pv-tech.org/eu-agripv-potential-9-twdc-exceeding-2030-solar-target-jrc/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T12:02:17+00:00"
+  },
+  "78f6fee796d9": {
+    "id": "78f6fee796d9",
+    "title_en": "This utility will pay GM EV drivers to let it schedule their charging",
+    "title_zh": "该公用事业公司将向通用汽车电动汽车司机支付费用，让他们安排充电时间",
+    "url": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-03T12:00:00+00:00"
+  },
+  "5084dc397c5a": {
+    "id": "5084dc397c5a",
+    "title_en": "Nordex and RWE to develop recyclable wind turbine blades",
+    "title_zh": "Nordex和RWE将开发可回收的风力涡轮机叶片",
+    "url": "https://www.windpowermonthly.com/article/1976790/nordex-rwe-develop-recyclable-wind-turbine-blades",
+    "source": "Wind Power Monthly",
+    "category": "风电",
+    "pub_ts": "2026-12-03T11:55:44+00:00"
+  },
+  "616ec33d00df": {
+    "id": "616ec33d00df",
+    "title_en": "Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9",
+    "title_zh": "澳大利亚在CIS招标9中授予2.66GW太阳能光伏、7个太阳能+储能项目",
+    "url": "https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T11:55:19+00:00"
+  },
+  "83220954a1fe": {
+    "id": "83220954a1fe",
+    "title_en": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
+    "title_zh": "Verse声称行业首创，因为NVIDIA网格信号触发了AI数据中心应用的电池存储调度",
+    "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
+    "source": "Energy Storage News",
+    "category": "储能",
+    "pub_ts": "2026-12-03T11:45:32+00:00"
+  },
+  "480d648c3d17": {
+    "id": "480d648c3d17",
+    "title_en": "Companies charged over safety breaches after wind turbine fire probe",
+    "title_zh": "风力涡轮机火灾调查后，公司被指控违反安全规定",
+    "url": "https://www.windpowermonthly.com/article/1976787/companies-charged-safety-breaches-wind-turbine-fire-probe",
+    "source": "Wind Power Monthly",
+    "category": "风电",
+    "pub_ts": "2026-12-03T11:40:26+00:00"
+  },
+  "21ef42fbffa6": {
+    "id": "21ef42fbffa6",
+    "title_en": "Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station",
+    "title_zh": "伊利县污水泵站备用电池替代柴油",
+    "url": "https://www.powermag.com/battery-backup-replaces-diesel-at-erie-county-wastewater-pumping-station/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-03T11:39:50+00:00"
+  },
+  "e45ffddbb9a7": {
+    "id": "e45ffddbb9a7",
+    "title_en": "Costa Rica study proposes roadmap for energy communities",
+    "title_zh": "哥斯达黎加研究提出能源社区路线图",
+    "url": "https://www.pv-magazine.com/2026/12/03/costa-rica-study-proposes-roadmap-for-energy-communities/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T11:30:00+00:00"
+  },
+  "e71002f41607": {
+    "id": "e71002f41607",
+    "title_en": "France to Announce Eight New Nuclear Reactors in Major Atomic Power Push",
+    "title_zh": "法国宣布在主要的原子能推动下建造八座新的核反应堆",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/France-to-Announce-Eight-New-Nuclear-Reactors-in-Major-Atomic-Power-Push.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-03T11:00:00+00:00"
+  },
+  "e48dc4a22c13": {
+    "id": "e48dc4a22c13",
+    "title_en": "Japan’s aging solar fleet should add batteries before FIT support ends",
+    "title_zh": "日本老化的太阳能车队应在FIT支持结束前添加电池",
+    "url": "https://www.pv-magazine.com/2026/12/03/japans-aging-solar-fleet-should-add-batteries-before-fit-support-ends/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T10:30:00+00:00"
+  },
+  "213f9e6ef24b": {
+    "id": "213f9e6ef24b",
+    "title_en": "BlackRock-led consortium completes US$10.7 billion AES acquisition",
+    "title_zh": "贝莱德牵头财团完成107亿美元AES收购",
+    "url": "https://www.pv-tech.org/blackrock-led-consortium-completes-us10-7-billion-aes-acquisition/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T10:14:18+00:00"
+  },
+  "72e85c0d164d": {
+    "id": "72e85c0d164d",
+    "title_en": "Hithium presents energy storage solutions for AIDC and other markets at RE+ 26",
+    "title_zh": "Hithium在RE+26上为AIDC和其他市场提供储能解决方案",
+    "url": "https://www.pv-magazine.com/2026/12/03/hithium-presents-energy-storage-solutions-for-aidc-and-other-markets-at-re-26/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T10:00:00+00:00"
+  },
+  "f8ed492efa19": {
+    "id": "f8ed492efa19",
+    "title_en": "DNV: BESS industry evolution makes technical due diligence ‘more important than ever’",
+    "title_zh": "DNV：BESS行业的发展使技术尽职调查“比以往任何时候都更重要”",
+    "url": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
+    "source": "Energy Storage News",
+    "category": "储能",
+    "pub_ts": "2026-12-03T09:52:00+00:00"
+  },
+  "8d373eb84672": {
+    "id": "8d373eb84672",
+    "title_en": "Brazil’s first battery capacity auction awards 2.17 GW at 53.58% discount",
+    "title_zh": "巴西首次电池容量拍卖以53.58%的折扣获得2.17吉瓦的奖励",
+    "url": "https://www.pv-magazine.com/2026/12/03/brazils-first-battery-capacity-auction-awards-2-17-gw-at-53-58-discount/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T09:46:01+00:00"
+  },
+  "882c5dd6c992": {
+    "id": "882c5dd6c992",
+    "title_en": "EU Innovation Fund allocates $587m to heat and hydrogen projects",
+    "title_zh": "欧盟创新基金拨款5.87亿美元用于热能和氢气项目",
+    "url": "https://www.energymonitor.ai/news/eu-innovation-fund-allocates-hydrogen/",
+    "source": "Energy Monitor",
+    "category": "综合",
+    "pub_ts": "2026-12-03T09:45:01+00:00"
+  },
+  "1d10a6a1b83b": {
+    "id": "1d10a6a1b83b",
+    "title_en": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+    "title_zh": "这款复古电动摩托车将65英里/小时的性能整合到一个轻便、实惠的包装中",
+    "url": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-03T09:44:56+00:00"
+  },
+  "4a9639c77a92": {
+    "id": "4a9639c77a92",
+    "title_en": "Washington will push homeowners to install heat pumps when ACs break",
+    "title_zh": "当空调坏了，华盛顿将敦促房主安装热泵",
+    "url": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
+    "source": "Canary Media",
+    "category": "综合",
+    "pub_ts": "2026-12-03T09:00:00+00:00"
+  },
+  "364a6e9f5164": {
+    "id": "364a6e9f5164",
+    "title_en": "NESO announces new battery and stability deals targeting $11bn saving",
+    "title_zh": "NESO宣布新的电池和稳定性协议，旨在节省110亿美元",
+    "url": "https://www.energymonitor.ai/news/neso-announces-new-battery-stability-deals/",
+    "source": "Energy Monitor",
+    "category": "综合",
+    "pub_ts": "2026-12-03T08:21:31+00:00"
+  },
+  "0e19f6e248e1": {
+    "id": "0e19f6e248e1",
+    "title_en": "Section 232 explained: Will it boost US PV manufacturing?",
+    "title_zh": "第232节解释：这会促进美国光伏制造业的发展吗？",
+    "url": "https://www.pv-tech.org/section-232-boost-pv-manufacturing-usa/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T08:09:17+00:00"
+  },
+  "f365d0d87331": {
+    "id": "f365d0d87331",
+    "title_en": "Analysis: The China question – can Europe reconcile cheaper energy with security and trade concerns?",
+    "title_zh": "分析：中国问题——欧洲能否调和廉价能源与安全和贸易问题？",
+    "url": "https://www.windpowermonthly.com/article/1976690/analysis-china-question-%E2%80%93-europe-reconcile-cheaper-energy-security-trade-concerns",
+    "source": "Wind Power Monthly",
+    "category": "风电",
+    "pub_ts": "2026-12-03T08:00:00+00:00"
+  },
+  "00db0baf900b": {
+    "id": "00db0baf900b",
+    "title_en": "VIDEO: Choosing and negotiating with your BESS optimiser",
+    "title_zh": "视频：选择并与BESS优化器协商",
+    "url": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
+    "source": "Energy Storage News",
+    "category": "储能",
+    "pub_ts": "2026-12-03T07:48:51+00:00"
+  },
+  "64538b327d9e": {
+    "id": "64538b327d9e",
+    "title_en": "Hawaii Imports Fuel to Supplement Its Lone Oil Refinery",
+    "title_zh": "夏威夷进口燃料以补充其孤立的炼油厂",
+    "url": "https://cleantechnica.com/2026/12/02/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T04:35:05+00:00"
+  },
+  "e11829346014": {
+    "id": "e11829346014",
+    "title_en": "2026 Ride Rewind: Look Back on Your Year with Waymo",
+    "title_zh": "2026骑行回顾：与Waymo一起回顾你的一年",
+    "url": "https://cleantechnica.com/2026/12/02/2026-ride-rewind-look-back-on-your-year-with-waymo/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T04:19:13+00:00"
+  },
+  "2cdc8dd1e474": {
+    "id": "2cdc8dd1e474",
+    "title_en": "Diesel No Longer Part of Trucking Future, Say Investors",
+    "title_zh": "投资者表示，柴油不再是卡车运输未来的一部分",
+    "url": "https://cleantechnica.com/2026/12/02/diesel-no-longer-part-of-trucking-future-say-investors/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T03:18:23+00:00"
+  },
+  "1e88e1f4b3eb": {
+    "id": "1e88e1f4b3eb",
+    "title_en": "Misconceptions About Freight Transport Growth",
+    "title_zh": "关于货运增长的误解",
+    "url": "https://cleantechnica.com/2026/12/02/misconceptions-about-freight-transport-growth/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T02:59:26+00:00"
+  },
+  "bf26c74602e9": {
+    "id": "bf26c74602e9",
+    "title_en": "Forget Antalya: London Is Where The EU Really Has To Stand Its Ground",
+    "title_zh": "忘记安塔利亚：伦敦是欧盟真正必须坚守立场的地方",
+    "url": "https://cleantechnica.com/2026/12/02/forget-antalya-london-is-where-the-eu-really-has-to-stand-its-ground/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T02:42:38+00:00"
+  },
+  "b2079e6278a7": {
+    "id": "b2079e6278a7",
+    "title_en": "Energy permitting reform could reshape the U.S. solar market, but with trade-offs",
+    "title_zh": "能源许可改革可能重塑美国太阳能市场，但需要权衡",
+    "url": "https://www.solarpowerworldonline.com/2026/12/energy-permitting-reform-could-reshape-the-u-s-solar-market-but-with-trade-offs/",
+    "source": "Solar Power World",
+    "category": "太阳能",
+    "pub_ts": "2026-12-03T01:47:28+00:00"
+  },
+  "70fe9fa452ab": {
+    "id": "70fe9fa452ab",
+    "title_en": "The VEEF Loophole: A Fake Clean Car",
+    "title_zh": "VEEF漏洞：一辆假冒的清洁汽车",
+    "url": "https://cleantechnica.com/2026/12/02/the-veef-loophole-a-fake-clean-car/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T01:32:22+00:00"
+  },
+  "b1056f315bc9": {
+    "id": "b1056f315bc9",
+    "title_en": "Hot Water, Done Right: Meet the 2026 Excellence in Advanced Water Heating Award Winners",
+    "title_zh": "热水，做得好：迎接2026年先进热水奖得主",
+    "url": "https://cleantechnica.com/2026/12/02/hot-water-done-right-meet-the-2026-excellence-in-advanced-water-heating-award-winners/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-03T01:18:25+00:00"
+  },
+  "8e197fe21469": {
+    "id": "8e197fe21469",
+    "title_en": "Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct",
+    "title_zh": "Origin在澳大利亚Eraring区启动Allegro的800kWh、8小时微乳液液流电池",
+    "url": "https://www.energy-storage.news/origin-allegro-flow-battery-eraring/",
+    "source": "Energy Storage News",
+    "category": "储能",
+    "pub_ts": "2026-12-02T23:12:44+00:00"
+  },
+  "349b3f47f71a": {
+    "id": "349b3f47f71a",
+    "title_en": "In rare reversal, Idaho county overturns ban on clean energy",
+    "title_zh": "爱达荷县罕见地推翻了清洁能源禁令",
+    "url": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
+    "source": "Canary Media",
+    "category": "综合",
+    "pub_ts": "2026-12-02T22:00:00+00:00"
+  },
+  "739afa1e5123": {
+    "id": "739afa1e5123",
+    "title_en": "Transmission lines are the big winner of new permitting reform bill",
+    "title_zh": "输电线路是新许可改革法案的大赢家",
+    "url": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
+    "source": "Canary Media",
+    "category": "综合",
+    "pub_ts": "2026-12-02T21:00:00+00:00"
+  },
+  "e531cdb9c67d": {
+    "id": "e531cdb9c67d",
+    "title_en": "Another Volkswagen Group EV is on its way out in the US",
+    "title_zh": "大众汽车集团的另一款电动汽车正在美国退出市场",
+    "url": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-02T20:51:07+00:00"
+  },
+  "f90dca6987fe": {
+    "id": "f90dca6987fe",
+    "title_en": "Congress Approves Bipartisan Energy Permitting Bill, Sends Measure to Trump",
+    "title_zh": "国会批准两党能源许可法案，向特朗普发送措施",
+    "url": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-02T20:14:06+00:00"
+  },
+  "711e368e4f2e": {
+    "id": "711e368e4f2e",
+    "title_en": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+    "title_zh": "马斯克提出的特斯拉与太空探索技术公司合并的案例Terafab已经在下滑",
+    "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-02T20:11:09+00:00"
+  },
+  "5ad5e89b3600": {
+    "id": "5ad5e89b3600",
+    "title_en": "Ocean Atomics Attracts $75M in Capital and Links Up With US Navy to Advance Maritime Nuclear",
+    "title_zh": "Ocean Atomics吸引7500万美元资金，并与美国海军合作推进海上核能",
+    "url": "https://www.powermag.com/ocean-atomics-attracts-75m-in-capital-and-links-up-with-us-navy-to-advance-maritime-nuclear/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-02T19:55:51+00:00"
+  },
+  "c28f5f5eee1a": {
+    "id": "c28f5f5eee1a",
+    "title_en": "NERC, PJM Advance Computational Load Reliability Requirements as Large-Load Transfers Raise Stability Concerns",
+    "title_zh": "NERC和PJM提出了计算负载可靠性要求，因为大负载转移引起了稳定性问题",
+    "url": "https://www.powermag.com/nerc-pjm-advance-computational-load-reliability-requirements-as-large-load-transfers-raise-stability-concerns/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-02T19:25:29+00:00"
+  },
+  "83b33202aeb9": {
+    "id": "83b33202aeb9",
+    "title_en": "Groups Form U.S. Renewable Energy Giant in $375-Million Deal",
+    "title_zh": "集团以3.75亿美元收购美国可再生能源巨头",
+    "url": "https://www.powermag.com/groups-form-u-s-renewable-energy-giant-in-375-million-deal/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-02T19:23:31+00:00"
+  },
+  "59fea1d9373b": {
+    "id": "59fea1d9373b",
+    "title_en": "China’s Data Center Boom Goes Where Power Is Cheap",
+    "title_zh": "中国数据中心的繁荣走向电力廉价的地方",
+    "url": "https://about.bnef.com/insights/data-centers/china-data-center-market-power-growth/",
+    "source": "Bloomberg NEF",
+    "category": "综合",
+    "pub_ts": "2026-12-02T19:15:44+00:00"
+  },
+  "378dc5e614ed": {
+    "id": "378dc5e614ed",
+    "title_en": "Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electric kids dirt bike $300 low, more",
+    "title_zh": "Anker Cyber Week E10全屋备份系统特价3799美元起，Hiboy DK1电动儿童越野自行车300美元低，更多",
+    "url": "https://electrek.co/2026/12/02/anker-cyber-week-e10-whole-home-backup-system-hiboy-dk1-electric-kids-dirt-bike-more/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-02T19:00:00+00:00"
+  },
+  "b5185f8a856c": {
+    "id": "b5185f8a856c",
+    "title_en": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say",
+    "title_zh": "消息人士称，随着通用汽车下个月停产，售价3万美元的雪佛兰博尔特电动汽车即将消失",
+    "url": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-02T18:48:38+00:00"
+  },
+  "2d97e0b0a753": {
+    "id": "2d97e0b0a753",
+    "title_en": "Exclusive: ARPA-E Launches FASTER to Accelerate the Discovery of Breakthrough Energy Technologies",
+    "title_zh": "独家：ARPA-E推出FASTER，加速突破性能源技术的发现",
+    "url": "https://www.powermag.com/exclusive-arpa-e-launches-faster-to-accelerate-the-discovery-of-breakthrough-energy-technologies/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-02T17:36:41+00:00"
+  },
+  "4e0b08e22e07": {
+    "id": "4e0b08e22e07",
+    "title_en": "DC council passes sweeping energy, utility reform legislation",
+    "title_zh": "区议会通过全面的能源、公用事业改革立法",
+    "url": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/",
+    "source": "Utility Dive",
+    "category": "电网",
+    "pub_ts": "2026-12-02T17:17:32+00:00"
+  },
+  "04f19d643847": {
+    "id": "04f19d643847",
+    "title_en": "Carbon Credits Outlook 2026",
+    "title_zh": "2026年碳信用展望",
+    "url": "https://about.bnef.com/insights/commodities/carbon-credits-outlook-2026/",
+    "source": "Bloomberg NEF",
+    "category": "综合",
+    "pub_ts": "2026-12-02T17:11:04+00:00"
+  },
+  "2b5e0df7db41": {
+    "id": "2b5e0df7db41",
+    "title_en": "BEV Sales In EU Eclipse Gasmobiles, Though Hybrids Hold Firm",
+    "title_zh": "BEV在欧盟Eclipse Gasmobiles的销售，尽管混合动力车保持稳定",
+    "url": "https://cleantechnica.com/2026/12/02/bev-sales-eu-beat-petrol-hybrids-us-lags/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-02T17:00:32+00:00"
+  },
+  "0fb9678b6158": {
+    "id": "0fb9678b6158",
+    "title_en": "Baywa r.e to rebrand to neo r.e and split from current shareholders",
+    "title_zh": "Baywa r.e将更名为neo r.e，并与现有股东分离",
+    "url": "https://www.pv-tech.org/baywa-r-e-rebrand-to-neo-r-e-split-from-shareholders/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-02T16:20:06+00:00"
+  },
+  "07a895ab5754": {
+    "id": "07a895ab5754",
+    "title_en": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
+    "title_zh": "随着民主党人着眼于进一步的改革，允许法案走向特朗普的办公桌",
+    "url": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
+    "source": "Utility Dive",
+    "category": "电网",
+    "pub_ts": "2026-12-02T15:46:32+00:00"
+  },
+  "6ae66a7ab34c": {
+    "id": "6ae66a7ab34c",
+    "title_en": "IPPs see power supply hedging, load management as keys to affordability",
+    "title_zh": "独立发电商将电源套期保值和负载管理视为可负担性的关键",
+    "url": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/",
+    "source": "Utility Dive",
+    "category": "电网",
+    "pub_ts": "2026-12-02T15:13:51+00:00"
+  },
+  "b25c9c23f832": {
+    "id": "b25c9c23f832",
+    "title_en": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
+    "title_zh": "安大略省将建立加拿大“第一个多公用事业灵活性市场”",
+    "url": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/",
+    "source": "Utility Dive",
+    "category": "电网",
+    "pub_ts": "2026-12-02T15:05:31+00:00"
+  },
+  "8e08fc100321": {
+    "id": "8e08fc100321",
+    "title_en": "US House approves BAAJA permitting reform bill",
+    "title_zh": "美国众议院批准BAAJA许可改革法案",
+    "url": "https://www.pv-tech.org/us-house-approves-baaja-permitting-reform-bill/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-02T14:18:31+00:00"
+  },
+  "161d318d2590": {
+    "id": "161d318d2590",
+    "title_en": "OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays",
+    "title_zh": "OCI Energy：美国政策不确定性与互联互通延迟“同样痛苦”",
+    "url": "https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/",
+    "source": "Energy Storage News",
+    "category": "储能",
+    "pub_ts": "2026-12-02T13:53:37+00:00"
+  },
+  "96ffded6b0f7": {
+    "id": "96ffded6b0f7",
+    "title_en": "India’s MNRE revises approved list of solar cell manufacturers adding Gopin’s 2GW capacity",
+    "title_zh": "印度MNRE修改了已批准的太阳能电池制造商名单，增加了Gopin的2GW容量",
+    "url": "https://www.pv-tech.org/mnres-almm-list-ii-revision-approved-solar-cell-capacity-past-15gw/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-02T13:41:48+00:00"
+  },
+  "170bb6792b34": {
+    "id": "170bb6792b34",
+    "title_en": "This US startup is testing its novel carbon-capture system in Canada",
+    "title_zh": "这家美国初创公司正在加拿大测试其新型碳捕获系统",
+    "url": "https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada",
+    "source": "Canary Media",
+    "category": "综合",
+    "pub_ts": "2026-12-02T13:00:00+00:00"
+  },
   "ea9826e9b897": {
     "id": "ea9826e9b897",
     "title_en": "BayWa r.e. to become independent company, rebrand as Neo r.e.",
@@ -98,6 +854,15 @@
     "category": "太阳能",
     "pub_ts": "2026-12-02T11:08:11+00:00"
   },
+  "de7575e1c0ff": {
+    "id": "de7575e1c0ff",
+    "title_en": "Renewables developer appoints new finance chief as restructuring continues",
+    "title_zh": "随着重组的继续，可再生能源开发商任命新的财务总监",
+    "url": "https://www.windpowermonthly.com/article/1976665/renewables-developer-appoints-new-finance-chief-restructuring-continues",
+    "source": "Wind Power Monthly",
+    "category": "风电",
+    "pub_ts": "2026-12-02T11:07:48+00:00"
+  },
   "40fe11080a4d": {
     "id": "40fe11080a4d",
     "title_en": "US solar sector braces for sweeping Section 232 tariffs",
@@ -187,6 +952,15 @@
     "source": "PV Magazine",
     "category": "太阳能",
     "pub_ts": "2026-12-02T10:07:47+00:00"
+  },
+  "ee4c6cab9bc7": {
+    "id": "ee4c6cab9bc7",
+    "title_en": "MN8 Energy completes $375m acquisition of Greenbacker",
+    "title_zh": "MN8 Energy以3.75亿美元收购Greenbacker",
+    "url": "https://www.energymonitor.ai/news/mn8-completes-acquisition-greenbacker/",
+    "source": "Energy Monitor",
+    "category": "综合",
+    "pub_ts": "2026-12-02T09:49:28+00:00"
   },
   "4f321ea7fe44": {
     "id": "4f321ea7fe44",
@@ -2582,6 +3356,15 @@
     "category": "太阳能",
     "pub_ts": "2026-11-27T12:24:37+00:00"
   },
+  "a82500e45745": {
+    "id": "a82500e45745",
+    "title_en": "Construction milestones reached at fourth Zhangzhou unit",
+    "title_zh": "漳州第四机组建设里程碑",
+    "url": "https://www.world-nuclear-news.org/articles/construction-milestones-reached-at-fourth-zhangzhou-unit",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-11-27T12:23:22+00:00"
+  },
   "bfd2db44e4d8": {
     "id": "bfd2db44e4d8",
     "title_en": "Elco launches propane air-to-water heat pumps for commercial applications",
@@ -2725,6 +3508,15 @@
     "source": "Energy Storage News",
     "category": "储能",
     "pub_ts": "2026-11-27T09:44:08+00:00"
+  },
+  "08e680690c96": {
+    "id": "08e680690c96",
+    "title_en": "Construction of pilot Elena-AM microreactor 'under way'",
+    "title_zh": "Elena AM微型反应器的试点建设正在进行中",
+    "url": "https://www.world-nuclear-news.org/articles/construction-of-pilot-elena-am-microreactor-under-way",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-11-27T09:14:56+00:00"
   },
   "f86530e8dc8d": {
     "id": "f86530e8dc8d",
@@ -3032,6 +3824,15 @@
     "category": "EV",
     "pub_ts": "2026-11-26T14:36:17+00:00"
   },
+  "fa10650ea266": {
+    "id": "fa10650ea266",
+    "title_en": "Tianwan moves step closer to becoming world's biggest nuclear power plant",
+    "title_zh": "田湾核电站离成为世界上最大的核电站又近了一步",
+    "url": "https://www.world-nuclear-news.org/articles/Tianwan-moving-step-closer-becoming-worlds-biggest-nuclear-power-plant",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-11-26T14:33:38+00:00"
+  },
   "46376505c95a": {
     "id": "46376505c95a",
     "title_en": "One Crew Member Dies as Diesel Tanker Sinks off Ibiza",
@@ -3139,6 +3940,15 @@
     "source": "PV-Tech",
     "category": "太阳能",
     "pub_ts": "2026-11-26T12:54:08+00:00"
+  },
+  "263d9f5d9903": {
+    "id": "263d9f5d9903",
+    "title_en": "Additional partners join nuclear-powered LNG ship project",
+    "title_zh": "更多合作伙伴加入核动力液化天然气船项目",
+    "url": "https://www.world-nuclear-news.org/articles/additional-partners-join-nuclear-powered-lng-ship-project",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-11-26T12:51:40+00:00"
   },
   "35bdf59a8607": {
     "id": "35bdf59a8607",
@@ -3688,815 +4498,5 @@
     "source": "PV Magazine",
     "category": "太阳能",
     "pub_ts": "2026-11-25T15:37:20+00:00"
-  },
-  "c92b2127cfd0": {
-    "id": "c92b2127cfd0",
-    "title_en": "Italy awards 16 GWh of battery storage in second auction",
-    "title_zh": "意大利在第二次拍卖中授予16GWh的电池储能",
-    "url": "https://www.pv-magazine.com/2026/11/25/italy-awards-16-gwh-of-battery-storage-in-second-auction/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T15:32:57+00:00"
-  },
-  "f3db3351c48f": {
-    "id": "f3db3351c48f",
-    "title_en": "Oil Jumps Over 2% as Saudi Arabia Downs Drones Over Ras Tanura",
-    "title_zh": "沙特阿拉伯在拉斯塔努拉上空击落无人机，油价上涨超过2%",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-Over-2-as-Saudi-Arabia-Downs-Drones-Over-Ras-Tanura.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T15:30:00+00:00"
-  },
-  "32be8eb5bd30": {
-    "id": "32be8eb5bd30",
-    "title_en": "Bright Horizon utility lands Microsoft data center deals amid Wyoming buildout",
-    "title_zh": "Bright Horizon公用事业公司在怀俄明州扩建期间与微软达成数据中心交易",
-    "url": "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-25T15:00:39+00:00"
-  },
-  "c7dbe1a66367": {
-    "id": "c7dbe1a66367",
-    "title_en": "UK Energy Bills Set to Soar 26% as Iran War Drives Up Gas Prices",
-    "title_zh": "伊朗战争推高天然气价格，英国能源账单将飙升26%",
-    "url": "https://oilprice.com/Energy/Energy-General/UK-Energy-Bills-Set-to-Soar-26-as-Iran-War-Drives-Up-Gas-Prices.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T15:00:00+00:00"
-  },
-  "1434220c3af0": {
-    "id": "1434220c3af0",
-    "title_en": "NIO targets 10,000 battery swap stations and $52B in batteries by 2030",
-    "title_zh": "NIO的目标是到2030年实现10000个电池交换站和52B美元的电池",
-    "url": "https://electrek.co/2026/11/25/nio-10000-battery-swap-stations-52-billion-batteries-2030/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-25T14:43:33+00:00"
-  },
-  "8994b15c6506": {
-    "id": "8994b15c6506",
-    "title_en": "Black Friday 2026 Green Deals Hub: e-bikes, EVs, power stations, tools, appliances, and more",
-    "title_zh": "2026年黑色星期五绿色交易中心：电动自行车、电动汽车、发电站、工具、电器等",
-    "url": "https://electrek.co/2026/11/25/black-friday-2026-green-deals-hub-e-bikes-evs-power-stations-tools-appliances-and-more/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-25T14:38:15+00:00"
-  },
-  "c2808283682e": {
-    "id": "c2808283682e",
-    "title_en": "Fluence claims US production delays under control in first earnings call under transformation strategy",
-    "title_zh": "Fluence声称，根据转型战略，在首次电话财报会议中，美国生产延迟得到控制",
-    "url": "https://www.energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-25T14:36:37+00:00"
-  },
-  "6267d3e4d456": {
-    "id": "6267d3e4d456",
-    "title_en": "2026 Q3 earnings roundup: Utilities seek to reassure investors amid election fallout",
-    "title_zh": "2026年第三季度收益综述：在选举影响下，公用事业公司寻求安抚投资者",
-    "url": "https://www.utilitydive.com/news/2026-q3-roundup-utilities-seek-to-reassure-investors-amid-election-fallout/875726/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-25T14:22:42+00:00"
-  },
-  "46685e63664d": {
-    "id": "46685e63664d",
-    "title_en": "Tesla Is Not The Only Automaker To Join The Space Race",
-    "title_zh": "特斯拉并不是唯一一家加入太空竞赛的汽车制造商",
-    "url": "https://cleantechnica.com/2026/11/25/ford-revolution-space-race-satellites-investors-investing/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-25T14:17:51+00:00"
-  },
-  "799ab49c68a4": {
-    "id": "799ab49c68a4",
-    "title_en": "Who is SunGrid? Yukon Energy terminates elusive contractor for Canada BESS",
-    "title_zh": "SunGrid是谁？育空能源终止了加拿大BESS难以捉摸的承包商",
-    "url": "https://www.energy-storage.news/who-is-sungrid-yukon-energy-terminates-elusive-contractor-for-canada-bess/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-25T14:13:13+00:00"
-  },
-  "7a9ba5effc8c": {
-    "id": "7a9ba5effc8c",
-    "title_en": "Big Oil and Big Tech Lobby EU for Faster Gas-Fired Data Center Permits",
-    "title_zh": "大型石油和大型科技公司游说欧盟获得更快的燃气数据中心许可",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Big-Oil-and-Big-Tech-Lobby-EU-for-Faster-Gas-Fired-Data-Center-Permits.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T14:00:00+00:00"
-  },
-  "9e058d3acd29": {
-    "id": "9e058d3acd29",
-    "title_en": "How to Underwrite an Orbital Solar PPA",
-    "title_zh": "如何签署轨道太阳能PPA",
-    "url": "https://www.powermag.com/how-to-underwrite-an-orbital-solar-ppa/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-11-25T13:54:03+00:00"
-  },
-  "e32208da9e2a": {
-    "id": "e32208da9e2a",
-    "title_en": "UtmoLight, UNSW achieve 19.6% efficiency for 2.81 m² perovskite solar module",
-    "title_zh": "新南威尔士大学UtmoLight公司2.81平方米钙钛矿太阳能模块的效率达到19.6%",
-    "url": "https://www.pv-magazine.com/2026/11/25/utmolight-unsw-achieve-19-6-efficiency-for-2-81-m%c2%b2-perovskite-solar-module/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T13:29:00+00:00"
-  },
-  "b447453ac9f3": {
-    "id": "b447453ac9f3",
-    "title_en": "Poweroad unveils modular LFP battery system with up to 245.76 kWh of storage",
-    "title_zh": "Poweroad推出模块化LFP电池系统，储能高达245.76千瓦时",
-    "url": "https://www.pv-magazine.com/2026/11/25/poweroad-unveils-modular-lfp-battery-system-with-up-to-245-76-kwh-of-storage/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T13:22:48+00:00"
-  },
-  "005fff104d23": {
-    "id": "005fff104d23",
-    "title_en": "UK small-scale battery deployment set to double annual record in 2026",
-    "title_zh": "英国小规模电池部署将在2026年翻一番",
-    "url": "https://www.pv-magazine.com/2026/11/25/uk-small-scale-battery-deployment-set-to-double-annual-record-in-2026/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T13:15:00+00:00"
-  },
-  "b58e99d92a71": {
-    "id": "b58e99d92a71",
-    "title_en": "Trina Storage launches genset-battery hybrid solution targeting AI data centre power demand",
-    "title_zh": "天合光能推出针对人工智能数据中心电力需求的发电机组电池混合解决方案",
-    "url": "https://www.energy-storage.news/trina-storage-launches-genset-battery-hybrid-solution-targeting-ai-data-centre-power-demand/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-25T13:12:33+00:00"
-  },
-  "2d423c0a2e81": {
-    "id": "2d423c0a2e81",
-    "title_en": "Afore unveils all-in-one propane heat pump for residential applications",
-    "title_zh": "Afore推出用于住宅应用的一体化丙烷热泵",
-    "url": "https://www.pv-magazine.com/2026/11/25/afore-unveils-all-in-one-propane-heat-pump-for-residential-applications/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T13:09:16+00:00"
-  },
-  "31f875d6ca97": {
-    "id": "31f875d6ca97",
-    "title_en": "Belgium forecast to reach 28.6 GW of solar by 2035",
-    "title_zh": "比利时预计到2035年太阳能发电量将达到28.6吉瓦",
-    "url": "https://www.pv-magazine.com/2026/11/25/belgium-forecast-to-reach-28-6-gw-of-solar-by-2035/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T13:00:00+00:00"
-  },
-  "6311ef7369fa": {
-    "id": "6311ef7369fa",
-    "title_en": "Iran War Is Pushing Record Numbers of Fuel Tankers Into Crude Trade",
-    "title_zh": "伊朗战争正在推动创纪录数量的油轮进入原油贸易",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Is-Pushing-Record-Numbers-of-Fuel-Tankers-Into-Crude-Trade.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T13:00:00+00:00"
-  },
-  "7820a37ee365": {
-    "id": "7820a37ee365",
-    "title_en": "Timing of Polish regulatory reforms has created ‘a bit of a deathtrap’ for solar developers",
-    "title_zh": "波兰监管改革的时机为太阳能开发商创造了“有点死亡陷阱”",
-    "url": "https://www.pv-tech.org/timing-polish-regulatory-reforms-bit-of-a-deathtrap-solar-pv-developers/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T12:50:24+00:00"
-  },
-  "1a504e7d784c": {
-    "id": "1a504e7d784c",
-    "title_en": "Italy’s second MACSE auction clears 12% lower than first; Enel, BW ESS/A2A and Field among winners",
-    "title_zh": "意大利第二次MACSE拍卖比第一次低12%；Enel、BW ESS/A2A和Field等获奖者",
-    "url": "https://www.energy-storage.news/italys-second-macse-auction-clears-12-lower-than-first-enel-bw-ess-a2a-and-field-among-winners/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-25T12:42:38+00:00"
-  },
-  "f30875e5dc65": {
-    "id": "f30875e5dc65",
-    "title_en": "The eight procurement considerations when buying a sodium-ion BESS",
-    "title_zh": "购买钠离子BESS时的八个采购考虑因素",
-    "url": "https://www.energy-storage.news/eight-procurement-considerations-buying-sodium-ion-bess/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-25T12:21:20+00:00"
-  },
-  "73e03d97c967": {
-    "id": "73e03d97c967",
-    "title_en": "Romanian solar acquisitions and the value of existing grid access",
-    "title_zh": "罗马尼亚太阳能收购和现有电网接入的价值",
-    "url": "https://www.pv-tech.org/romanian-solar-acquisitions-and-the-value-of-existing-grid-access/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T12:14:52+00:00"
-  },
-  "5c49d864626d": {
-    "id": "5c49d864626d",
-    "title_en": "Greenvolt Power breaks ground at its biggest US solar and battery storage project to date",
-    "title_zh": "Greenvolt Power在其迄今为止最大的美国太阳能和电池储能项目上破土动工",
-    "url": "https://www.pv-magazine.com/2026/11/25/greenvolt-power-breaks-ground-at-its-biggest-us-solar-and-battery-storage-project-to-date/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T12:00:00+00:00"
-  },
-  "b899c1dcc317": {
-    "id": "b899c1dcc317",
-    "title_en": "UK Energy Price Cap Jumps 26% in January, Highest Since 2023",
-    "title_zh": "英国1月份能源价格上限上涨26%，为2023年以来的最高水平",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Energy-Price-Cap-Jumps-26-in-January-Highest-Since-2023.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T12:00:00+00:00"
-  },
-  "4ac5cf66f8f1": {
-    "id": "4ac5cf66f8f1",
-    "title_en": "Floating wind firm Hexicon escapes liquidation – for now",
-    "title_zh": "浮动风电公司Hexicon暂时逃脱清算",
-    "url": "https://www.windpowermonthly.com/article/1976109/floating-wind-firm-hexicon-escapes-liquidation-%E2%80%93",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-11-25T11:31:38+00:00"
-  },
-  "26f915d2b9c8": {
-    "id": "26f915d2b9c8",
-    "title_en": "Grenergy inks Peru’s largest PPA for 450MW solar PV plants, launches hybrid platform",
-    "title_zh": "Grenergy签署秘鲁最大的450MW太阳能光伏发电厂购电协议，推出混合平台",
-    "url": "https://www.pv-tech.org/grenergy-peru-largest-ppa-450mw-solar-pv-hybrid-platform/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T11:26:09+00:00"
-  },
-  "894c4d8979dd": {
-    "id": "894c4d8979dd",
-    "title_en": "German agrivoltaics developer launches free tool for project planning",
-    "title_zh": "德国农业光伏开发商推出免费项目规划工具",
-    "url": "https://www.pv-magazine.com/2026/11/25/german-agrivoltaics-developer-launches-free-tool-for-project-planning/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T11:15:00+00:00"
-  },
-  "0beeba2bb6d1": {
-    "id": "0beeba2bb6d1",
-    "title_en": "Campaign aims to bring solar-plus-storage to 50,000 Indigenous homes",
-    "title_zh": "该活动旨在为50000户土著家庭提供太阳能+储能",
-    "url": "https://www.pv-magazine.com/2026/11/25/campaign-aims-to-bring-solar-plus-storage-to-50000-indigenous-homes/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T11:00:00+00:00"
-  },
-  "a9c095589742": {
-    "id": "a9c095589742",
-    "title_en": "Dangote Refinery Set to Become Africa’s Most Valuable Listed Company",
-    "title_zh": "丹格特炼油厂将成为非洲最有价值的上市公司",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Set-to-Become-Africas-Most-Valuable-Listed-Company.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T11:00:00+00:00"
-  },
-  "79228570a85d": {
-    "id": "79228570a85d",
-    "title_en": "ADB part-finances Kyrgyzstan’s first utility-scale floating PV project",
-    "title_zh": "亚行部分资助吉尔吉斯斯坦首个公用事业规模的浮动光伏项目",
-    "url": "https://www.pv-tech.org/asian-development-bank-finance-first-utility-floating-pv-kyrgyzstan/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T10:44:59+00:00"
-  },
-  "bcbffc333d69": {
-    "id": "bcbffc333d69",
-    "title_en": "Steam generators progress for Leningrad II and MBIR",
-    "title_zh": "列宁格勒II号和MBIR的蒸汽发生器进展",
-    "url": "https://www.world-nuclear-news.org/articles/steam-generator-progress-for-lenningrad-ii-and-mbir",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-11-25T10:28:15+00:00"
-  },
-  "92441e7466d5": {
-    "id": "92441e7466d5",
-    "title_en": "Entrion Wind secures French test for deep-water foundation",
-    "title_zh": "Entrion Wind确保法国深水基础测试",
-    "url": "https://www.windpowermonthly.com/article/1976091/entrion-wind-secures-french-test-deep-water-foundation",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-11-25T10:19:41+00:00"
-  },
-  "d4e438b64940": {
-    "id": "d4e438b64940",
-    "title_en": "Preview 2027: Electrification high on EU agenda, as grids and power prices remain hurdles – CATF",
-    "title_zh": "2027年展望：电气化在欧盟议程上占据重要地位，因为电网和电价仍然是障碍——CATF",
-    "url": "https://www.cleanenergywire.org/news/preview-2027-electrification-high-eu-agenda-grids-and-power-prices-remain-hurdles-catf",
-    "source": "Clean Energy Wire",
-    "category": "政策",
-    "pub_ts": "2026-11-25T10:15:57+00:00"
-  },
-  "7cf4b37f1f7d": {
-    "id": "7cf4b37f1f7d",
-    "title_en": "This miniature electric Bentley is ridiculously cool – and actually street legal",
-    "title_zh": "这款微型电动宾利非常酷，实际上是街头合法的",
-    "url": "https://electrek.co/2026/11/25/this-miniature-electric-bentley-is-ridiculously-cool-and-actually-street-legal/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-25T09:57:00+00:00"
-  },
-  "4a2d0ac792e1": {
-    "id": "4a2d0ac792e1",
-    "title_en": "JA Solar seeks injunction against LONGi over back contact patent",
-    "title_zh": "晶澳太阳能就背接触专利向隆基申请禁令",
-    "url": "https://www.pv-tech.org/ja-solar-longi-patent-back-contact-injunction-united-patent-court/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T09:43:37+00:00"
-  },
-  "62ff6c1a6c6a": {
-    "id": "62ff6c1a6c6a",
-    "title_en": "Peak Energy expands Series B to $157m for sodium-ion scale-up",
-    "title_zh": "Peak Energy将B轮融资扩大到1.57亿美元，用于钠离子的扩大规模",
-    "url": "https://www.energymonitor.ai/news/peak-energy-expands-series-b/",
-    "source": "Energy Monitor",
-    "category": "综合",
-    "pub_ts": "2026-11-25T09:40:29+00:00"
-  },
-  "81da72d7ce26": {
-    "id": "81da72d7ce26",
-    "title_en": "ACEN Australia refers 1GW solar hybrid to EPBC Act as Neoen submits 600MW solar-plus-storage site",
-    "title_zh": "澳大利亚ACEN将1GW太阳能混合动力项目提交给EPBC法案，因为Neoen提交了600MW太阳能+储能项目",
-    "url": "https://www.pv-tech.org/acen-australia-refers-1gw-solar-hybrid-to-epbc-act-as-neoen-submits-600mw-solar-plus-storage-site/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T09:39:39+00:00"
-  },
-  "58ce23db5b46": {
-    "id": "58ce23db5b46",
-    "title_en": "Iran Reports Fresh Tanker Explosions as Hormuz Attacks Intensify",
-    "title_zh": "伊朗报告称，随着霍尔木兹袭击事件的加剧，新的油轮发生爆炸",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Fresh-Tanker-Explosions-as-Hormuz-Attacks-Intensify.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T09:30:00+00:00"
-  },
-  "e17fedb3fdf2": {
-    "id": "e17fedb3fdf2",
-    "title_en": "‘A flow-through effect’: Data centre demand reaches BESS equipment supply, says Eku Energy",
-    "title_zh": "“流通效应”：Eku Energy表示，数据中心需求达到BESS设备供应",
-    "url": "https://www.energy-storage.news/data-centre-demand-bess-equipment-supply-eku-energy/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-25T09:19:04+00:00"
-  },
-  "8216f9b711db": {
-    "id": "8216f9b711db",
-    "title_en": "How Bulgaria became Europe’s ‘quiet overachiever’ in solar and storage",
-    "title_zh": "保加利亚如何成为欧洲太阳能和储能领域的“安静的超级成功者”",
-    "url": "https://www.pv-tech.org/streamlined-processes-tso-support-eu-backing-bulgaria-europes-quiet-overachiever-solar-storage/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-25T09:12:43+00:00"
-  },
-  "80b2536e9e06": {
-    "id": "80b2536e9e06",
-    "title_en": "Global LNG Supply Crunch Set to Spill Into 2027",
-    "title_zh": "全球液化天然气供应危机将蔓延至2027年",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Global-LNG-Supply-Crunch-Set-to-Spill-Into-2027.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T08:30:00+00:00"
-  },
-  "bc58d8200e0e": {
-    "id": "bc58d8200e0e",
-    "title_en": "These Maine heat-pump owners will get discounted power this winter",
-    "title_zh": "这些缅因州热泵业主今年冬天将获得折扣电力",
-    "url": "https://www.canarymedia.com/articles/heat-pumps/maine-heat-pump-winter-discount",
-    "source": "Canary Media",
-    "category": "综合",
-    "pub_ts": "2026-11-25T08:30:00+00:00"
-  },
-  "c20584019a09": {
-    "id": "c20584019a09",
-    "title_en": "Uber drivers are flocking to EVs amid high gas prices",
-    "title_zh": "在高油价下，优步司机正涌向电动汽车",
-    "url": "https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs",
-    "source": "Canary Media",
-    "category": "综合",
-    "pub_ts": "2026-11-25T08:30:00+00:00"
-  },
-  "7a3d3482eae0": {
-    "id": "7a3d3482eae0",
-    "title_en": "Grenergy signs 900GWh per year renewable PPA in Peru",
-    "title_zh": "Grenergy在秘鲁签署了每年900GWh的可再生PPA",
-    "url": "https://www.energymonitor.ai/news/grenergy-signs-900gwh-ppa/",
-    "source": "Energy Monitor",
-    "category": "综合",
-    "pub_ts": "2026-11-25T07:56:09+00:00"
-  },
-  "9848f88ea4ef": {
-    "id": "9848f88ea4ef",
-    "title_en": "Tesla & SpaceX Merger Nears With Big Moves From The Boards",
-    "title_zh": "特斯拉和SpaceX的合并接近董事会的重大举措",
-    "url": "https://cleantechnica.com/2026/11/24/tesla-spacex-merger-nears-with-big-moves-from-the-boards/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-25T02:57:42+00:00"
-  },
-  "1c5cfebc97c7": {
-    "id": "1c5cfebc97c7",
-    "title_en": "The Diesel Crunch Isn’t Over Yet",
-    "title_zh": "柴油机危机尚未结束",
-    "url": "https://oilprice.com/Energy/Energy-General/The-Diesel-Crunch-Isnt-Over-Yet.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T01:00:00+00:00"
-  },
-  "867765b79799": {
-    "id": "867765b79799",
-    "title_en": "Changing of the Guard: Chinese Automakers Overtake Japanese in 6 More Markets",
-    "title_zh": "换岗：中国汽车制造商在另外6个市场超越日本",
-    "url": "https://cleantechnica.com/2026/11/24/changing-of-the-guard-chinese-automakers-overtake-japanese-in-6-more-markets/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-25T00:57:50+00:00"
-  },
-  "46919da4cd10": {
-    "id": "46919da4cd10",
-    "title_en": "Senate Investigates Vance’s Alleged Role in Venezuela Oil Deal",
-    "title_zh": "参议院调查万斯在委内瑞拉石油交易中的角色",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Senate-Investigates-Vances-Alleged-Role-in-Venezuela-Oil-Deal.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-25T00:00:00+00:00"
-  },
-  "27e94f6e878e": {
-    "id": "27e94f6e878e",
-    "title_en": "The True Cost of In-Port Emissions",
-    "title_zh": "港口排放的真实成本",
-    "url": "https://cleantechnica.com/2026/11/24/the-true-cost-of-in-port-emissions/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-24T23:59:39+00:00"
-  },
-  "464a964b6276": {
-    "id": "464a964b6276",
-    "title_en": "Washington Is Buying Its Way Out of China's Tungsten Grip",
-    "title_zh": "华盛顿正在通过购买来摆脱中国对钨的控制",
-    "url": "https://oilprice.com/Metals/Commodities/Washington-Is-Buying-Its-Way-Out-of-Chinas-Tungsten-Grip.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T23:00:00+00:00"
-  },
-  "f7e5a767c51c": {
-    "id": "f7e5a767c51c",
-    "title_en": "Digital Outages Are Rampant All Across America. Is AI to blame?",
-    "title_zh": "数字中断在美国各地肆虐。AI应该受到指责吗？",
-    "url": "https://cleantechnica.com/2026/11/24/digital-outages-are-rampant-all-across-america-is-ai-to-blame/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-24T22:25:39+00:00"
-  },
-  "cb6b2ea55f57": {
-    "id": "cb6b2ea55f57",
-    "title_en": "Cadillac’s luxury 3-row EV just got more expensive, now starting at over $80,000",
-    "title_zh": "凯迪拉克的豪华三排电动汽车刚刚变得更贵，现在起价超过8万美元",
-    "url": "https://electrek.co/2026/11/24/cadillacs-3-row-ev-more-expensive-now-starting-at-80k/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T22:20:15+00:00"
-  },
-  "134873da4097": {
-    "id": "134873da4097",
-    "title_en": "Why Trump's Flagship Lithium Project Now Costs 31% More Than Planned",
-    "title_zh": "为什么特朗普的旗舰锂项目现在的成本比计划高出31%",
-    "url": "https://oilprice.com/Metals/Commodities/Why-Trumps-Flagship-Lithium-Project-Now-Costs-31-More-Than-Planned.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T22:00:00+00:00"
-  },
-  "0aa73d2f9941": {
-    "id": "0aa73d2f9941",
-    "title_en": "US Crude Oil Inventories Inches Up as Gasoline Holds Steady",
-    "title_zh": "美国原油库存小幅上升，汽油保持稳定",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Inches-Up-as-Gasoline-Holds-Steady.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T22:00:00+00:00"
-  },
-  "ef7b6a60efdd": {
-    "id": "ef7b6a60efdd",
-    "title_en": "Where Does Texas' Data Center Boom Go From Here?",
-    "title_zh": "德克萨斯州的数据中心繁荣将从何而来？",
-    "url": "https://oilprice.com/Energy/Energy-General/Where-Does-Texas-Data-Center-Boom-Go-From-Here.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T21:00:00+00:00"
-  },
-  "2149d66cfe41": {
-    "id": "2149d66cfe41",
-    "title_en": "VW will pay EV drivers in Germany up to €720 to plug in at home",
-    "title_zh": "大众将向德国的电动汽车司机支付高达720欧元的费用，让他们在家充电",
-    "url": "https://electrek.co/2026/11/24/vw-will-pay-ev-drivers-in-germany-up-to-e720-to-plug-in-at-home/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T20:28:22+00:00"
-  },
-  "ba8b77b6db8f": {
-    "id": "ba8b77b6db8f",
-    "title_en": "Rotterdam’s Methanol Expansion Is Not an Inland Shipping Fuel Strategy",
-    "title_zh": "鹿特丹甲醇扩建不是内陆航运燃料战略",
-    "url": "https://cleantechnica.com/2026/11/24/rotterdams-methanol-expansion-is-not-an-inland-shipping-fuel-strategy/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-24T20:27:51+00:00"
-  },
-  "a606faec890b": {
-    "id": "a606faec890b",
-    "title_en": "Hyundai IONIQ 3 spotted on US roads: Is the affordable EV coming to the US? [Images]",
-    "title_zh": "现代IONIQ 3出现在美国道路上：经济实惠的电动汽车会进入美国吗？[图片]",
-    "url": "https://electrek.co/2026/11/24/hyundai-ioniq-3-spotted-us-affordable-ev-images/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T20:07:39+00:00"
-  },
-  "72ad86d4ced5": {
-    "id": "72ad86d4ced5",
-    "title_en": "Is This Tiny Oil Giant The Real Crown Jewel Of Trump’s New World Order?",
-    "title_zh": "这个石油巨头是特朗普新世界秩序的真正瑰宝吗？",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Is-This-Tiny-Oil-Giant-The-Real-Crown-Jewel-Of-Trumps-New-World-Order.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T20:00:00+00:00"
-  },
-  "063a45921ac4": {
-    "id": "063a45921ac4",
-    "title_en": "Clean Port Coalition Urges EU To Accelerate Port Electrification",
-    "title_zh": "清洁港口联盟敦促欧盟加快港口电气化",
-    "url": "https://cleantechnica.com/2026/11/24/clean-port-coalition-urges-eu-to-accelerate-port-electrification/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-24T19:22:44+00:00"
-  },
-  "9cb1a6b3bd8b": {
-    "id": "9cb1a6b3bd8b",
-    "title_en": "Toxic Port Pollution Costs Europe €2.5bn A Year In Health & Environmental Damages — Study",
-    "title_zh": "有毒港口污染每年给欧洲造成25亿欧元的健康和环境损失——研究",
-    "url": "https://cleantechnica.com/2026/11/24/toxic-port-pollution-costs-europe-e2-5bn-a-year-in-health-environmental-damages-study/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-24T19:14:35+00:00"
-  },
-  "1af54f0f0205": {
-    "id": "1af54f0f0205",
-    "title_en": "Bluetti Elite 300 power station exclusively at $1,044, ECOVACS LiDAR Pro robot mower lows from $949, GoTrax kids go kart, more",
-    "title_zh": "Bluetti Elite 300发电站独家售价1044美元，ECOVACS LiDAR Pro机器人割草机最低售价949美元，GoTrax儿童卡丁车，更多",
-    "url": "https://electrek.co/2026/11/24/bluetti-elite-300-power-station-ecovacs-lidar-pro-robot-mower-gotrax-go-kart-more/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T19:00:00+00:00"
-  },
-  "2378866b39b8": {
-    "id": "2378866b39b8",
-    "title_en": "Central Asia Pushes Ahead With Regional Electricity Market",
-    "title_zh": "中亚推进区域电力市场",
-    "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Pushes-Ahead-With-Regional-Electricity-Market.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T19:00:00+00:00"
-  },
-  "cce6ec90e698": {
-    "id": "cce6ec90e698",
-    "title_en": "Iraq Refuses to Accept OPEC+ Assessment of its Production Capacity",
-    "title_zh": "伊拉克拒绝接受欧佩克+对其产能的评估",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Refuses-to-Accept-OPEC-Assessment-of-its-Production-Capacity.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T18:30:00+00:00"
-  },
-  "012c2fe89310": {
-    "id": "012c2fe89310",
-    "title_en": "Canada’s Oilfield Services Sector Is Gearing Up for a Stronger 2027",
-    "title_zh": "加拿大油田服务业正在为2027年的强劲发展做准备",
-    "url": "https://oilprice.com/Energy/Energy-General/Canadas-Oilfield-Services-Sector-Is-Gearing-Up-for-a-Stronger-2027.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T18:00:00+00:00"
-  },
-  "e5233195544d": {
-    "id": "e5233195544d",
-    "title_en": "BYD in talks to buy Ineos’ French factory as Grenadier moves to US",
-    "title_zh": "随着Grenadier迁往美国，比亚迪正在谈判收购Ineos的法国工厂",
-    "url": "https://electrek.co/2026/11/24/byd-ineos-hambach-factory-france-grenadier-us/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T17:58:40+00:00"
-  },
-  "258ac5e122cf": {
-    "id": "258ac5e122cf",
-    "title_en": "FirstEnergy utilities get approval for $2.5B gas plant in West Virginia",
-    "title_zh": "FirstEnergy公用事业公司获得西弗吉尼亚州25亿美元天然气厂的批准",
-    "url": "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-24T17:26:49+00:00"
-  },
-  "258df214bc0e": {
-    "id": "258df214bc0e",
-    "title_en": "Two tech companies tried to reinvent the e-bike. Why DJI’s Amflow soared while Rivian’s ALSO floundered",
-    "title_zh": "两家科技公司试图重新发明电动自行车。为什么大疆的Amflow飙升，而Rivian的ALSO却举步维艰",
-    "url": "https://electrek.co/2026/11/24/two-tech-companies-tried-to-reinvent-the-e-bike-why-djis-amflow-soared-while-rivians-also-floundered/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T17:19:16+00:00"
-  },
-  "1a44152f01aa": {
-    "id": "1a44152f01aa",
-    "title_en": "90 New Vehicle Models Were Just Introduced in Colombia’s Largest Automotive Exhibition. 55 Were Electric.",
-    "title_zh": "哥伦比亚最大的汽车展览会上刚刚推出了90款新车型。55是电动的。",
-    "url": "https://cleantechnica.com/2026/11/24/90-new-vehicle-models-were-just-introduced-in-colombias-largest-automotive-exhibition-55-were-electric/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-24T17:19:11+00:00"
-  },
-  "ed5e4885e3a5": {
-    "id": "ed5e4885e3a5",
-    "title_en": "The Porsche Boxster EV is finally almost here, and it will be the most powerful 718 yet [Images]",
-    "title_zh": "保时捷Boxster EV终于来了，它将是迄今为止最强大的718[图片]",
-    "url": "https://electrek.co/2026/11/24/porsche-boxster-ev-coming-most-powerful-718-ever-images/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T17:16:08+00:00"
-  },
-  "8db56c815ec9": {
-    "id": "8db56c815ec9",
-    "title_en": "Start-up milestones for Indian plants",
-    "title_zh": "印度工厂的启动里程碑",
-    "url": "https://www.world-nuclear-news.org/articles/start-up-milestones-for-indian-plants",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-11-24T17:10:59+00:00"
-  },
-  "9e1cab2d2359": {
-    "id": "9e1cab2d2359",
-    "title_en": "Landmark NRC Construction Permit Ushers in Next Phase for Dow’s Xe-100 HTGR Nuclear Project",
-    "title_zh": "具有里程碑意义的NRC施工许可证为陶氏Xe-100高温气冷堆核项目开启下一阶段",
-    "url": "https://www.powermag.com/landmark-nrc-construction-permit-ushers-in-next-phase-for-dows-xe-100-htgr-nuclear-project/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-11-24T17:06:43+00:00"
-  },
-  "f11c734a4ba2": {
-    "id": "f11c734a4ba2",
-    "title_en": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
-    "title_zh": "CB Live：碳简报记者讨论COP31的主要成果",
-    "url": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
-    "source": "Carbon Brief",
-    "category": "政策",
-    "pub_ts": "2026-11-24T17:06:20+00:00"
-  },
-  "93683d740c76": {
-    "id": "93683d740c76",
-    "title_en": "Europe’s Gas Prices Jumped 163% in a Year",
-    "title_zh": "欧洲天然气价格一年内上涨163%",
-    "url": "https://oilprice.com/Energy/Natural-Gas/Europes-Gas-Prices-Jumped-163-in-a-Year.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T17:00:00+00:00"
-  },
-  "58c01d29ba87": {
-    "id": "58c01d29ba87",
-    "title_en": "Saudi Arabia Sees Smaller Economic Slump as More Oil Reaches Market",
-    "title_zh": "随着越来越多的石油进入市场，沙特阿拉伯的经济下滑幅度较小",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabia-Sees-Smaller-Economic-Slump-as-More-Oil-Reaches-Market.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T17:00:00+00:00"
-  },
-  "2e63f0585a87": {
-    "id": "2e63f0585a87",
-    "title_en": "COP31: Key outcomes for food, forests, oceans and nature at the UN climate talks in Antalya",
-    "title_zh": "COP31：安塔利亚联合国气候谈判关于粮食、森林、海洋和自然的主要成果",
-    "url": "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
-    "source": "Carbon Brief",
-    "category": "政策",
-    "pub_ts": "2026-11-24T16:33:18+00:00"
-  },
-  "63217e347dd5": {
-    "id": "63217e347dd5",
-    "title_en": "Trump says he ‘protected’ Musk in first term after ‘a tough incident’ – what could it be?",
-    "title_zh": "特朗普表示，在“一场艰难的事件”之后，他在第一任期内“保护”了马斯克——这可能是什么？",
-    "url": "https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T16:24:11+00:00"
-  },
-  "c69ec0aa5a67": {
-    "id": "c69ec0aa5a67",
-    "title_en": "Greenworks snow blower + shovel kits at lows from $178, Worx tools up to 45% off, Segway Navimow robot mower lows, more",
-    "title_zh": "Greenworks吹雪机+铲子套件价格从178美元起，Worx工具价格高达45%，Segway Navimow机器人割草机价格低，更多",
-    "url": "https://electrek.co/2026/11/24/greenworks-snow-blower-shovel-kits-worx-tools-segway-navimow-robot-mower-more/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T16:15:53+00:00"
-  },
-  "de9947dc3de0": {
-    "id": "de9947dc3de0",
-    "title_en": "TVA touts $1.7B data center deal under new large-load tariff",
-    "title_zh": "TVA在新的大负载关税下吹捧17亿美元的数据中心交易",
-    "url": "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-24T16:11:04+00:00"
-  },
-  "f47047cc0e8f": {
-    "id": "f47047cc0e8f",
-    "title_en": "TVA announces $1.7B data center deal under new large-load tariff",
-    "title_zh": "TVA宣布在新的大负载关税下达成17亿美元的数据中心协议",
-    "url": "https://www.utilitydive.com/news/tva-announces-17b-data-center-deal-under-new-large-load-tariff/875630/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-24T16:11:04+00:00"
-  },
-  "8ee0bb599bdc": {
-    "id": "8ee0bb599bdc",
-    "title_en": "FERC must take action to protect ratepayers from higher transmission costs in SPP",
-    "title_zh": "联邦能源管理委员会必须采取行动，保护纳税人免受SPP中更高的传输成本的影响",
-    "url": "https://www.utilitydive.com/news/spp-decision-to-prevent-transmission-competition-escalates-electric-prices/874143/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-24T16:03:19+00:00"
-  },
-  "e321613088d9": {
-    "id": "e321613088d9",
-    "title_en": "Enel buys 317MW South Carolina solar PV portfolio",
-    "title_zh": "Enel收购317MW南卡罗来纳州太阳能光伏组合",
-    "url": "https://www.pv-tech.org/enel-317mw-south-carolina-solar-pv-portfolio-acquisition/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-24T15:57:31+00:00"
-  },
-  "eae1fb612e70": {
-    "id": "eae1fb612e70",
-    "title_en": "Midterms provide clarity on data center development: Vistra CEO",
-    "title_zh": "中期计划明确了数据中心的发展：瑞致达首席执行官",
-    "url": "https://www.utilitydive.com/news/vistra-midterms-data-center-ercot-pjm/875626/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-11-24T15:54:55+00:00"
-  },
-  "14bd8fc5bda5": {
-    "id": "14bd8fc5bda5",
-    "title_en": "When Commercial Demand Takes the Lead: Rethinking Grid Planning for a New Load Era",
-    "title_zh": "当商业需求领先时：重新思考新负荷时代的电网规划",
-    "url": "https://www.powermag.com/when-commercial-demand-takes-the-lead-rethinking-grid-planning-for-a-new-load-era-2/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-11-24T15:48:27+00:00"
-  },
-  "672c0c5b4a42": {
-    "id": "672c0c5b4a42",
-    "title_en": "BYD launches the new Tang EV, a luxury 5-seat SUV with two +30″ screens for under $30,000",
-    "title_zh": "比亚迪推出新款唐电动汽车，一款豪华5座SUV，配备2+30英寸屏幕，售价不到3万美元",
-    "url": "https://electrek.co/2026/11/24/byd-launches-new-luxury-5-seat-ev-suv-two-30-screens-under-30000/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T15:40:49+00:00"
-  },
-  "ab2bbf126445": {
-    "id": "ab2bbf126445",
-    "title_en": "Nuro pulls safety drivers from Lucid Gravity Uber robotaxis in Bay Area",
-    "title_zh": "Nuro在湾区从Lucid Gravity Uber无人驾驶出租车上拉安全司机",
-    "url": "https://electrek.co/2026/11/24/nuro-lucid-gravity-uber-robotaxi-driverless-testing-bay-area/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-24T15:32:19+00:00"
-  },
-  "c0bd99dd7bf8": {
-    "id": "c0bd99dd7bf8",
-    "title_en": "EU to Seek Overhaul of UN Climate Consensus Decisions After COP31 Failure",
-    "title_zh": "COP31失败后，欧盟寻求全面改革联合国气候共识决定",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-to-Seek-Overhaul-of-UN-Climate-Consensus-Decisions-After-COP31-Failure.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T15:30:00+00:00"
-  },
-  "c4b40fe6010b": {
-    "id": "c4b40fe6010b",
-    "title_en": "Libya and Iraq Could Be the Next Big Headache for Oil Markets",
-    "title_zh": "利比亚和伊拉克可能是石油市场的下一个大头痛",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Libya-and-Iraq-Could-Be-the-Next-Big-Headache-for-Oil-Markets.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-24T15:21:00+00:00"
-  },
-  "4b1ff7e2706e": {
-    "id": "4b1ff7e2706e",
-    "title_en": "UNI-FLY Nets Helicopter Crew Change Contract for Polish Offshore Wind Farm",
-    "title_zh": "波兰海上风电场UNI-FLY Nets直升机机组人员变更合同",
-    "url": "https://www.offshorewind.biz/2026/11/24/uni-fly-nets-helicopter-crew-change-contract-for-polish-offshore-wind-farm",
-    "source": "Offshore Wind",
-    "category": "风电",
-    "pub_ts": "2026-11-24T15:00:25+00:00"
   }
 }
