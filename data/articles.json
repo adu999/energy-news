@@ -1,4 +1,76 @@
 {
+  "07098a9ee164": {
+    "id": "07098a9ee164",
+    "title_en": "Why NYC is trying to ban street-legal e-bikes",
+    "title_zh": "为什么纽约市试图禁止街头合法电动自行车",
+    "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-05T18:18:16+00:00"
+  },
+  "7f92f5f632d9": {
+    "id": "7f92f5f632d9",
+    "title_en": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
+    "title_zh": "水下风筝最终能使潮汐能商业化吗？",
+    "url": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-05T18:00:00+00:00"
+  },
+  "8bd12edd5cb2": {
+    "id": "8bd12edd5cb2",
+    "title_en": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+    "title_zh": "特朗普的太阳能镇压引发了越来越多的共和党反对",
+    "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-05T16:00:00+00:00"
+  },
+  "4949cbbdfa9b": {
+    "id": "4949cbbdfa9b",
+    "title_en": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+    "title_zh": "2027年，更多的电池动力机车驶向联合太平洋船厂",
+    "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-05T15:14:36+00:00"
+  },
+  "ebbf59072fe8": {
+    "id": "ebbf59072fe8",
+    "title_en": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
+    "title_zh": "非洲不断增长的电动摩托车制造业正在推动当地零部件贡献的增加，创造急需的就业机会，并降低骑手的成本",
+    "url": "https://cleantechnica.com/2026/12/05/africas-growing-electric-motorcycle-manufacturing-sector-is-driving-increased-local-component-contribution-creating-much-needed-jobs-and-lowering-costs-for-riders/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T14:49:40+00:00"
+  },
+  "c183b01d6c7a": {
+    "id": "c183b01d6c7a",
+    "title_en": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test",
+    "title_zh": "欧洲耗资2800万欧元的氢气卡车试验延迟、未充分利用，未能通过商业测试",
+    "url": "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-commercial-failure/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T14:47:29+00:00"
+  },
+  "794f15333394": {
+    "id": "794f15333394",
+    "title_en": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+    "title_zh": "奥克兰港获得了一个新的充电站，以及300辆特斯拉Semis",
+    "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-05T14:31:39+00:00"
+  },
+  "53647dccd636": {
+    "id": "53647dccd636",
+    "title_en": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+    "title_zh": "Motional Robotaxis现在在拉斯维加斯的优步上完全无人驾驶",
+    "url": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T13:45:18+00:00"
+  },
   "a6c5af73a11c": {
     "id": "a6c5af73a11c",
     "title_en": "‘Standalone PV is pretty much dead in Germany’",
@@ -4426,77 +4498,5 @@
     "source": "Electrek",
     "category": "EV",
     "pub_ts": "2026-11-27T13:56:48+00:00"
-  },
-  "ae38949a9595": {
-    "id": "ae38949a9595",
-    "title_en": "Greenhushing, PV prices, battery prices and the shifting bottleneck",
-    "title_zh": "绿湖兴、光伏价格、电池价格及转移瓶颈",
-    "url": "https://www.pv-magazine.com/2026/11/27/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T13:45:00+00:00"
-  },
-  "97c294abf597": {
-    "id": "97c294abf597",
-    "title_en": "The Hydrogen Stream: BP, Iberdrola start operations at Spain’s largest green hydrogen plant",
-    "title_zh": "氢流：英国石油公司和Iberdrola在西班牙最大的绿色氢气厂开始运营",
-    "url": "https://www.pv-magazine.com/2026/11/27/the-hydrogen-stream-bp-iberdrola-start-operations-at-spains-largest-green-hydrogen-plant/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T13:38:42+00:00"
-  },
-  "efee3955a4ee": {
-    "id": "efee3955a4ee",
-    "title_en": "South Sudan Readies Licensing Round to Boost Oil Production",
-    "title_zh": "南苏丹准备进行许可证发放以提高石油产量",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Sudan-Readies-Licensing-Round-to-Boost-Oil-Production.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-27T13:30:00+00:00"
-  },
-  "69d0f46d87c6": {
-    "id": "69d0f46d87c6",
-    "title_en": "Black Friday 2026 Green Deals Hub: e-bikes, EVs, power stations, tools, appliances, and more",
-    "title_zh": "2026年黑色星期五绿色交易中心：电动自行车、电动汽车、发电站、工具、电器等",
-    "url": "https://electrek.co/2026/11/27/black-friday-2026-green-deals-hub-e-bikes-evs-power-stations-tools-appliances-and-more/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-27T13:27:31+00:00"
-  },
-  "730c8a06b0f5": {
-    "id": "730c8a06b0f5",
-    "title_en": "Preview 2027: Gas to remain central to Germany’s energy mix on affordability, supply security grounds – analyst",
-    "title_zh": "2027年预测：从可负担性和供应安全的角度来看，天然气仍将是德国能源结构的核心——分析师",
-    "url": "https://www.cleanenergywire.org/news/preview-2027-gas-remain-central-germanys-energy-mix-affordability-supply-security-grounds-analyst",
-    "source": "Clean Energy Wire",
-    "category": "政策",
-    "pub_ts": "2026-11-27T12:50:47+00:00"
-  },
-  "be9dd34f8c1d": {
-    "id": "be9dd34f8c1d",
-    "title_en": "Bangladesh makes solar equipment recycling mandatory",
-    "title_zh": "孟加拉国强制要求太阳能设备回收",
-    "url": "https://www.pv-magazine.com/2026/11/27/bangladesh-makes-solar-equipment-recycling-mandatory/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T12:31:25+00:00"
-  },
-  "b48602f396b9": {
-    "id": "b48602f396b9",
-    "title_en": "Baghdad Moves to Seize Control of Kurdish Oil and Borders",
-    "title_zh": "巴格达采取行动夺取库尔德石油和边境的控制权",
-    "url": "https://oilprice.com/Energy/Energy-General/Baghdad-Moves-to-Seize-Control-of-Kurdish-Oil-and-Borders.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-27T12:30:00+00:00"
-  },
-  "f38b0f87786a": {
-    "id": "f38b0f87786a",
-    "title_en": "The Next Hormuz?",
-    "title_zh": "下一个霍尔木兹？",
-    "url": "https://oilprice.com/Energy/Energy-General/The-Next-Hormuz.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-27T12:30:00+00:00"
   }
 }
