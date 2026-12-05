@@ -1,4 +1,130 @@
 {
+  "69d0ab42827e": {
+    "id": "69d0ab42827e",
+    "title_en": "NIO Sales Down 5%",
+    "title_zh": "NIO销量下降5%",
+    "url": "https://cleantechnica.com/2026/12/04/nio-sales-down-5/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T02:19:32+00:00"
+  },
+  "72946c6ed0ce": {
+    "id": "72946c6ed0ce",
+    "title_en": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!",
+    "title_zh": "XPENG销售额飙升63%，打破了前一个月的最佳表现！",
+    "url": "https://cleantechnica.com/2026/12/04/xpeng-sales-soar-63-shattering-previous-monthly-best/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T01:56:48+00:00"
+  },
+  "ce6fc59dac17": {
+    "id": "ce6fc59dac17",
+    "title_en": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
+    "title_zh": "下一篇：驾驶的未来-它会像GTA 6一样吗？",
+    "url": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T01:29:43+00:00"
+  },
+  "8b8af9f57808": {
+    "id": "8b8af9f57808",
+    "title_en": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift",
+    "title_zh": "“土拨鼠日”气候谈判让航运业陷入困境",
+    "url": "https://cleantechnica.com/2026/12/04/groundhog-day-climate-talks-leave-shipping-industry-adrift/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T00:30:51+00:00"
+  },
+  "9650ffb4bf6d": {
+    "id": "9650ffb4bf6d",
+    "title_en": "EU-UK TCA: The Failed Litmus Test for “Made in Europe”",
+    "title_zh": "欧盟-英国TCA：“欧洲制造”的石蕊测试失败",
+    "url": "https://cleantechnica.com/2026/12/04/eu-uk-tca-the-failed-litmus-test-for-made-in-europe/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T00:19:50+00:00"
+  },
+  "bb5baa0bbc05": {
+    "id": "bb5baa0bbc05",
+    "title_en": "Trump Pardons 9 More Diesel Mechanics Convicted of Tampering with Truck Pollution Controls",
+    "title_zh": "特朗普赦免了9名被判篡改卡车污染控制的柴油机机械师",
+    "url": "https://cleantechnica.com/2026/12/04/trump-pardons-9-more-diesel-mechanics-convicted-of-tampering-with-truck-pollution-controls/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T00:11:23+00:00"
+  },
+  "4b53e7f8ccfb": {
+    "id": "4b53e7f8ccfb",
+    "title_en": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
+    "title_zh": "在行动中捕捉树枝状晶体：EPR-on-a-Chip为电池打开了一扇新窗户",
+    "url": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T00:02:00+00:00"
+  },
+  "b2d3bc4b0cc0": {
+    "id": "b2d3bc4b0cc0",
+    "title_en": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
+    "title_zh": "三星SDI从其Stellantis工厂运送了第一批美国制造的LFP电池",
+    "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-04T23:34:18+00:00"
+  },
+  "f21a9e1f9f61": {
+    "id": "f21a9e1f9f61",
+    "title_en": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
+    "title_zh": "麻省理工学院锂法在17种岩石类型中提取率超过95%",
+    "url": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-04T23:00:00+00:00"
+  },
+  "19285edf520c": {
+    "id": "19285edf520c",
+    "title_en": "Colorado’s largest solar farm is now online",
+    "title_zh": "科罗拉多州最大的太阳能发电厂现已上线",
+    "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-04T22:34:56+00:00"
+  },
+  "1ecab99ea555": {
+    "id": "1ecab99ea555",
+    "title_en": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
+    "title_zh": "自税收抵免结束以来，电动汽车价格下跌前10位：现代IONIQ 5以7350美元的节省领先",
+    "url": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-04T21:58:04+00:00"
+  },
+  "6297ab8127c2": {
+    "id": "6297ab8127c2",
+    "title_en": "XPENG Improves Driver Efficiency With Turing AI Co-Driving & VLA Adaptive Deceleration",
+    "title_zh": "XPENG通过图灵AI协同驾驶和VLA自适应减速提高驾驶员效率",
+    "url": "https://cleantechnica.com/2026/12/04/xpeng-improves-driver-efficiency-with-turing-ai-co-driving-vla-adaptive-deceleration/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-04T21:03:20+00:00"
+  },
+  "380abbd18afb": {
+    "id": "380abbd18afb",
+    "title_en": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
+    "title_zh": "一份新的太空采矿报告发现，地球上的矿石击败了大多数小行星",
+    "url": "https://oilprice.com/Metals/Commodities/Earths-Ores-Beat-Most-Asteroids-a-New-Space-Mining-Report-Finds.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-04T21:00:00+00:00"
+  },
+  "6d819ffdd7c0": {
+    "id": "6d819ffdd7c0",
+    "title_en": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
+    "title_zh": "播客：埃隆·马斯克在股东大会上让特斯拉律师紧张",
+    "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-04T20:49:17+00:00"
+  },
   "bf87c8e9a9e2": {
     "id": "bf87c8e9a9e2",
     "title_en": "MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more",
@@ -4372,131 +4498,5 @@
     "source": "PV Magazine",
     "category": "太阳能",
     "pub_ts": "2026-11-27T11:15:00+00:00"
-  },
-  "d256972bb029": {
-    "id": "d256972bb029",
-    "title_en": "Chinese PV Industry Brief: China hits 1.33 TW of cumulative solar capacity",
-    "title_zh": "中国光伏产业简报：中国累计太阳能发电量达到1.33TW",
-    "url": "https://www.pv-magazine.com/2026/11/27/chinese-pv-industry-brief-china-hits-1-33-tw-of-cumulative-solar-capacity/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T11:06:15+00:00"
-  },
-  "9436754aa9d2": {
-    "id": "9436754aa9d2",
-    "title_en": "Vena Energy secures US$113 million loan for 114MW Indonesia portfolio",
-    "title_zh": "Vena Energy为印尼114MW的投资组合获得1.13亿美元贷款",
-    "url": "https://www.pv-tech.org/vena-energy-us113-million-loan-114mw-indonesia-portfolio/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T10:48:30+00:00"
-  },
-  "654774417f8a": {
-    "id": "654774417f8a",
-    "title_en": "New record for UK rooftop solar, more growth predicted",
-    "title_zh": "英国屋顶太阳能创下新纪录，预计将有更多增长",
-    "url": "https://www.pv-magazine.com/2026/11/27/new-record-for-uk-rooftop-solar-more-growth-predicted/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T10:45:36+00:00"
-  },
-  "0ca6061d147c": {
-    "id": "0ca6061d147c",
-    "title_en": "Strong El Niño coincides with uneven October solar resource across South America",
-    "title_zh": "强烈的厄尔尼诺现象与南美洲10月太阳能资源的不平衡相吻合",
-    "url": "https://www.pv-magazine.com/2026/11/27/strong-el-nino-coincides-with-uneven-october-solar-resource-across-south-america/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T10:45:00+00:00"
-  },
-  "0f74cd83157f": {
-    "id": "0f74cd83157f",
-    "title_en": "Round up: South-east European wind market gathers pace",
-    "title_zh": "综述：东南欧风电市场加快步伐",
-    "url": "https://www.windpowermonthly.com/article/1976316/round-up-south-east-european-wind-market-gathers-pace",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-11-27T10:18:37+00:00"
-  },
-  "c4b78fdb1c26": {
-    "id": "c4b78fdb1c26",
-    "title_en": "Rezolv Energy selects Vestas for 292.5MW Romanian wind project",
-    "title_zh": "Rezolv Energy选择维斯塔斯建设292.5MW罗马尼亚风电项目",
-    "url": "https://www.energymonitor.ai/news/rezolv-energy-selects-vestas-romanian-wind/",
-    "source": "Energy Monitor",
-    "category": "综合",
-    "pub_ts": "2026-11-27T10:13:33+00:00"
-  },
-  "5df6ba1fc52c": {
-    "id": "5df6ba1fc52c",
-    "title_en": "Juniper Green Energy signs 150MW hybrid project PPA with NTPC",
-    "title_zh": "瞻博绿色能源与NTPC签署150MW混合动力项目PPA",
-    "url": "https://www.pv-tech.org/juniper-green-energy-signs-150mw-hybrid-project-ppa-with-ntpc/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T10:09:16+00:00"
-  },
-  "d92b3f2c182d": {
-    "id": "d92b3f2c182d",
-    "title_en": "BESS Industry Buzz: Battery tests questioned, hugs at RE+, IPP exit crisis and Europe’s battery race loss",
-    "title_zh": "BESS行业热议：电池测试受到质疑，RE+拥抱，IPP退出危机和欧洲电池竞赛失利",
-    "url": "https://www.energy-storage.news/bess-industry-buzz-battery-tests-questioned-hugs-at-re-ipp-exit-crisis-and-europes-battery-race-loss/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-27T09:44:08+00:00"
-  },
-  "08e680690c96": {
-    "id": "08e680690c96",
-    "title_en": "Construction of pilot Elena-AM microreactor 'under way'",
-    "title_zh": "Elena AM微型反应器的试点建设正在进行中",
-    "url": "https://www.world-nuclear-news.org/articles/construction-of-pilot-elena-am-microreactor-under-way",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-11-27T09:14:56+00:00"
-  },
-  "f86530e8dc8d": {
-    "id": "f86530e8dc8d",
-    "title_en": "‘Among the most powerful’: Alpiq seeks approval for 1.2GWh BESS in Switzerland",
-    "title_zh": "“最强大”：Alpiq寻求瑞士批准1.2GWh BESS",
-    "url": "https://www.energy-storage.news/alpiq-1-2gwh-bess-switzerland-niedergosgen/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-27T09:13:02+00:00"
-  },
-  "7bcc212ae1d5": {
-    "id": "7bcc212ae1d5",
-    "title_en": "‘Solar and energy storage belong together’: Blue Elephant buys 160MWh Dutch BESS from TPSolar",
-    "title_zh": "“太阳能和储能应该在一起”：Blue Elephant从TPSolar购买了160MWh的荷兰BESS",
-    "url": "https://www.energy-storage.news/blue-elephant-160mwh-dutch-bess-tpsolar/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-27T09:10:31+00:00"
-  },
-  "0aabe90fb448": {
-    "id": "0aabe90fb448",
-    "title_en": "Solar is coming for the No. 2 spot on China’s grid",
-    "title_zh": "太阳能将成为中国电网的第二位",
-    "url": "https://www.canarymedia.com/articles/solar/solar-no-2-china-grid",
-    "source": "Canary Media",
-    "category": "综合",
-    "pub_ts": "2026-11-27T08:30:00+00:00"
-  },
-  "9f69031263d8": {
-    "id": "9f69031263d8",
-    "title_en": "Iberdrola receives final EC approval for $5.4bn Caruna acquisition",
-    "title_zh": "Iberdrola以54亿美元收购Caruna获得欧盟委员会的最终批准",
-    "url": "https://www.energymonitor.ai/news/iberdrola-final-approval-caruna-acquisition/",
-    "source": "Energy Monitor",
-    "category": "综合",
-    "pub_ts": "2026-11-27T08:22:04+00:00"
-  },
-  "001e5cef0076": {
-    "id": "001e5cef0076",
-    "title_en": "Australia’s rooftop solar installs record 890MW in Q3 2026, says CER",
-    "title_zh": "CER表示，澳大利亚2026年第三季度屋顶太阳能安装量创下890MW的纪录",
-    "url": "https://www.pv-tech.org/australias-rooftop-solar-installs-record-890mw-q3-2026-cer/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T06:04:04+00:00"
   }
 }
