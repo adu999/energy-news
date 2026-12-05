@@ -1,4 +1,94 @@
 {
+  "a6c5af73a11c": {
+    "id": "a6c5af73a11c",
+    "title_en": "‘Standalone PV is pretty much dead in Germany’",
+    "title_zh": "“独立光伏在德国几乎已经死亡”",
+    "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T10:00:00+00:00"
+  },
+  "40749da5120c": {
+    "id": "40749da5120c",
+    "title_en": "‘We can prevent a solar Chernobyl’",
+    "title_zh": "“我们可以防止太阳切尔诺贝利”",
+    "url": "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T09:30:00+00:00"
+  },
+  "d9aeba93babb": {
+    "id": "d9aeba93babb",
+    "title_en": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+    "title_zh": "弗劳恩霍夫ISE表示，2吉瓦的电池可以抑制德国电价飙升",
+    "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T09:00:00+00:00"
+  },
+  "500a1e2350d3": {
+    "id": "500a1e2350d3",
+    "title_en": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+    "title_zh": "智利将向日本供应由绿色氢气生产的合成汽油",
+    "url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T08:30:00+00:00"
+  },
+  "b76ff4739de9": {
+    "id": "b76ff4739de9",
+    "title_en": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
+    "title_zh": "法国寻求终止3.7吉瓦太阳能上网电价合同",
+    "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T08:00:00+00:00"
+  },
+  "13a67cc57f73": {
+    "id": "13a67cc57f73",
+    "title_en": "French-Irish interconnector reaches milestone as converter station goes online",
+    "title_zh": "法国-爱尔兰互联互通达到里程碑，换流站上线",
+    "url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T07:30:00+00:00"
+  },
+  "d1c3788ff85b": {
+    "id": "d1c3788ff85b",
+    "title_en": "Emerging solar markets are being built from the rooftop down",
+    "title_zh": "新兴太阳能市场正在从屋顶向下发展",
+    "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T07:00:00+00:00"
+  },
+  "3759eb25973a": {
+    "id": "3759eb25973a",
+    "title_en": "New platform to predict prices and optimize BESS systems",
+    "title_zh": "预测价格和优化BESS系统的新平台",
+    "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T06:00:00+00:00"
+  },
+  "1ee11a1a5776": {
+    "id": "1ee11a1a5776",
+    "title_en": "Putting two and two together",
+    "title_zh": "把两个和两个放在一起",
+    "url": "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-05T05:00:00+00:00"
+  },
+  "185592cb6272": {
+    "id": "185592cb6272",
+    "title_en": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+    "title_zh": "现代汽车完成蔚山电动汽车工厂，引领未来移动制造创新",
+    "url": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-05T04:21:11+00:00"
+  },
   "69d0ab42827e": {
     "id": "69d0ab42827e",
     "title_en": "NIO Sales Down 5%",
@@ -4408,95 +4498,5 @@
     "source": "Oil Price",
     "category": "油气",
     "pub_ts": "2026-11-27T12:30:00+00:00"
-  },
-  "22c0213c67e7": {
-    "id": "22c0213c67e7",
-    "title_en": "Australia opens 5GW renewable energy tender under Capacity Investment Scheme",
-    "title_zh": "澳大利亚根据容量投资计划启动5GW可再生能源招标",
-    "url": "https://www.pv-tech.org/australia-opens-5gw-renewable-energy-tender-under-capacity-investment-scheme/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T12:24:37+00:00"
-  },
-  "a82500e45745": {
-    "id": "a82500e45745",
-    "title_en": "Construction milestones reached at fourth Zhangzhou unit",
-    "title_zh": "漳州第四机组建设里程碑",
-    "url": "https://www.world-nuclear-news.org/articles/construction-milestones-reached-at-fourth-zhangzhou-unit",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-11-27T12:23:22+00:00"
-  },
-  "bfd2db44e4d8": {
-    "id": "bfd2db44e4d8",
-    "title_en": "Elco launches propane air-to-water heat pumps for commercial applications",
-    "title_zh": "Elco推出用于商业应用的丙烷空气-水热泵",
-    "url": "https://www.pv-magazine.com/2026/11/27/elco-launches-propane-air-to-water-heat-pumps-for-commercial-applications/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T12:09:35+00:00"
-  },
-  "01285c4e9178": {
-    "id": "01285c4e9178",
-    "title_en": "Q3 2026 was highest on record for Indian rooftop solar additions, says Mercom",
-    "title_zh": "Mercom表示，2026年第三季度印度屋顶太阳能新增量创历史新高",
-    "url": "https://www.pv-tech.org/q3-2026-was-highest-on-record-for-indian-rooftop-solar-additions-says-mercom/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T12:01:36+00:00"
-  },
-  "bf7e520508fd": {
-    "id": "bf7e520508fd",
-    "title_en": "PV Chart of the Week: Where are African solar cells and modules produced?",
-    "title_zh": "本周光伏图表：非洲太阳能电池和组件在哪里生产？",
-    "url": "https://www.pv-tech.org/african-solar-cells-modules-production-us-exports/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T11:43:53+00:00"
-  },
-  "35f47799d493": {
-    "id": "35f47799d493",
-    "title_en": "Congress just passed a major e-bike safety law. Here’s what it actually means",
-    "title_zh": "国会刚刚通过了一项重要的电动自行车安全法。这是它的真正含义",
-    "url": "https://electrek.co/2026/11/27/congress-just-passed-a-major-e-bike-safety-law-heres-what-it-actually-means/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-27T11:24:13+00:00"
-  },
-  "a98abd6f7324": {
-    "id": "a98abd6f7324",
-    "title_en": "Continued operating losses for Narada Power as battery OEM falls to lowest Bankability rating",
-    "title_zh": "Narada Power持续亏损，因为电池OEM降至最低银行能力评级",
-    "url": "https://www.energy-storage.news/continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lowest-bankability-rating/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-11-27T11:20:23+00:00"
-  },
-  "2afda5c0cf82": {
-    "id": "2afda5c0cf82",
-    "title_en": "EU restrictions on inverters could cut European solar deployment by up to 6%, says Wood Mackenzie",
-    "title_zh": "Wood Mackenzie表示，欧盟对逆变器的限制可能会使欧洲的太阳能部署减少6%",
-    "url": "https://www.pv-magazine.com/2026/11/27/eu-restrictions-on-inverters-could-cut-european-solar-deployment-by-up-to-6-says-wood-mackenzie/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T11:18:46+00:00"
-  },
-  "c7a1772fed07": {
-    "id": "c7a1772fed07",
-    "title_en": "Windey enters Costa Rica with landmark wind turbine deal",
-    "title_zh": "Windey以具有里程碑意义的风力涡轮机交易进入哥斯达黎加",
-    "url": "https://www.windpowermonthly.com/article/1976324/windey-enters-costa-rica-landmark-wind-turbine-deal",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-11-27T11:18:41+00:00"
-  },
-  "56aab1ead446": {
-    "id": "56aab1ead446",
-    "title_en": "Japan battery financing adapts to inflation-linked capacity contracts",
-    "title_zh": "日本电池融资适应与通胀挂钩的产能合同",
-    "url": "https://www.pv-magazine.com/2026/11/27/japan-battery-financing-adapts-to-inflation-linked-capacity-contracts/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T11:15:00+00:00"
   }
 }
