@@ -1,4 +1,22 @@
 {
+  "147ba4949354": {
+    "id": "147ba4949354",
+    "title_en": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
+    "title_zh": "[播客]电网弹性交换：关于当今公用事业挑战的对话",
+    "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
+    "source": "Utility Dive",
+    "category": "电网",
+    "pub_ts": "2026-12-06T11:10:41+00:00"
+  },
+  "de81e6bfaf65": {
+    "id": "de81e6bfaf65",
+    "title_en": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
+    "title_zh": "全球最畅销的电动汽车——11月电动汽车市场份额为32%！",
+    "url": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-06T03:00:02+00:00"
+  },
   "0853d7cb6a74": {
     "id": "0853d7cb6a74",
     "title_en": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
@@ -4480,23 +4498,5 @@
     "source": "Electrek",
     "category": "EV",
     "pub_ts": "2026-11-27T15:11:33+00:00"
-  },
-  "71395dd90023": {
-    "id": "71395dd90023",
-    "title_en": "Graph of the Day: The World Now Makes 7 Solar Panels for Every TV",
-    "title_zh": "每日图表：世界现在为每台电视制造7块太阳能电池板",
-    "url": "https://cleantechnica.com/2026/11/27/graph-of-the-day-the-world-now-makes-7-solar-panels-for-every-tv/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-11-27T15:06:22+00:00"
-  },
-  "66664026f8b0": {
-    "id": "66664026f8b0",
-    "title_en": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts",
-    "title_zh": "特朗普敦促普京结束侵略，因为欧洲正在为美国的军事削减做准备",
-    "url": "https://oilprice.com/Geopolitics/Europe/Trump-Urges-Putin-to-End-Aggression-as-Europe-Braces-for-US-Military-Cuts.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-27T15:00:00+00:00"
   }
 }
