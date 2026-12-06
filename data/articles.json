@@ -1,4 +1,58 @@
 {
+  "0853d7cb6a74": {
+    "id": "0853d7cb6a74",
+    "title_en": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+    "title_zh": "宝马在欧洲纯电动汽车市场赢得32%的份额——10月电动汽车销售更新",
+    "url": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-06T00:43:16+00:00"
+  },
+  "14cefe7380cc": {
+    "id": "14cefe7380cc",
+    "title_en": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
+    "title_zh": "随着欧洲关闭其市场，俄罗斯接近通往中国的第二条天然气路线",
+    "url": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-06T00:00:00+00:00"
+  },
+  "2a988af6b15d": {
+    "id": "2a988af6b15d",
+    "title_en": "Xpeng puts a bullish price on its consumer humanoid robots",
+    "title_zh": "小鹏为其消费类人形机器人定价看涨",
+    "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-05T22:16:15+00:00"
+  },
+  "8cc8df9366df": {
+    "id": "8cc8df9366df",
+    "title_en": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+    "title_zh": "特朗普官员声称美国可能从奇怪的卢克石油公司交易中获得35亿美元",
+    "url": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-05T22:00:00+00:00"
+  },
+  "7088c05de100": {
+    "id": "7088c05de100",
+    "title_en": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+    "title_zh": "禁果：别克混合动力小型货车获得738马力，250英里纯电动续航里程",
+    "url": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-05T21:02:41+00:00"
+  },
+  "7451cad20890": {
+    "id": "7451cad20890",
+    "title_en": "Iran Braces for a Winter of Blackouts and Gas Shortages",
+    "title_zh": "伊朗准备迎接停电和天然气短缺的冬天",
+    "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-05T20:00:00+00:00"
+  },
   "07098a9ee164": {
     "id": "07098a9ee164",
     "title_en": "Why NYC is trying to ban street-legal e-bikes",
@@ -4444,59 +4498,5 @@
     "source": "Oil Price",
     "category": "油气",
     "pub_ts": "2026-11-27T15:00:00+00:00"
-  },
-  "b3f80478c057": {
-    "id": "b3f80478c057",
-    "title_en": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
-    "title_zh": "这可能是埃隆·马斯克说特斯拉的AI5芯片将用于Optimus的真正原因",
-    "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-27T14:48:15+00:00"
-  },
-  "dfb55ef126d5": {
-    "id": "dfb55ef126d5",
-    "title_en": "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say",
-    "title_zh": "消息人士称，美国鼓励伊拉克和委内瑞拉退出欧佩克",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-11-27T14:30:00+00:00"
-  },
-  "aa5b6768bf77": {
-    "id": "aa5b6768bf77",
-    "title_en": "Japan’s 30th solar auction allocates 27.7 MW of PV capacity",
-    "title_zh": "日本第30次太阳能拍卖分配27.7兆瓦光伏容量",
-    "url": "https://www.pv-magazine.com/2026/11/27/japans-30th-solar-auction-allocates-27-7-mw-of-pv-capacity/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T14:24:01+00:00"
-  },
-  "7d8c6a43b1b6": {
-    "id": "7d8c6a43b1b6",
-    "title_en": "Italy Taking Steps to Revive Use of Nuclear Power",
-    "title_zh": "意大利采取措施恢复使用核能",
-    "url": "https://www.powermag.com/italy-taking-steps-to-revive-use-of-nuclear-power/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-11-27T14:13:31+00:00"
-  },
-  "6a586074016e": {
-    "id": "6a586074016e",
-    "title_en": "France targeting termination of 3.5GW solar PV contracts",
-    "title_zh": "法国计划终止3.5GW太阳能光伏合同",
-    "url": "https://www.pv-tech.org/france-terminate-3-5gw-solar-pv-contracts/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-11-27T14:00:43+00:00"
-  },
-  "bfe1fee5959d": {
-    "id": "bfe1fee5959d",
-    "title_en": "Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more",
-    "title_zh": "Wheel-E播客：Juiced Scrambler Mini，还暂停电动自行车，更多",
-    "url": "https://electrek.co/2026/11/27/wheel-e-podcast-juiced-scrambler-mini-also-pauses-e-bikes-more/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-11-27T13:56:48+00:00"
   }
 }
