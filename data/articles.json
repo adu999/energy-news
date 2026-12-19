@@ -1,4 +1,40 @@
 {
+  "06a2b51dc7f0": {
+    "id": "06a2b51dc7f0",
+    "title_en": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
+    "title_zh": "澳大利亚最大的未开发天然气资源面临资金危机",
+    "url": "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-19T16:00:00+00:00"
+  },
+  "8c83be9cc1cd": {
+    "id": "8c83be9cc1cd",
+    "title_en": "Diptyque Is Just The Tip Of The Wind Power Iceberg",
+    "title_zh": "Diptyque只是风力发电冰山的一角",
+    "url": "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-shipping-emissions-vela-norsepower-neoline-gtwings/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-19T15:48:29+00:00"
+  },
+  "b3f3becff168": {
+    "id": "b3f3becff168",
+    "title_en": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
+    "title_zh": "日本希望从轨道上发射太阳能。它已经在地球上减少了2.5 TWh。",
+    "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-19T14:45:32+00:00"
+  },
+  "09cd4ccec80d": {
+    "id": "09cd4ccec80d",
+    "title_en": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+    "title_zh": "我把一个集装箱变成了一个离网太阳能棚屋。这就是它有多容易",
+    "url": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-19T14:40:00+00:00"
+  },
   "a3c416254a1a": {
     "id": "a3c416254a1a",
     "title_en": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
@@ -4462,41 +4498,5 @@
     "source": "Oil Price",
     "category": "油气",
     "pub_ts": "2026-12-11T15:36:00+00:00"
-  },
-  "af3b1b29e7cf": {
-    "id": "af3b1b29e7cf",
-    "title_en": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
-    "title_zh": "尼日利亚出售更多石油，但仍远低于200万桶/日",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-11T15:30:00+00:00"
-  },
-  "d49778bff7ef": {
-    "id": "d49778bff7ef",
-    "title_en": "Preview 2027: Germany must speed up energy digitalisation to unlock flexible and efficient system – industry",
-    "title_zh": "2027年展望：德国必须加快能源数字化，以解锁灵活高效的系统——工业",
-    "url": "https://www.cleanenergywire.org/news/preview-2027-germany-must-speed-energy-digitalisation-unlock-flexible-and-efficient-system-industry",
-    "source": "Clean Energy Wire",
-    "category": "政策",
-    "pub_ts": "2026-12-11T15:27:01+00:00"
-  },
-  "49d8781225a9": {
-    "id": "49d8781225a9",
-    "title_en": "Governments Extend Long-Haul Flight Tax Exemptions Following Airline Lobbying",
-    "title_zh": "政府在航空公司游说后延长长途航班免税期",
-    "url": "https://cleantechnica.com/2026/12/11/governments-extend-long-haul-flight-tax-exemptions-following-airline-lobbying/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-11T14:59:28+00:00"
-  },
-  "9fbf62e6a634": {
-    "id": "9fbf62e6a634",
-    "title_en": "US Army Testing More Driverless EVs Than Ever Before",
-    "title_zh": "美国陆军测试的无人驾驶电动汽车比以往任何时候都多",
-    "url": "https://cleantechnica.com/2026/12/11/driverless-evs-us-defense-army-autonomous-fleet/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-11T14:34:02+00:00"
   }
 }
