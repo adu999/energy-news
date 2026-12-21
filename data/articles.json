@@ -1,4 +1,49 @@
 {
+  "6757df624574": {
+    "id": "6757df624574",
+    "title_en": "EV sales are SURGING in Canada, up nearly 50% through Q3",
+    "title_zh": "加拿大电动汽车销量激增，截至第三季度增长近50%",
+    "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-21T01:42:29+00:00"
+  },
+  "83e92cef8083": {
+    "id": "83e92cef8083",
+    "title_en": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+    "title_zh": "霍尔木兹石油出口反弹，但代价高昂",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-21T00:00:00+00:00"
+  },
+  "f05b8d213023": {
+    "id": "f05b8d213023",
+    "title_en": "The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice?",
+    "title_zh": "2027款日产Rogue混合动力车将串行混合动力车带到了美国。不错的选择？",
+    "url": "https://cleantechnica.com/2026/12/20/the-2027-nissan-rogue-hybrid-brings-the-serial-hybrid-to-america-good-choice/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-20T23:57:07+00:00"
+  },
+  "a1e9b1f441ab": {
+    "id": "a1e9b1f441ab",
+    "title_en": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
+    "title_zh": "周日调查：你希望在这个假期打开什么？",
+    "url": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-20T22:30:00+00:00"
+  },
+  "b41cf962d27c": {
+    "id": "b41cf962d27c",
+    "title_en": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
+    "title_zh": "霍尔木兹危机如何重塑印度的能源版图",
+    "url": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-20T22:00:00+00:00"
+  },
   "ce5a80bd4319": {
     "id": "ce5a80bd4319",
     "title_en": "Printable solar film breakthrough could unlock new markets",
@@ -4453,50 +4498,5 @@
     "source": "CleanTechnica",
     "category": "综合",
     "pub_ts": "2026-12-12T03:04:05+00:00"
-  },
-  "0a982be7c0ae": {
-    "id": "0a982be7c0ae",
-    "title_en": "The Harsh Economics Behind Venezuela’s Oil Comeback",
-    "title_zh": "委内瑞拉石油复苏背后的严酷经济",
-    "url": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-11T23:00:00+00:00"
-  },
-  "5298184d56af": {
-    "id": "5298184d56af",
-    "title_en": "Fully electric cars just outsold ICE cars in China over 12 months",
-    "title_zh": "在过去的12个月里，全电动汽车在中国的销量刚刚超过ICE汽车",
-    "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-11T22:48:30+00:00"
-  },
-  "f0db2a6f5521": {
-    "id": "f0db2a6f5521",
-    "title_en": "Will America's New Permitting Law Actually Lower Your Power Bill?",
-    "title_zh": "美国的新许可法真的会降低你的电费吗？",
-    "url": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-11T22:00:00+00:00"
-  },
-  "9935cdf32966": {
-    "id": "9935cdf32966",
-    "title_en": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-    "title_zh": "丰田更大的电动SUV在某些地方降价高达6500美元",
-    "url": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-11T21:55:49+00:00"
-  },
-  "6a892cdd36d4": {
-    "id": "6a892cdd36d4",
-    "title_en": "Idaho turns to solar + storage to ease a looming power shortfall",
-    "title_zh": "爱达荷州转向太阳能+储能，以缓解迫在眉睫的电力短缺",
-    "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-11T21:48:01+00:00"
   }
 }
