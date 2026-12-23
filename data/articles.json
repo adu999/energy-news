@@ -1,4 +1,157 @@
 {
+  "775d3672098d": {
+    "id": "775d3672098d",
+    "title_en": "India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says",
+    "title_zh": "IEEFA表示，印度的独立电池储能招标面临着关税竞争的风险",
+    "url": "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
+    "source": "Energy Storage News",
+    "category": "储能",
+    "pub_ts": "2026-12-23T09:27:41+00:00"
+  },
+  "6f874f7c643c": {
+    "id": "6f874f7c643c",
+    "title_en": "Australia revives AUD 24.7 million solar recycling pilot",
+    "title_zh": "澳大利亚重启2470万澳元太阳能回收试点",
+    "url": "https://www.pv-magazine.com/2026/12/23/australia-revives-aud-24-7-million-solar-recycling-pilot/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-23T09:00:00+00:00"
+  },
+  "a6a077623754": {
+    "id": "a6a077623754",
+    "title_en": "Bosch launches developer portal for heat pump integration",
+    "title_zh": "博世推出热泵集成开发人员门户",
+    "url": "https://www.pv-magazine.com/2026/12/23/bosch-launches-developer-portal-for-heat-pump-integration/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-23T08:59:37+00:00"
+  },
+  "89e8e902cc75": {
+    "id": "89e8e902cc75",
+    "title_en": "Italy awards 5 GW of solar and wind capacity in FerX auction",
+    "title_zh": "意大利在FerX拍卖会上授予5吉瓦的太阳能和风能容量",
+    "url": "https://www.pv-magazine.com/2026/12/23/italy-awards-5-gw-of-solar-and-wind-capacity-in-ferx-auction/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-23T08:48:02+00:00"
+  },
+  "959e8661563c": {
+    "id": "959e8661563c",
+    "title_en": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
+    "title_zh": "国际能源署署长警告伊朗战争将重塑全球能源25年",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-23T08:40:00+00:00"
+  },
+  "3f283754d466": {
+    "id": "3f283754d466",
+    "title_en": "Five North Carolina towns get federal grant for clean energy microgrids",
+    "title_zh": "北卡罗来纳州的五个城镇获得了清洁能源微电网的联邦拨款",
+    "url": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids",
+    "source": "Canary Media",
+    "category": "综合",
+    "pub_ts": "2026-12-23T08:30:00+00:00"
+  },
+  "6fedde367c79": {
+    "id": "6fedde367c79",
+    "title_en": "What to read, watch, and play this holiday if you’re into clean energy",
+    "title_zh": "如果你喜欢清洁能源，这个假期该读什么、看什么、玩什么",
+    "url": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
+    "source": "Canary Media",
+    "category": "综合",
+    "pub_ts": "2026-12-23T08:30:00+00:00"
+  },
+  "bce4ddd0fe2e": {
+    "id": "bce4ddd0fe2e",
+    "title_en": "XPENG & BMW Factories Show Different Advanced Manufacturing Approaches",
+    "title_zh": "XPENG和宝马工厂展示了不同的先进制造方法",
+    "url": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-23T08:15:40+00:00"
+  },
+  "dd98836a35e7": {
+    "id": "dd98836a35e7",
+    "title_en": "Apollo to buy Shell’s stake in Silicon Ranch for $1.46bn",
+    "title_zh": "阿波罗以14.6亿美元收购壳牌在Silicon Ranch的股份",
+    "url": "https://www.energymonitor.ai/?p=159469",
+    "source": "Energy Monitor",
+    "category": "综合",
+    "pub_ts": "2026-12-23T08:06:00+00:00"
+  },
+  "d4b76346b4af": {
+    "id": "d4b76346b4af",
+    "title_en": "Shell sells US solar developer stake to investment funds",
+    "title_zh": "壳牌将美国太阳能开发商的股份出售给投资基金",
+    "url": "https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-23T08:00:00+00:00"
+  },
+  "ff31e6581221": {
+    "id": "ff31e6581221",
+    "title_en": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+    "title_zh": "伍德赛德从125亿美元的斯卡伯勒项目中运送了第一批液化天然气",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-23T07:35:00+00:00"
+  },
+  "57a8ce329e09": {
+    "id": "57a8ce329e09",
+    "title_en": "Silfab Solar seeks buyer under creditor protection",
+    "title_zh": "Silfab Solar寻求债权人保护下的买家",
+    "url": "https://www.pv-magazine.com/2026/12/23/silfab-solar-seeks-buyer-under-creditor-protection/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-23T07:30:00+00:00"
+  },
+  "0d588e6185ab": {
+    "id": "0d588e6185ab",
+    "title_en": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+    "title_zh": "油价下跌，特朗普表示不会立即对伊朗进行打击",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-23T05:38:00+00:00"
+  },
+  "3c75d1f1b5f7": {
+    "id": "3c75d1f1b5f7",
+    "title_en": "Upstream potential",
+    "title_zh": "上游潜力",
+    "url": "https://www.pv-magazine.com/2026/12/23/upstream-potential/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-23T05:00:00+00:00"
+  },
+  "ce4a79880b82": {
+    "id": "ce4a79880b82",
+    "title_en": "From 5 Cities to 15: How Waymo Scaled in 2026",
+    "title_zh": "从5个城市到15个城市：Waymo如何在2026年扩展",
+    "url": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-23T04:57:42+00:00"
+  },
+  "c611f34a4dc1": {
+    "id": "c611f34a4dc1",
+    "title_en": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
+    "title_zh": "机器人与Robotaxi相遇：现代汽车集团在拉斯维加斯发起庆祝运动式无人驾驶运营的活动",
+    "url": "https://cleantechnica.com/2026/12/22/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-23T02:38:51+00:00"
+  },
+  "518e29a79b51": {
+    "id": "518e29a79b51",
+    "title_en": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
+    "title_zh": "XPENG在广州向公众开放YOYO机器人出租车服务",
+    "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-23T01:56:39+00:00"
+  },
   "385a1012efbd": {
     "id": "385a1012efbd",
     "title_en": "Industry Surveys Point To Higher Oil for Longer",
@@ -4345,158 +4498,5 @@
     "source": "CleanTechnica",
     "category": "综合",
     "pub_ts": "2026-12-16T04:57:41+00:00"
-  },
-  "38583574387b": {
-    "id": "38583574387b",
-    "title_en": "An Addendum on Rivian Autonomy vs. Tesla Autonomy",
-    "title_zh": "Rivian Autonomy与特斯拉Autonomy的附录",
-    "url": "https://cleantechnica.com/2026/12/15/an-addendum-on-rivian-autonomy-vs-tesla-autonomy/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-16T04:53:12+00:00"
-  },
-  "a39d7fa67425": {
-    "id": "a39d7fa67425",
-    "title_en": "What is the Weakest Link? Fuel or Sprockets?",
-    "title_zh": "最薄弱的环节是什么？燃油还是链轮？",
-    "url": "https://cleantechnica.com/2026/12/15/what-is-the-weakest-link-fuel-or-sprockets/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-16T04:50:29+00:00"
-  },
-  "a79dcd925395": {
-    "id": "a79dcd925395",
-    "title_en": "Are Tesla & Rivian Competing for the Same Pie or Growing the Pie Party?",
-    "title_zh": "特斯拉和里维安是在争夺同一块馅饼，还是在发展馅饼派对？",
-    "url": "https://cleantechnica.com/2026/12/15/are-tesla-rivian-competing-for-the-same-pie-or-growing-the-pie-party/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-16T01:41:47+00:00"
-  },
-  "756afa31bd3b": {
-    "id": "756afa31bd3b",
-    "title_en": "Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds",
-    "title_zh": "佐治亚州电力公司利用联邦基金550万美元拨款部署公用事业微电网",
-    "url": "https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-12-16T01:28:18+00:00"
-  },
-  "d6ef7f7f1d26": {
-    "id": "d6ef7f7f1d26",
-    "title_en": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
-    "title_zh": "液化天然气价格飙升迫使韩国重新考虑其煤炭出口",
-    "url": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-16T01:00:00+00:00"
-  },
-  "9f2df6fa4955": {
-    "id": "9f2df6fa4955",
-    "title_en": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
-    "title_zh": "英国石油公司创纪录的收益暴露了其能源转型赌博的成本",
-    "url": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-16T00:00:00+00:00"
-  },
-  "4e746cdcebcc": {
-    "id": "4e746cdcebcc",
-    "title_en": "Washington Adopts Commercial Energy Code Amendments, Advancing Electrification & Affordability",
-    "title_zh": "华盛顿通过商业能源法修正案，推进电气化和可负担性",
-    "url": "https://cleantechnica.com/2026/12/15/washington-adopts-commercial-energy-code-amendments-advancing-electrification-affordability/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-15T23:55:03+00:00"
-  },
-  "1b75ccdeaa56": {
-    "id": "1b75ccdeaa56",
-    "title_en": "Op-Ed: Detroit is Asking Congress to Block Cars Coming from Beijing, But Why?",
-    "title_zh": "专栏：底特律要求国会阻止来自北京的汽车，但为什么？",
-    "url": "https://cleantechnica.com/2026/12/15/op-ed-detroit-is-asking-congress-to-block-cars-coming-from-beijing-but-why/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-15T23:48:09+00:00"
-  },
-  "37be45b7e7b9": {
-    "id": "37be45b7e7b9",
-    "title_en": "Widow Shares Ballad on 18th Anniversary of Kingston Coal Ash Spill, TVA Continues Burning Coal",
-    "title_zh": "寡妇在金斯顿煤灰泄漏18周年之际分享民谣，TVA继续燃烧煤炭",
-    "url": "https://cleantechnica.com/2026/12/15/widow-shares-ballad-on-18th-anniversary-of-kingston-coal-ash-spill-tva-continues-burning-coal/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-15T23:30:35+00:00"
-  },
-  "8e223536a1ba": {
-    "id": "8e223536a1ba",
-    "title_en": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
-    "title_zh": "潜在的天然气数据错误可能会使美国天然气市场看起来更紧张",
-    "url": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-15T23:00:00+00:00"
-  },
-  "80fa0816407a": {
-    "id": "80fa0816407a",
-    "title_en": "Hyundai’s next Kona could bring back the electric version after all",
-    "title_zh": "现代的下一个科纳可能会带回电动版",
-    "url": "https://electrek.co/2026/12/15/hyundais-next-kona-electric/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-15T22:09:00+00:00"
-  },
-  "568c449073a8": {
-    "id": "568c449073a8",
-    "title_en": "US Crude Oil Inventories Drop Despite Expected Build",
-    "title_zh": "尽管预期会有所增加，但美国原油库存仍有所下降",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Drop-Despite-Expected-Build.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-15T21:58:31+00:00"
-  },
-  "77693a9fddd3": {
-    "id": "77693a9fddd3",
-    "title_en": "Rivian’s R2 just got $6,000 cheaper – and more range",
-    "title_zh": "Rivian的R2刚刚便宜了6000美元，续航里程更长",
-    "url": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-15T21:25:56+00:00"
-  },
-  "69bb8847ad44": {
-    "id": "69bb8847ad44",
-    "title_en": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
-    "title_zh": "梅赛德斯-AMG的新款电动SUV绝不是典型的家庭房车[图片]",
-    "url": "https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-15T21:02:40+00:00"
-  },
-  "29f68a1d523b": {
-    "id": "29f68a1d523b",
-    "title_en": "UCLA Study Upends an Assumption About Lithium-Metal Batteries",
-    "title_zh": "加州大学洛杉矶分校的研究推翻了关于锂金属电池的假设",
-    "url": "https://oilprice.com/Energy/Energy-General/UCLA-Study-Upends-an-Assumption-About-Lithium-Metal-Batteries.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-15T21:00:00+00:00"
-  },
-  "28cfaa0e9de0": {
-    "id": "28cfaa0e9de0",
-    "title_en": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete",
-    "title_zh": "沙特阿拉伯计划废除霍尔木兹海峡",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-15T20:00:00+00:00"
-  },
-  "c8298fdf0cb1": {
-    "id": "c8298fdf0cb1",
-    "title_en": "Russian Crude at Sea Hits Record 155 Million Barrels",
-    "title_zh": "俄罗斯海上原油达到创纪录的1.55亿桶",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Crude-at-Sea-Hits-Record-155-Million-Barrels.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-15T20:00:00+00:00"
   }
 }
