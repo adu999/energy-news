@@ -1,4 +1,103 @@
 {
+  "385a1012efbd": {
+    "id": "385a1012efbd",
+    "title_en": "Industry Surveys Point To Higher Oil for Longer",
+    "title_zh": "行业调查显示油价上涨时间更长",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-23T01:00:00+00:00"
+  },
+  "4ff67448ee8e": {
+    "id": "4ff67448ee8e",
+    "title_en": "US clean energy investment plans blew past 2025’s total in just 9 months",
+    "title_zh": "美国清洁能源投资计划在短短9个月内超过了2025年的总投资额",
+    "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-23T00:33:46+00:00"
+  },
+  "3f741f3fc02e": {
+    "id": "3f741f3fc02e",
+    "title_en": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+    "title_zh": "FGE表示，尽管美国封锁，伊朗石油仍在11月通过伊拉克运输",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-23T00:00:00+00:00"
+  },
+  "33000ef73be0": {
+    "id": "33000ef73be0",
+    "title_en": "Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did",
+    "title_zh": "壳牌放弃领先的独立太阳能生产商硅牧场，因为他们当然这么做了",
+    "url": "https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-22T23:56:57+00:00"
+  },
+  "4f2e7ba9d336": {
+    "id": "4f2e7ba9d336",
+    "title_en": "PJM Energy Auction Caps at Record High Energy Prices",
+    "title_zh": "PJM能源拍卖价格创历史新高",
+    "url": "https://cleantechnica.com/2026/12/22/pjm-energy-auction-caps-at-record-high-energy-prices/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-22T22:43:59+00:00"
+  },
+  "b27165cc349c": {
+    "id": "b27165cc349c",
+    "title_en": "GM starts bringing its new AI assistant to Cadillac Lyriq drivers",
+    "title_zh": "通用汽车开始为凯迪拉克Lyriq司机带来新的人工智能助手",
+    "url": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-22T22:17:19+00:00"
+  },
+  "61452e957557": {
+    "id": "61452e957557",
+    "title_en": "BAAJA Puts Utilities’ Profit Machine Under Pressure",
+    "title_zh": "BAAJA给公用事业公司的利润机器带来压力",
+    "url": "https://oilprice.com/Energy/Energy-General/BAAJA-Puts-Utilities-Profit-Machine-Under-Pressure.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-22T22:00:00+00:00"
+  },
+  "a40617953cc2": {
+    "id": "a40617953cc2",
+    "title_en": "US Petroleum Inventories See Big Gains",
+    "title_zh": "美国石油库存大幅增长",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-22T22:00:00+00:00"
+  },
+  "d68f6fa917e9": {
+    "id": "d68f6fa917e9",
+    "title_en": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
+    "title_zh": "SEG Solar通过支持人工智能的4GW模块工厂扩大美国制造业",
+    "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory/",
+    "source": "Solar Power World",
+    "category": "太阳能",
+    "pub_ts": "2026-12-22T21:55:26+00:00"
+  },
+  "0508834f979e": {
+    "id": "0508834f979e",
+    "title_en": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
+    "title_zh": "Genesis GV90在20天内吸引了1500个订单，其中一半想要14万美元的教练门版本",
+    "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-22T21:02:47+00:00"
+  },
+  "55a839c81978": {
+    "id": "55a839c81978",
+    "title_en": "OPEC Loses Its Grip on Oil Markets After Iran War",
+    "title_zh": "伊朗战争后欧佩克失去对石油市场的控制",
+    "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-22T21:00:00+00:00"
+  },
   "6205f56d7b41": {
     "id": "6205f56d7b41",
     "title_en": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
@@ -4399,104 +4498,5 @@
     "source": "Oil Price",
     "category": "油气",
     "pub_ts": "2026-12-15T20:00:00+00:00"
-  },
-  "84444fa01501": {
-    "id": "84444fa01501",
-    "title_en": "This adorable new $16k electric mini pickup truck is actually street legal",
-    "title_zh": "这辆价值1.6万美元的可爱新电动迷你皮卡实际上是街头合法的",
-    "url": "https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-15T19:49:57+00:00"
-  },
-  "e283d231c8bc": {
-    "id": "e283d231c8bc",
-    "title_en": "Energy storage up, prices down in Q3: WoodMac/ACP",
-    "title_zh": "第三季度储能增加，价格下降：WoodMac/ACP",
-    "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-12-15T19:19:27+00:00"
-  },
-  "9155a1b6a159": {
-    "id": "9155a1b6a159",
-    "title_en": "BMW’s new i3 Touring leaks in a patent filing",
-    "title_zh": "宝马的新款i3 Touring在专利申请中泄露",
-    "url": "https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-15T19:06:26+00:00"
-  },
-  "0af78aaed916": {
-    "id": "0af78aaed916",
-    "title_en": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
-    "title_zh": "Anker SOLIX圣诞特卖：5kWh S5000电站独家940美元折扣，Segway MUXI+MUXI Pro电动自行车低价，更多",
-    "url": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-15T19:00:00+00:00"
-  },
-  "3b4d6859a69b": {
-    "id": "3b4d6859a69b",
-    "title_en": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack",
-    "title_zh": "俄罗斯在塔吉克斯坦的燃料主导地位开始瓦解",
-    "url": "https://oilprice.com/Energy/Energy-General/Russias-Fuel-Dominance-in-Tajikistan-Is-Beginning-to-Crack.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-15T19:00:00+00:00"
-  },
-  "f680e45e98f0": {
-    "id": "f680e45e98f0",
-    "title_en": "Europe's Solar Boom Stalls After a Decade of Growth",
-    "title_zh": "欧洲的太阳能繁荣在经历了十年的增长后停滞不前",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Solar-Boom-Stalls-After-a-Decade-of-Growth.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-15T18:30:00+00:00"
-  },
-  "49c2a01c2883": {
-    "id": "49c2a01c2883",
-    "title_en": "Mild Weather and U.S. LNG Send European Gas Prices Tumbling",
-    "title_zh": "温和的天气和美国液化天然气导致欧洲天然气价格暴跌",
-    "url": "https://oilprice.com/Energy/Natural-Gas/Mild-Weather-and-US-LNG-Send-European-Gas-Prices-Tumbling.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-15T18:00:00+00:00"
-  },
-  "f427e79c82e2": {
-    "id": "f427e79c82e2",
-    "title_en": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
-    "title_zh": "储氢项目教会了我们什么关于社区参与：Kit Carson首席执行官",
-    "url": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-12-15T17:32:10+00:00"
-  },
-  "6f5a8105b0f1": {
-    "id": "6f5a8105b0f1",
-    "title_en": "Standard Solar Acquires Virginia Community Solar Project from Apex",
-    "title_zh": "Standard Solar从Apex收购弗吉尼亚社区太阳能项目",
-    "url": "https://www.powermag.com/standard-solar-acquires-virginia-community-solar-project-from-apex/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-12-15T17:31:03+00:00"
-  },
-  "f3f14270aa98": {
-    "id": "f3f14270aa98",
-    "title_en": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
-    "title_zh": "比亚迪的电动GT在一天内几乎超过了豪华竞争对手2026年的销售目标",
-    "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-15T17:28:30+00:00"
-  },
-  "696e9d7792fd": {
-    "id": "696e9d7792fd",
-    "title_en": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
-    "title_zh": "问答：中国为什么加入“科西嘉”，这对航空排放意味着什么",
-    "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
-    "source": "Carbon Brief",
-    "category": "政策",
-    "pub_ts": "2026-12-15T17:10:28+00:00"
   }
 }
