@@ -1,4 +1,49 @@
 {
+  "216d63712f07": {
+    "id": "216d63712f07",
+    "title_en": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+    "title_zh": "今年圣诞节，给父母BLUETTI备用电源，让自己安心",
+    "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-24T23:00:00+00:00"
+  },
+  "eeecd2e7cfd5": {
+    "id": "eeecd2e7cfd5",
+    "title_en": "One of the US’s largest solar farms just added 2 million panels",
+    "title_zh": "美国最大的太阳能发电厂之一刚刚增加了200万块太阳能电池板",
+    "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-24T22:31:06+00:00"
+  },
+  "34221d374065": {
+    "id": "34221d374065",
+    "title_en": "Japan’s Nuclear Comeback Is Running Out of Time",
+    "title_zh": "日本的核复兴已经没有时间了",
+    "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-24T20:00:00+00:00"
+  },
+  "b2748dc04165": {
+    "id": "b2748dc04165",
+    "title_en": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
+    "title_zh": "现代新款IONIQ P电动汽车配备大屏幕和高科技驾驶室[视频]",
+    "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-24T18:40:01+00:00"
+  },
+  "ab15a6f6a786": {
+    "id": "ab15a6f6a786",
+    "title_en": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells",
+    "title_zh": "先付款，后钻探：来自350万个孤儿井的教训",
+    "url": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-24T18:20:19+00:00"
+  },
   "96408a2622c3": {
     "id": "96408a2622c3",
     "title_en": "These Zombie Energy Projects Are Rising From the Dead",
@@ -4453,50 +4498,5 @@
     "source": "Oil Price",
     "category": "油气",
     "pub_ts": "2026-12-17T09:45:00+00:00"
-  },
-  "bb494dc04d14": {
-    "id": "bb494dc04d14",
-    "title_en": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products",
-    "title_zh": "中国储能企业Dyness、Hithium以C&I、LDES和光伏储能产品为目标细分市场",
-    "url": "https://www.energy-storage.news/chinese-energy-storage-players-dyness-hithium-target-market-segments-with-ci-ldes-and-pv-storage-products/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-12-17T09:39:05+00:00"
-  },
-  "eb5811ebebaa": {
-    "id": "eb5811ebebaa",
-    "title_en": "US DOE backs Fervo’s geothermal expansion with conditional $4.8bn loan",
-    "title_zh": "美国能源部以48亿美元的有条件贷款支持Fervo的地热扩张",
-    "url": "https://www.energymonitor.ai/news/us-backs-fervo-geothermal-loan/",
-    "source": "Energy Monitor",
-    "category": "综合",
-    "pub_ts": "2026-12-17T09:37:51+00:00"
-  },
-  "ed67ed411b18": {
-    "id": "ed67ed411b18",
-    "title_en": "Onyx completes 16.64 kW solar glass installation at historic building in Spain",
-    "title_zh": "Onyx完成西班牙历史建筑16.64千瓦太阳能玻璃安装",
-    "url": "https://www.pv-magazine.com/2026/12/17/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T09:15:40+00:00"
-  },
-  "9567d50801e9": {
-    "id": "9567d50801e9",
-    "title_en": "Solar takes off at Glasgow Airport",
-    "title_zh": "太阳能在格拉斯哥机场起飞",
-    "url": "https://www.pv-magazine.com/2026/12/17/solar-takes-off-at-glasgow-airport/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T08:53:02+00:00"
-  },
-  "98b580aec029": {
-    "id": "98b580aec029",
-    "title_en": "Regulator tightens Brazil distributed solar rules and battery exports",
-    "title_zh": "监管机构收紧巴西分布式太阳能规则和电池出口",
-    "url": "https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T08:45:00+00:00"
   }
 }
