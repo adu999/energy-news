@@ -1,4 +1,31 @@
 {
+  "d695f543632b": {
+    "id": "d695f543632b",
+    "title_en": "Agrivoltaic system increases grape production at Spanish vineyard",
+    "title_zh": "Agrivoltaic系统提高了西班牙葡萄园的葡萄产量",
+    "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-25T08:30:00+00:00"
+  },
+  "394c4453aec9": {
+    "id": "394c4453aec9",
+    "title_en": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+    "title_zh": "两个月后，特斯拉的Robotaxi是否仍以每周20%的速度增长？",
+    "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-25T04:34:09+00:00"
+  },
+  "b938471605fe": {
+    "id": "b938471605fe",
+    "title_en": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
+    "title_zh": "特斯拉在圣诞节前交付了第一辆客户Cybercab",
+    "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-25T01:08:23+00:00"
+  },
   "216d63712f07": {
     "id": "216d63712f07",
     "title_en": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
@@ -4471,32 +4498,5 @@
     "source": "PV-Tech",
     "category": "太阳能",
     "pub_ts": "2026-12-17T10:40:11+00:00"
-  },
-  "36b8b77f9b8c": {
-    "id": "36b8b77f9b8c",
-    "title_en": "EU warns member states over transposing building energy rules",
-    "title_zh": "欧盟警告成员国转换建筑能源规则",
-    "url": "https://www.pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T10:11:07+00:00"
-  },
-  "9d889998cb34": {
-    "id": "9d889998cb34",
-    "title_en": "‘A shock absorber’: XL Batteries makes the case for its long-duration organic flow batteries in data centre applications",
-    "title_zh": "“减震器”：XL Batteries为其在数据中心应用中的长续航有机液流电池提供了理由",
-    "url": "https://www.energy-storage.news/a-shock-absorber-xl-batteries-makes-the-case-for-its-long-duration-organic-flow-batteries-in-data-centre-applications/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-12-17T10:05:39+00:00"
-  },
-  "1e71829fb5f2": {
-    "id": "1e71829fb5f2",
-    "title_en": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
-    "title_zh": "液化天然气价格飙升推动全球煤炭需求再创新高",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-17T09:45:00+00:00"
   }
 }
