@@ -1,4 +1,13 @@
 {
+  "85ba71f4c8fd": {
+    "id": "85ba71f4c8fd",
+    "title_en": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+    "title_zh": "Wheel-E播客：2026年最大的电动自行车相关故事",
+    "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-25T13:58:51+00:00"
+  },
   "d695f543632b": {
     "id": "d695f543632b",
     "title_en": "Agrivoltaic system increases grape production at Spanish vineyard",
@@ -3491,6 +3500,15 @@
     "category": "油气",
     "pub_ts": "2026-12-18T12:30:00+00:00"
   },
+  "b53ad9e2b869": {
+    "id": "b53ad9e2b869",
+    "title_en": "US data centre developer to evaluate Xe-100 deployment",
+    "title_zh": "美国数据中心开发商评估Xe-100部署",
+    "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-12-18T12:21:23+00:00"
+  },
   "0384d7b6d12d": {
     "id": "0384d7b6d12d",
     "title_en": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
@@ -3535,6 +3553,15 @@
     "source": "PV Magazine",
     "category": "太阳能",
     "pub_ts": "2026-12-18T11:03:32+00:00"
+  },
+  "1cb048114143": {
+    "id": "1cb048114143",
+    "title_en": "Installation of Bailong 2 containment starts",
+    "title_zh": "白龙2号安全壳安装开始",
+    "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-12-18T10:57:46+00:00"
   },
   "5bc66f06575d": {
     "id": "5bc66f06575d",
@@ -4310,6 +4337,15 @@
     "category": "油气",
     "pub_ts": "2026-12-17T14:30:00+00:00"
   },
+  "ed361e91c42b": {
+    "id": "ed361e91c42b",
+    "title_en": "First criticality for Kaleidos microreactor",
+    "title_zh": "万花筒微型反应器的首次关键性",
+    "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-12-17T14:13:42+00:00"
+  },
   "d34ddff5f126": {
     "id": "d34ddff5f126",
     "title_en": "Dracula Technologies launches organic PV integration program for connected devices",
@@ -4345,6 +4381,15 @@
     "source": "PV Magazine",
     "category": "太阳能",
     "pub_ts": "2026-12-17T13:36:35+00:00"
+  },
+  "c156e7a8384a": {
+    "id": "c156e7a8384a",
+    "title_en": "Uzbekistan holds SMR talks with Holtec and NuScale",
+    "title_zh": "乌兹别克斯坦与Holtec和NuScale举行SMR会谈",
+    "url": "https://www.world-nuclear-news.org/articles/uzbekistan-holds-smr-talks-with-holtec-and-nuscale",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-12-17T13:20:28+00:00"
   },
   "ce7e2a0df212": {
     "id": "ce7e2a0df212",
@@ -4445,58 +4490,13 @@
     "category": "油气",
     "pub_ts": "2026-12-17T12:30:00+00:00"
   },
-  "fe144d6b9180": {
-    "id": "fe144d6b9180",
-    "title_en": "Irish solar capture rates plummet to record low of 81% in 2026",
-    "title_zh": "爱尔兰太阳能捕获率在2026年暴跌至81%的历史低点",
-    "url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T12:01:19+00:00"
-  },
-  "fc114b3d1db1": {
-    "id": "fc114b3d1db1",
-    "title_en": "Solar drives generation record for UK renewables",
-    "title_zh": "太阳能驱动英国可再生能源发电记录",
-    "url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T11:58:56+00:00"
-  },
-  "47448373239b": {
-    "id": "47448373239b",
-    "title_en": "Ørsted wins UK seabed auction for 1.5GW offshore wind project",
-    "title_zh": "Ørsted赢得英国1.5GW海上风电项目海底拍卖",
-    "url": "https://www.windpowermonthly.com/article/1977968/orsted-wins-uk-seabed-auction-15gw-offshore-wind-project",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-12-17T11:40:58+00:00"
-  },
-  "1b31fd8d05b6": {
-    "id": "1b31fd8d05b6",
-    "title_en": "Ørsted’s Hornsea 3 offshore wind farm generates first power",
-    "title_zh": "Ørsted的Hornsea 3海上风电场首次发电",
-    "url": "https://www.windpowermonthly.com/article/1977956/orsteds-hornsea-3-offshore-wind-farm-generates-first-power",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-12-17T11:02:16+00:00"
-  },
-  "a63247956ee8": {
-    "id": "a63247956ee8",
-    "title_en": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
-    "title_zh": "随着石油需求的下降，中国的碳排放量将出现十年来的首次下降",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-17T11:00:00+00:00"
-  },
-  "3a7010663696": {
-    "id": "3a7010663696",
-    "title_en": "SECI tenders for 1.2GW/4.8GWh solar-plus-BESS in Ladakh",
-    "title_zh": "SECI在拉达克招标1.2GW/4.8GWh太阳能+BESS",
-    "url": "https://www.pv-tech.org/seci-invites-bids-1-2gw-4-8gwh-solar-plus-bess-ladakh/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T10:40:11+00:00"
+  "6473c9435648": {
+    "id": "6473c9435648",
+    "title_en": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
+    "title_zh": "Newcleo的非核反应堆演示器开始熔化铅",
+    "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-12-17T12:21:09+00:00"
   }
 }
