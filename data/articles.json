@@ -1,4 +1,22 @@
 {
+  "0ef660403ffd": {
+    "id": "0ef660403ffd",
+    "title_en": "7 Commodities That Could Choke the Clean Energy Boom",
+    "title_zh": "7种可能阻碍清洁能源繁荣的商品",
+    "url": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-26T16:00:00+00:00"
+  },
+  "65a52cae1e0e": {
+    "id": "65a52cae1e0e",
+    "title_en": "The world’s largest offshore wind farm just generated its first power",
+    "title_zh": "世界上最大的海上风电场刚刚发电",
+    "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-26T15:00:00+00:00"
+  },
   "42c4a6b4d9c2": {
     "id": "42c4a6b4d9c2",
     "title_en": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
@@ -4480,23 +4498,5 @@
     "source": "PV Magazine",
     "category": "太阳能",
     "pub_ts": "2026-12-17T12:43:10+00:00"
-  },
-  "e513be9ce8f4": {
-    "id": "e513be9ce8f4",
-    "title_en": "Developer Arevon raises US$566 million for in-construction California BESS project",
-    "title_zh": "开发商Arevon为在建的加州BESS项目筹集了5.66亿美元",
-    "url": "https://www.energy-storage.news/developer-arevon-raises-us566-million-for-in-construction-california-bess-project/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-12-17T12:42:29+00:00"
-  },
-  "fc69f46098d4": {
-    "id": "fc69f46098d4",
-    "title_en": "Preview 2027 - Special Dispatch from the EU, France, Poland, Italy, Croatia and Germany",
-    "title_zh": "2027年预览-来自欧盟、法国、波兰、意大利、克罗地亚和德国的特别报道",
-    "url": "https://www.cleanenergywire.org/news/preview-2027-special-dispatch-eu-france-poland-italy-croatia-and-germany",
-    "source": "Clean Energy Wire",
-    "category": "政策",
-    "pub_ts": "2026-12-17T12:36:26+00:00"
   }
 }
