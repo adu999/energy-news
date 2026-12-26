@@ -1,4 +1,22 @@
 {
+  "a3da2d21c58d": {
+    "id": "a3da2d21c58d",
+    "title_en": "World’s Largest Wind Farm Begins Operations in North Sea",
+    "title_zh": "世界上最大的风电场开始在北海运营",
+    "url": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-25T22:00:00+00:00"
+  },
+  "c14904da74d2": {
+    "id": "c14904da74d2",
+    "title_en": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+    "title_zh": "尼日利亚能成为石油强国和清洁能源领导者吗？",
+    "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-25T20:00:00+00:00"
+  },
   "85ba71f4c8fd": {
     "id": "85ba71f4c8fd",
     "title_en": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
@@ -4480,23 +4498,5 @@
     "source": "PV-Tech",
     "category": "太阳能",
     "pub_ts": "2026-12-17T12:30:51+00:00"
-  },
-  "13a69d13b825": {
-    "id": "13a69d13b825",
-    "title_en": "Shifting AI Tasks Could Help China Ease Power Constraints",
-    "title_zh": "改变人工智能任务可以帮助中国缓解电力限制",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-17T12:30:00+00:00"
-  },
-  "6473c9435648": {
-    "id": "6473c9435648",
-    "title_en": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
-    "title_zh": "Newcleo的非核反应堆演示器开始熔化铅",
-    "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-12-17T12:21:09+00:00"
   }
 }
