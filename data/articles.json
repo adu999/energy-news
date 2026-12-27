@@ -1,4 +1,40 @@
 {
+  "c0fd13ebbb46": {
+    "id": "c0fd13ebbb46",
+    "title_en": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+    "title_zh": "未来可以与农业共存：犹他州牧场主租赁1100英亩土地并兑现",
+    "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-27T18:47:10+00:00"
+  },
+  "bc4cf4662d51": {
+    "id": "bc4cf4662d51",
+    "title_en": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+    "title_zh": "比亚迪将为中国最冷的高速公路带来1500千瓦的闪充",
+    "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-27T16:36:40+00:00"
+  },
+  "aeca3227674b": {
+    "id": "aeca3227674b",
+    "title_en": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+    "title_zh": "卡车电动化的方法不止一种：沃尔沃电动半挂车开始工作",
+    "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-27T15:11:22+00:00"
+  },
+  "50f19c6e97b7": {
+    "id": "50f19c6e97b7",
+    "title_en": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+    "title_zh": "可以时用电，必须时用柴油：西门子的大型混合动力机车",
+    "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-27T14:19:55+00:00"
+  },
   "e01d3f7233b7": {
     "id": "e01d3f7233b7",
     "title_en": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
@@ -4462,41 +4498,5 @@
     "source": "PV Magazine",
     "category": "太阳能",
     "pub_ts": "2026-12-17T14:48:26+00:00"
-  },
-  "74f3b958d088": {
-    "id": "74f3b958d088",
-    "title_en": "EU Gas Bills Could Hit a Record High in 2027, IEEFA Says",
-    "title_zh": "IEEFA表示，2027年欧盟天然气账单可能创下历史新高",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-17T14:30:00+00:00"
-  },
-  "ed361e91c42b": {
-    "id": "ed361e91c42b",
-    "title_en": "First criticality for Kaleidos microreactor",
-    "title_zh": "万花筒微型反应器的首次关键性",
-    "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-12-17T14:13:42+00:00"
-  },
-  "d34ddff5f126": {
-    "id": "d34ddff5f126",
-    "title_en": "Dracula Technologies launches organic PV integration program for connected devices",
-    "title_zh": "Dracula Technologies推出连接设备的有机光伏集成计划",
-    "url": "https://www.pv-magazine.com/2026/12/17/dracula-technologies-launches-organic-pv-integration-program-for-connected-devices/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T14:10:00+00:00"
-  },
-  "aff44369d43e": {
-    "id": "aff44369d43e",
-    "title_en": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
-    "title_zh": "比亚迪以6:50从保时捷手中夺回纽伯格林生产电动汽车的记录",
-    "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-17T14:09:34+00:00"
   }
 }
