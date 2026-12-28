@@ -1,4 +1,40 @@
 {
+  "0e8b1fc4ce53": {
+    "id": "0e8b1fc4ce53",
+    "title_en": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+    "title_zh": "2027年加速发电：交叉电流挑战电网、公用事业和大负荷客户",
+    "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+    "source": "Power Magazine",
+    "category": "电力",
+    "pub_ts": "2026-12-27T22:32:08+00:00"
+  },
+  "cfc292be0139": {
+    "id": "cfc292be0139",
+    "title_en": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+    "title_zh": "新款电动宝马M3被证明比宝马M4 GT4更快[视频]",
+    "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-27T21:53:35+00:00"
+  },
+  "88d9a7b74677": {
+    "id": "88d9a7b74677",
+    "title_en": "Solaris to Deliver 20 Electric Buses to Gdynia",
+    "title_zh": "Solaris将向格丁尼亚交付20辆电动公交车",
+    "url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-27T20:43:00+00:00"
+  },
+  "403063127883": {
+    "id": "403063127883",
+    "title_en": "It’s Game On For Big Power Vs. Little Power",
+    "title_zh": "大功率与小功率的博弈",
+    "url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-27T20:25:37+00:00"
+  },
   "c0fd13ebbb46": {
     "id": "c0fd13ebbb46",
     "title_en": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
@@ -4462,41 +4498,5 @@
     "source": "PV-Tech",
     "category": "太阳能",
     "pub_ts": "2026-12-17T15:10:34+00:00"
-  },
-  "6bb7f73f58b9": {
-    "id": "6bb7f73f58b9",
-    "title_en": "China’s polysilicon producers face binding green energy quotas",
-    "title_zh": "中国多晶硅生产商面临具有约束力的绿色能源配额",
-    "url": "https://www.pv-tech.org/china-polysilicon-regulation-green-energy-consumption-operations/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T15:00:33+00:00"
-  },
-  "78235e442957": {
-    "id": "78235e442957",
-    "title_en": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
-    "title_zh": "俄罗斯致命导弹袭击掩盖了乌克兰囚犯交换的记录",
-    "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-17T15:00:00+00:00"
-  },
-  "3eebc040bd11": {
-    "id": "3eebc040bd11",
-    "title_en": "Trump drops appeal over wind and solar permitting restrictions",
-    "title_zh": "特朗普放弃对风能和太阳能许可限制的上诉",
-    "url": "https://www.windpowermonthly.com/article/1977993/trump-drops-appeal-wind-solar-permitting-restrictions",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-12-17T14:59:17+00:00"
-  },
-  "b72eadfcc6db": {
-    "id": "b72eadfcc6db",
-    "title_en": "UK unveils 10-year plan to decouple electricity prices from gas costs",
-    "title_zh": "英国公布了将电价与天然气成本脱钩的10年计划",
-    "url": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-17T14:48:26+00:00"
   }
 }
