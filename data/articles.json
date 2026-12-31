@@ -1,4 +1,76 @@
 {
+  "551def10ba04": {
+    "id": "551def10ba04",
+    "title_en": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
+    "title_zh": "2027年我们应该对吃的食物做出什么新年决心？",
+    "url": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-31T20:38:01+00:00"
+  },
+  "306c7e16d7fb": {
+    "id": "306c7e16d7fb",
+    "title_en": "Trump & Congress Ban Chinese Cars in USA",
+    "title_zh": "特朗普和国会禁止中国汽车进入美国",
+    "url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-31T20:32:17+00:00"
+  },
+  "e602141e0e21": {
+    "id": "e602141e0e21",
+    "title_en": "Sans AI Type Face Is AI Resistant",
+    "title_zh": "Sans AI型人脸具有抗AI能力",
+    "url": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-31T19:08:05+00:00"
+  },
+  "6514964f0f33": {
+    "id": "6514964f0f33",
+    "title_en": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
+    "title_zh": "高油价推动美国人转向电动汽车，但市场和政策仍然落后",
+    "url": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-31T18:36:38+00:00"
+  },
+  "ed76d120fc11": {
+    "id": "ed76d120fc11",
+    "title_en": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
+    "title_zh": "中亚能源危机加剧，吸引全球投资者",
+    "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-31T16:00:00+00:00"
+  },
+  "457176ed68f1": {
+    "id": "457176ed68f1",
+    "title_en": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
+    "title_zh": "随着欧盟禁令的实施，中国的乙醇收益是俄罗斯的液化天然气损失",
+    "url": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-31T15:59:45+00:00"
+  },
+  "5d7de225b8fa": {
+    "id": "5d7de225b8fa",
+    "title_en": "Europe’s Hydrogen Pipeline Plans Need a Customer Check",
+    "title_zh": "欧洲的氢气管道计划需要客户检查",
+    "url": "https://cleantechnica.com/2026/12/31/europes-hydrogen-pipeline-plans-need-a-customer-check/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2026-12-31T15:08:47+00:00"
+  },
+  "c4030f68d754": {
+    "id": "c4030f68d754",
+    "title_en": "US manufacturing leads PV Tech’s top five Premium stories of 2026",
+    "title_zh": "美国制造业引领光伏科技2026年五大高端故事",
+    "url": "https://www.pv-tech.org/us-manufacturing-pv-tech-top-five-premium-stories-2026/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T14:00:00+00:00"
+  },
   "903c9ce9f6d7": {
     "id": "903c9ce9f6d7",
     "title_en": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
@@ -3014,6 +3086,15 @@
     "category": "油气",
     "pub_ts": "2026-12-23T12:00:00+00:00"
   },
+  "caeb3af820d1": {
+    "id": "caeb3af820d1",
+    "title_en": "Work on first Hualong One 2.0 demonstration unit progresses",
+    "title_zh": "首台华龙一号2.0示范机组建设进展",
+    "url": "https://www.world-nuclear-news.org/articles/work-on-first-hualong-one-20-demonstration-unit-progresses",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-12-23T11:46:02+00:00"
+  },
   "66984650b649": {
     "id": "66984650b649",
     "title_en": "Shell sells Silicon Ranch stake as renewables retreat continues",
@@ -4417,86 +4498,5 @@
     "source": "World Nuclear News",
     "category": "核能",
     "pub_ts": "2026-12-21T15:46:13+00:00"
-  },
-  "8614882f5c94": {
-    "id": "8614882f5c94",
-    "title_en": "Texas to require large loads to pay transmission costs based on 85% of peak demand",
-    "title_zh": "德克萨斯州将根据85%的峰值需求要求大量负载来支付输电成本",
-    "url": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-12-21T15:42:09+00:00"
-  },
-  "c553bb567452": {
-    "id": "c553bb567452",
-    "title_en": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
-    "title_zh": "特斯拉的Cybercab交易非常糟糕，甚至特斯拉俱乐部主席也犹豫不决",
-    "url": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-21T15:10:38+00:00"
-  },
-  "88453bab18c3": {
-    "id": "88453bab18c3",
-    "title_en": "Toyota’s larger electric SUV went 268 miles on a charge, but these EVs went farther",
-    "title_zh": "丰田的大型电动SUV一次充电行驶了268英里，但这些电动汽车走得更远",
-    "url": "https://electrek.co/2026/12/21/toyotas-larger-electric-suv-268-miles-on-a-charge-these-evs-went-farther/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-21T15:06:01+00:00"
-  },
-  "f42c0a2cf289": {
-    "id": "f42c0a2cf289",
-    "title_en": "States will decide if Americans benefit from BAAJA’s clean energy promise",
-    "title_zh": "各州将决定美国人是否受益于BAAJA的清洁能源承诺",
-    "url": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/",
-    "source": "Utility Dive",
-    "category": "电网",
-    "pub_ts": "2026-12-21T15:05:16+00:00"
-  },
-  "cad89687b7ba": {
-    "id": "cad89687b7ba",
-    "title_en": "What Con Edison Actually Got for $162 Million in Grid Flexibility",
-    "title_zh": "Con Edison以1.62亿美元的电网灵活性获得了什么",
-    "url": "https://cleantechnica.com/2026/12/21/what-con-edison-actually-got-for-162-million-in-grid-flexibility/",
-    "source": "CleanTechnica",
-    "category": "综合",
-    "pub_ts": "2026-12-21T14:57:23+00:00"
-  },
-  "28812004cce5": {
-    "id": "28812004cce5",
-    "title_en": "LEAG and HyperStrong partner for second 1.6GWh BESS in Germany",
-    "title_zh": "LEAG和HyperStrong在德国合作开展第二个1.6GWh BESS项目",
-    "url": "https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-12-21T14:44:28+00:00"
-  },
-  "064c6c4d822e": {
-    "id": "064c6c4d822e",
-    "title_en": "India’s MNRE presses ahead with ALMM II start date, offers only limited exemptions",
-    "title_zh": "印度的MNRE继续推进ALMM II的开始日期，只提供有限的豁免",
-    "url": "https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T14:44:15+00:00"
-  },
-  "27160a852056": {
-    "id": "27160a852056",
-    "title_en": "Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS",
-    "title_zh": "马萨诸塞州市议会批准2.8亿美元的28000Wh木星动力BESS协议",
-    "url": "https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-12-21T14:04:11+00:00"
-  },
-  "07695e393ec8": {
-    "id": "07695e393ec8",
-    "title_en": "New Jersey approves 810MW of BESS through state energy storage programme",
-    "title_zh": "新泽西州通过州储能计划批准了810MW的BESS",
-    "url": "https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-12-21T14:02:08+00:00"
   }
 }
