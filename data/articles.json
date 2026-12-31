@@ -1,4 +1,202 @@
 {
+  "903c9ce9f6d7": {
+    "id": "903c9ce9f6d7",
+    "title_en": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+    "title_zh": "这些是我今年测试过的最酷、最疯狂、最奇怪的非汽车电动汽车",
+    "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-31T13:55:47+00:00"
+  },
+  "8b85b597c8d2": {
+    "id": "8b85b597c8d2",
+    "title_en": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+    "title_zh": "金钱至上：这支电动卡车车队每行驶100英里可节省35美元",
+    "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-31T13:52:56+00:00"
+  },
+  "127ecc186e4d": {
+    "id": "127ecc186e4d",
+    "title_en": "Italian capacity market winners detail awards ahead of Terna report",
+    "title_zh": "意大利产能市场获奖者在Terna报告之前详细介绍了奖项",
+    "url": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T13:00:00+00:00"
+  },
+  "c27b94edcb23": {
+    "id": "c27b94edcb23",
+    "title_en": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+    "title_zh": "Stellantis想责怪电动汽车，事实是没有人想要他们制造的任何东西",
+    "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
+    "source": "Electrek",
+    "category": "EV",
+    "pub_ts": "2026-12-31T12:47:08+00:00"
+  },
+  "5f39a4620d9c": {
+    "id": "5f39a4620d9c",
+    "title_en": "Swiss energy communities could unlock 650 MW of additional solar",
+    "title_zh": "瑞士能源社区可以释放650兆瓦的额外太阳能",
+    "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T12:30:00+00:00"
+  },
+  "757427411cfd": {
+    "id": "757427411cfd",
+    "title_en": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
+    "title_zh": "《2026年太阳能年鉴》：意大利年太阳能装机容量接近7吉瓦",
+    "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T12:00:00+00:00"
+  },
+  "0bdbe4fabf88": {
+    "id": "0bdbe4fabf88",
+    "title_en": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
+    "title_zh": "能源转移2026：铁空气储存在欧洲达成1 GWh协议",
+    "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T11:15:00+00:00"
+  },
+  "f49b1b84974e": {
+    "id": "f49b1b84974e",
+    "title_en": "Oil’s War Premium Returns With a Vengeance",
+    "title_zh": "石油的战争溢价回报复仇",
+    "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-31T11:12:00+00:00"
+  },
+  "e206b504a271": {
+    "id": "e206b504a271",
+    "title_en": "Waaree expands solar glass supply with new manufacturing venture in India",
+    "title_zh": "Waaree在印度成立新的制造企业，扩大太阳能玻璃供应",
+    "url": "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T10:45:00+00:00"
+  },
+  "a90888264097": {
+    "id": "a90888264097",
+    "title_en": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+    "title_zh": "欧洲对俄罗斯的新制裁揭示了更深层次的安全担忧",
+    "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-31T10:36:51+00:00"
+  },
+  "e29b086f3abc": {
+    "id": "e29b086f3abc",
+    "title_en": "South Korea designates 14 microgrid zones, four with flow batteries",
+    "title_zh": "韩国指定了14个微电网区，其中4个有液流电池",
+    "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T10:00:00+00:00"
+  },
+  "522a4453cf6e": {
+    "id": "522a4453cf6e",
+    "title_en": "The PV Review, 2026: Insolvency, inflexibility and IPPs define the year for Europe’s solar developers",
+    "title_zh": "《2026年光伏评论》：破产、僵化和独立发电商决定了欧洲太阳能开发商的年份",
+    "url": "https://www.pv-tech.org/europe-solar-developer-challenges-2026-insolcenvies-belectric-enerparc/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T10:00:00+00:00"
+  },
+  "8665217340b0": {
+    "id": "8665217340b0",
+    "title_en": "TotalEnergies, OQAE unveil 327MW renewable projects in Oman",
+    "title_zh": "TotalEnergies，OQAE在阿曼推出327MW可再生能源项目",
+    "url": "https://www.energymonitor.ai/news/totalenergies-oqae-327mw-renewable-projects-oman/",
+    "source": "Energy Monitor",
+    "category": "综合",
+    "pub_ts": "2026-12-31T09:51:27+00:00"
+  },
+  "3a35f63cd487": {
+    "id": "3a35f63cd487",
+    "title_en": "Qatari researchers slash solar yield prediction errors in desert climates",
+    "title_zh": "卡塔尔研究人员在沙漠气候下大幅减少太阳能产量预测误差",
+    "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T09:45:00+00:00"
+  },
+  "0f63f2237cab": {
+    "id": "0f63f2237cab",
+    "title_en": "U.S. Rig Count Posts First Annual Gain Since 2022",
+    "title_zh": "美国钻机数量自2022年以来首次实现年度增长",
+    "url": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-31T09:30:00+00:00"
+  },
+  "d9623643fada": {
+    "id": "d9623643fada",
+    "title_en": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+    "title_zh": "油价上涨5.7%，特朗普称伊朗将发动新一轮罢工",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2026-12-31T09:28:00+00:00"
+  },
+  "afa37e34489c": {
+    "id": "afa37e34489c",
+    "title_en": "Zelestra, Axpo sign Spanish solar-storage agreements",
+    "title_zh": "Zelestra与Axpo签署西班牙太阳能储能协议",
+    "url": "https://www.energymonitor.ai/news/zelestra-axpo-spanish-solar-storage-agreements/",
+    "source": "Energy Monitor",
+    "category": "综合",
+    "pub_ts": "2026-12-31T09:06:46+00:00"
+  },
+  "046f5bc6805d": {
+    "id": "046f5bc6805d",
+    "title_en": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+    "title_zh": "能源转移2026：CATL的60 GWh交易将钠离子置于电网地图上",
+    "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T09:00:00+00:00"
+  },
+  "17e70b52dd52": {
+    "id": "17e70b52dd52",
+    "title_en": "More change on the horizon: Aurora Solar on opportunities and challenges in European residential solar",
+    "title_zh": "地平线上的更多变化：Aurora Solar在欧洲住宅太阳能领域的机遇和挑战",
+    "url": "https://www.pv-tech.org/more-change-horizon-aurora-solar-opportunities-challenges-european-residential-solar/",
+    "source": "PV-Tech",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T09:00:00+00:00"
+  },
+  "ec297809a9a4": {
+    "id": "ec297809a9a4",
+    "title_en": "Quiz: How closely did you follow clean energy news in 2026?",
+    "title_zh": "测验：您在2026年对清洁能源新闻的关注程度如何？",
+    "url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+    "source": "Canary Media",
+    "category": "综合",
+    "pub_ts": "2026-12-31T08:30:00+00:00"
+  },
+  "334388b07a23": {
+    "id": "334388b07a23",
+    "title_en": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+    "title_zh": "太阳能年鉴2026：西班牙太阳能市场迎来转折点",
+    "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T08:00:00+00:00"
+  },
+  "79af8649c333": {
+    "id": "79af8649c333",
+    "title_en": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+    "title_zh": "美国太阳能推动下的中国机器可能增加30吉瓦的铸锭产能",
+    "url": "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2026-12-31T07:30:00+00:00"
+  },
   "1b9ce36d7f52": {
     "id": "1b9ce36d7f52",
     "title_en": "Media Predicts Massive Charging Chaos Over Holidays",
@@ -493,6 +691,15 @@
     "source": "Oil Price",
     "category": "油气",
     "pub_ts": "2026-12-30T09:30:00+00:00"
+  },
+  "8e5b889934b8": {
+    "id": "8e5b889934b8",
+    "title_en": "Godrej lands $320m Indian energy infrastructure orders",
+    "title_zh": "Godrej获得3.2亿美元的印度能源基础设施订单",
+    "url": "https://www.energymonitor.ai/news/godrej-320m-indian-energy-infrastructure-orders/",
+    "source": "Energy Monitor",
+    "category": "综合",
+    "pub_ts": "2026-12-30T09:21:00+00:00"
   },
   "2e23a7afbf08": {
     "id": "2e23a7afbf08",
@@ -3455,6 +3662,15 @@
     "category": "综合",
     "pub_ts": "2026-12-22T14:46:30+00:00"
   },
+  "728d51c317b0": {
+    "id": "728d51c317b0",
+    "title_en": "Czech measures meet EU state aid rules, European Commission concludes",
+    "title_zh": "欧盟委员会得出结论，捷克的措施符合欧盟国家援助规则",
+    "url": "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-12-22T14:38:53+00:00"
+  },
   "bfeae0816ac0": {
     "id": "bfeae0816ac0",
     "title_en": "New DOE equipment rules could stymie grid buildout",
@@ -3634,6 +3850,15 @@
     "source": "PV Magazine",
     "category": "太阳能",
     "pub_ts": "2026-12-22T10:45:00+00:00"
+  },
+  "aa017aafc2de": {
+    "id": "aa017aafc2de",
+    "title_en": "Akkuyu units mark construction landmarks",
+    "title_zh": "Akkuyu单位标记建筑地标",
+    "url": "https://www.world-nuclear-news.org/articles/akkuyu-units-mark-construction-landmarks",
+    "source": "World Nuclear News",
+    "category": "核能",
+    "pub_ts": "2026-12-22T10:42:21+00:00"
   },
   "c21d2f983ffd": {
     "id": "c21d2f983ffd",
@@ -4273,230 +4498,5 @@
     "source": "Energy Storage News",
     "category": "储能",
     "pub_ts": "2026-12-21T14:02:08+00:00"
-  },
-  "ac80781aabf1": {
-    "id": "ac80781aabf1",
-    "title_en": "Libyan Firm Boasts More Oil and Gas at Al-Khair Field",
-    "title_zh": "利比亚公司在Al Khair油田拥有更多石油和天然气",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Libyan-Firm-Boasts-More-Oil-and-Gas-at-Al-Khair-Field.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-21T14:00:00+00:00"
-  },
-  "08aaae156d37": {
-    "id": "08aaae156d37",
-    "title_en": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
-    "title_zh": "Intertek CEA认为美国232条款限制电池进口的可能性为64%",
-    "url": "https://www.pv-magazine.com/2026/12/21/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T13:50:00+00:00"
-  },
-  "f934f46fa21f": {
-    "id": "f934f46fa21f",
-    "title_en": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
-    "title_zh": "Ads-Tec Energy获得1GW/4GWh德国电池项目许可",
-    "url": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T13:45:00+00:00"
-  },
-  "ea5cd8a2417b": {
-    "id": "ea5cd8a2417b",
-    "title_en": "Fuel loading under way for Sanmen 3",
-    "title_zh": "三门3号正在进行燃料装载",
-    "url": "https://www.world-nuclear-news.org/articles/fuel-loading-under-way-for-sanmen-3",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-12-21T13:44:00+00:00"
-  },
-  "d71d907954ed": {
-    "id": "d71d907954ed",
-    "title_en": "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
-    "title_zh": "亚马逊、瑞致达、X-energy宣布宾夕法尼亚SMR项目",
-    "url": "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-12-21T13:42:04+00:00"
-  },
-  "633eb8d94d37": {
-    "id": "633eb8d94d37",
-    "title_en": "2026: the year that rewrote the energy security rulebook",
-    "title_zh": "2026年：改写能源安全规则手册的一年",
-    "url": "https://www.energymonitor.ai/features/2026-the-year-that-rewrote-the-energy-security-rulebook/",
-    "source": "Energy Monitor",
-    "category": "综合",
-    "pub_ts": "2026-12-21T13:18:59+00:00"
-  },
-  "9f2a115443e3": {
-    "id": "9f2a115443e3",
-    "title_en": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
-    "title_zh": "多米尼加共和国总统Abinader启动了第一个连接到主电网的电池存储项目",
-    "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid/",
-    "source": "Energy Storage News",
-    "category": "储能",
-    "pub_ts": "2026-12-21T13:05:55+00:00"
-  },
-  "5b185a40f54b": {
-    "id": "5b185a40f54b",
-    "title_en": "How a 350 MW solar farm in China powered its own maintenance",
-    "title_zh": "中国一座350兆瓦的太阳能发电厂如何为自己的维护供电",
-    "url": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T13:00:00+00:00"
-  },
-  "c7f52d9680b4": {
-    "id": "c7f52d9680b4",
-    "title_en": "European Gas Prices Crash 5% On Record LNG Influx",
-    "title_zh": "欧洲天然气价格暴跌5%创纪录的液化天然气流入",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-21T13:00:00+00:00"
-  },
-  "c84186a4f5a2": {
-    "id": "c84186a4f5a2",
-    "title_en": "EDF awards civil engineering contract for EPR2 construction",
-    "title_zh": "EDF授予EPR2建设的土木工程合同",
-    "url": "https://www.world-nuclear-news.org/articles/edf-awards-engineering-contract-for-epr2-construction",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-12-21T12:51:44+00:00"
-  },
-  "f3d86fe6e8b9": {
-    "id": "f3d86fe6e8b9",
-    "title_en": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project",
-    "title_zh": "亚马逊签署宾夕法尼亚州海狸谷20年核购电协议，支持960兆瓦Xe-100项目",
-    "url": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-12-21T12:37:18+00:00"
-  },
-  "301e4c3fc6ce": {
-    "id": "301e4c3fc6ce",
-    "title_en": "AIKO seeks injunction against GCL over back contact solar patent",
-    "title_zh": "AIKO就背接触太阳能专利寻求对协鑫的禁令",
-    "url": "https://www.pv-tech.org/aiko-seeks-injunction-against-gcl-over-back-contact-solar-patent/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T12:22:43+00:00"
-  },
-  "a709b65dff43": {
-    "id": "a709b65dff43",
-    "title_en": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
-    "title_zh": "波兰将俄罗斯联邦安全局列为袭击30个太阳能和风力发电场的幕后黑手",
-    "url": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T12:15:00+00:00"
-  },
-  "5ad334835b91": {
-    "id": "5ad334835b91",
-    "title_en": "Pentagon reverses US wind farm clearances – renewables group",
-    "title_zh": "五角大楼撤销美国风电场许可——可再生能源集团",
-    "url": "https://www.windpowermonthly.com/article/1978160/pentagon-reverses-us-wind-farm-clearances-%E2%80%93-renewables-group",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-12-21T12:13:10+00:00"
-  },
-  "2739ce037d5e": {
-    "id": "2739ce037d5e",
-    "title_en": "Houthis Hit Saudi Red Sea Port as Attacks Intensify",
-    "title_zh": "胡塞武装袭击沙特红海港口，袭击加剧",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-21T12:06:26+00:00"
-  },
-  "34bc9ded6102": {
-    "id": "34bc9ded6102",
-    "title_en": "Proposals invited for SMR project in Argentina",
-    "title_zh": "阿根廷SMR项目邀请提案",
-    "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
-    "source": "World Nuclear News",
-    "category": "核能",
-    "pub_ts": "2026-12-21T11:57:16+00:00"
-  },
-  "8f87717dff56": {
-    "id": "8f87717dff56",
-    "title_en": "SEG Solar continues expansion with 4GW US HJT solar module factory",
-    "title_zh": "SEG Solar继续扩建4GW美国HJT太阳能组件工厂",
-    "url": "https://www.pv-tech.org/seg-solar-continues-expansion-4gw-us-hjt-solar-module-factory/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T11:48:57+00:00"
-  },
-  "4bf1ffd3d9e4": {
-    "id": "4bf1ffd3d9e4",
-    "title_en": "Over 8GW of PV and wind projects to be scrapped in China’s Shanxi project",
-    "title_zh": "中国山西项目将取消超过8GW的光伏和风能项目",
-    "url": "https://www.pv-tech.org/china-shanxi-scrap-8gw-pv-wind-projects/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T11:40:42+00:00"
-  },
-  "c28b46656fb6": {
-    "id": "c28b46656fb6",
-    "title_en": "AI data centers to drive new global storage demand in 2035",
-    "title_zh": "人工智能数据中心将在2035年推动新的全球存储需求",
-    "url": "https://www.pv-magazine.com/2026/12/21/ai-data-centers-to-drive-new-global-storage-demand-in-2035/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T11:15:00+00:00"
-  },
-  "f8ef02c47e46": {
-    "id": "f8ef02c47e46",
-    "title_en": "Pakistan’s solar capacity to nearly double by 2035",
-    "title_zh": "到2035年，巴基斯坦的太阳能发电量将翻一番",
-    "url": "https://www.pv-magazine.com/2026/12/21/pakistans-solar-capacity-to-nearly-double-by-2035/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T11:00:00+00:00"
-  },
-  "f8d0ce07fd34": {
-    "id": "f8d0ce07fd34",
-    "title_en": "Backlash after New York governor kills plug-in solar bill",
-    "title_zh": "纽约州州长否决插电式太阳能法案后引发强烈反响",
-    "url": "https://www.pv-tech.org/backlash-new-york-governor-veto-balcony-solar-bill/",
-    "source": "PV-Tech",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T10:53:09+00:00"
-  },
-  "fa136ba2ccb4": {
-    "id": "fa136ba2ccb4",
-    "title_en": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-    "title_zh": "高盛在油价暴跌30美元后看到石油的上行风险",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-21T10:45:00+00:00"
-  },
-  "f73c9e24c200": {
-    "id": "f73c9e24c200",
-    "title_en": "Genex secures extra funding for 250 MW Australian pumped hydro project",
-    "title_zh": "Genex为250兆瓦的澳大利亚抽水蓄能项目获得额外资金",
-    "url": "https://www.pv-magazine.com/2026/12/21/genex-secures-extra-funding-for-250-mw-australian-pumped-hydro-project/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T10:30:00+00:00"
-  },
-  "4256f9330ac0": {
-    "id": "4256f9330ac0",
-    "title_en": "Christmas special – What were the biggest industry themes in 2026?",
-    "title_zh": "圣诞特辑：2026年最大的行业主题是什么？",
-    "url": "https://www.windpowermonthly.com/article/1978147/christmas-special-%E2%80%93-biggest-industry-themes-2026",
-    "source": "Wind Power Monthly",
-    "category": "风电",
-    "pub_ts": "2026-12-21T09:55:24+00:00"
-  },
-  "0615cffdbcbb": {
-    "id": "0615cffdbcbb",
-    "title_en": "Sonnedix to supply Bondalti from Iberian solar and storage portfolio",
-    "title_zh": "Sonnedix将向Bondalti供应伊比利亚太阳能和储能产品组合",
-    "url": "https://www.pv-magazine.com/2026/12/21/sonnedix-to-supply-bondalti-from-iberian-solar-and-storage-portfolio/",
-    "source": "PV Magazine",
-    "category": "太阳能",
-    "pub_ts": "2026-12-21T09:32:16+00:00"
   }
 }
