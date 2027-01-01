@@ -1,4 +1,31 @@
 {
+  "79df96803577": {
+    "id": "79df96803577",
+    "title_en": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+    "title_zh": "墨西哥在多年的石油和天然气主导地位后，在可再生能源上投入了数十亿美元",
+    "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2027-01-01T18:00:00+00:00"
+  },
+  "db6df7606ebe": {
+    "id": "db6df7606ebe",
+    "title_en": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
+    "title_zh": "美国国防部支持无人驾驶全太阳能电动飞机",
+    "url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2027-01-01T17:38:24+00:00"
+  },
+  "2dbd1a33094a": {
+    "id": "2dbd1a33094a",
+    "title_en": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+    "title_zh": "太阳能年鉴2026：日本押注钙钛矿重塑太阳能产业",
+    "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+    "source": "PV Magazine",
+    "category": "太阳能",
+    "pub_ts": "2027-01-01T15:00:00+00:00"
+  },
   "62c1c5a8c7e7": {
     "id": "62c1c5a8c7e7",
     "title_en": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
@@ -4471,32 +4498,5 @@
     "source": "Oil Price",
     "category": "油气",
     "pub_ts": "2026-12-21T19:00:00+00:00"
-  },
-  "c69318c5e485": {
-    "id": "c69318c5e485",
-    "title_en": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
-    "title_zh": "埃克森美孚赢得巴西自关闭以来的第一批Bacalhau货物",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-21T18:30:00+00:00"
-  },
-  "b75018ed0694": {
-    "id": "b75018ed0694",
-    "title_en": "BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
-    "title_zh": "宝马最便宜的电动SUV正在进行大修，具有更大的续航里程和高科技内饰",
-    "url": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-21T18:14:50+00:00"
-  },
-  "657c0c072722": {
-    "id": "657c0c072722",
-    "title_en": "Horses for Courses: Choosing the Right Grid-Enhancing Technology",
-    "title_zh": "课程马：选择正确的网格增强技术",
-    "url": "https://www.powermag.com/horses-for-courses-choosing-the-right-grid-enhancing-technology/",
-    "source": "Power Magazine",
-    "category": "电力",
-    "pub_ts": "2026-12-21T18:04:21+00:00"
   }
 }
