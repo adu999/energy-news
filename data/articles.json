@@ -1,4 +1,40 @@
 {
+  "a9900521fdd5": {
+    "id": "a9900521fdd5",
+    "title_en": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+    "title_zh": "丰田推出Kei卡车，为跑车开发固态电动汽车电池",
+    "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2027-01-02T02:58:26+00:00"
+  },
+  "810fcb0a63a0": {
+    "id": "810fcb0a63a0",
+    "title_en": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
+    "title_zh": "美国罢工后，古巴的关键矿产受到审查",
+    "url": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2027-01-01T23:00:00+00:00"
+  },
+  "1cb4f46551a4": {
+    "id": "1cb4f46551a4",
+    "title_en": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+    "title_zh": "民主党人准备挑战特朗普对美国外交政策的控制",
+    "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+    "source": "Oil Price",
+    "category": "油气",
+    "pub_ts": "2027-01-01T22:00:00+00:00"
+  },
+  "79f29b04b9c9": {
+    "id": "79f29b04b9c9",
+    "title_en": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+    "title_zh": "科华科技在中国品牌中全球PCS（>750千瓦）出货量排名第一，增强了其在公用事业规模储能方面的实力",
+    "url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+    "source": "CleanTechnica",
+    "category": "综合",
+    "pub_ts": "2027-01-01T21:30:18+00:00"
+  },
   "79df96803577": {
     "id": "79df96803577",
     "title_en": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
@@ -4462,41 +4498,5 @@
     "source": "Canary Media",
     "category": "综合",
     "pub_ts": "2026-12-21T20:00:00+00:00"
-  },
-  "75f19bb36004": {
-    "id": "75f19bb36004",
-    "title_en": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
-    "title_zh": "沙特阿拉伯的原油产量比1月份多，但出口量减少",
-    "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-21T19:30:00+00:00"
-  },
-  "e251a23feb9f": {
-    "id": "e251a23feb9f",
-    "title_en": "Denmark is the second country where *nobody* buys gas cars anymore",
-    "title_zh": "丹麦是第二个不再有人购买汽油车的国家",
-    "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-21T19:29:40+00:00"
-  },
-  "2e403237c55c": {
-    "id": "2e403237c55c",
-    "title_en": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
-    "title_zh": "EcoFlow DELTA 3 Max发电站+2块模块化太阳能电池板1229美元，Greenworks雪铲/鼓风机25%折扣，更多",
-    "url": "https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station/",
-    "source": "Electrek",
-    "category": "EV",
-    "pub_ts": "2026-12-21T19:00:00+00:00"
-  },
-  "365a8de8addf": {
-    "id": "365a8de8addf",
-    "title_en": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
-    "title_zh": "由于供应短缺，中亚面临冬季燃料危机",
-    "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Faces-a-Winter-Fuel-Crisis-as-Supplies-Run-Short.html",
-    "source": "Oil Price",
-    "category": "油气",
-    "pub_ts": "2026-12-21T19:00:00+00:00"
   }
 }
